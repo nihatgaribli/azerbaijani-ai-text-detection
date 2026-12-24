@@ -1,0 +1,12 @@
+{
+  "title": "AI-text detection in Azerbaijani with and without its special letters: code and data",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "other-closed",
+  "creators": [
+    {"name": "Garibli, Nihat", "affiliation": "Baku State University, Baku, Azerbaijan", "orcid": "0009-0003-4755-6356"}
+  ],
+  "description": "<p>Code, detector scores and machine-written texts for a study of how detectors of AI-written text behave on Azerbaijani typed with and without its special letters.</p><p><strong>Licences differ by part:</strong> code MIT; scores, summaries and lists CC BY 4.0; Wikipedia passages CC BY-SA; the machine-written passages have no open licence, and the terms of the model providers limit their use, above all for training models (see README.md and data/SOURCES.md).</p><p>The machine-written passages are fabricated and contain false statements. Do not use them as a source of facts.</p>",
+  "keywords": ["Azerbaijani", "machine-generated text detection", "diacritics", "orthographic variation", "low-resource languages"],
+  "language": "eng"
+}

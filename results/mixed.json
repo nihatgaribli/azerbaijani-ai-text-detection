@@ -1,0 +1,722 @@
+{
+ "fast_mGPT-1.3B-azerbaijan": {
+  "rates": {
+   "mixed.typed": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mixed.folded": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mixed.restored": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "none.typed": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rest.typed": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "machine.schwa": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "size": {
+   "mixed.typed": [
+    314,
+    142
+   ],
+   "mixed.folded": [
+    314,
+    142
+   ],
+   "mixed.restored": [
+    314,
+    142
+   ],
+   "none.typed": [
+    76,
+    40
+   ],
+   "rest.typed": [
+    238,
+    115
+   ],
+   "machine.schwa": [
+    1499,
+    300
+   ]
+  }
+ },
+ "fast_Qwen3-1.7B-Base": {
+  "rates": {
+   "mixed.typed": [
+    0.0,
+    0.0,
+    0.0079
+   ],
+   "mixed.folded": [
+    0.0064,
+    0.0,
+    0.0167
+   ],
+   "mixed.restored": [
+    0.0127,
+    0.0029,
+    0.0267
+   ],
+   "none.typed": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rest.typed": [
+    0.0,
+    0.0,
+    0.0118
+   ],
+   "machine.schwa": [
+    0.002,
+    0.0,
+    0.0067
+   ]
+  },
+  "size": {
+   "mixed.typed": [
+    314,
+    142
+   ],
+   "mixed.folded": [
+    314,
+    142
+   ],
+   "mixed.restored": [
+    314,
+    142
+   ],
+   "none.typed": [
+    76,
+    40
+   ],
+   "rest.typed": [
+    238,
+    115
+   ],
+   "machine.schwa": [
+    1499,
+    300
+   ]
+  }
+ },
+ "fast_Llama-3.2-3B": {
+  "rates": {
+   "mixed.typed": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mixed.folded": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mixed.restored": [
+    0.0064,
+    0.0,
+    0.0161
+   ],
+   "none.typed": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rest.typed": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "machine.schwa": [
+    0.0033,
+    0.0007,
+    0.008
+   ]
+  },
+  "size": {
+   "mixed.typed": [
+    314,
+    142
+   ],
+   "mixed.folded": [
+    314,
+    142
+   ],
+   "mixed.restored": [
+    314,
+    142
+   ],
+   "none.typed": [
+    76,
+    40
+   ],
+   "rest.typed": [
+    238,
+    115
+   ],
+   "machine.schwa": [
+    1499,
+    300
+   ]
+  }
+ },
+ "binoculars_Qwen3-1.7B-Base": {
+  "rates": {
+   "mixed.typed": [
+    0.0032,
+    0.0,
+    0.014
+   ],
+   "mixed.folded": [
+    0.0032,
+    0.0,
+    0.0142
+   ],
+   "mixed.restored": [
+    0.0064,
+    0.0,
+    0.0207
+   ],
+   "none.typed": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rest.typed": [
+    0.0042,
+    0.0,
+    0.0183
+   ],
+   "machine.schwa": [
+    0.0047,
+    0.0013,
+    0.0087
+   ]
+  },
+  "size": {
+   "mixed.typed": [
+    314,
+    142
+   ],
+   "mixed.folded": [
+    314,
+    142
+   ],
+   "mixed.restored": [
+    314,
+    142
+   ],
+   "none.typed": [
+    76,
+    40
+   ],
+   "rest.typed": [
+    238,
+    115
+   ],
+   "machine.schwa": [
+    1499,
+    300
+   ]
+  }
+ },
+ "classifier_roberta-base-ai-text-detection-v1_70": {
+  "rates": {
+   "mixed.typed": [
+    0.0223,
+    0.0072,
+    0.0401
+   ],
+   "mixed.folded": [
+    0.0318,
+    0.0108,
+    0.0535
+   ],
+   "mixed.restored": [
+    0.0287,
+    0.0092,
+    0.0464
+   ],
+   "none.typed": [
+    0.0132,
+    0.0,
+    0.0476
+   ],
+   "rest.typed": [
+    0.0252,
+    0.008,
+    0.046
+   ],
+   "machine.schwa": [
+    0.0127,
+    0.0047,
+    0.0254
+   ]
+  },
+  "size": {
+   "mixed.typed": [
+    314,
+    142
+   ],
+   "mixed.folded": [
+    314,
+    142
+   ],
+   "mixed.restored": [
+    314,
+    142
+   ],
+   "none.typed": [
+    76,
+    40
+   ],
+   "rest.typed": [
+    238,
+    115
+   ],
+   "machine.schwa": [
+    1499,
+    300
+   ]
+  }
+ },
+ "classifier_chatgpt-detector-roberta_70": {
+  "rates": {
+   "mixed.typed": [
+    0.0637,
+    0.0281,
+    0.1028
+   ],
+   "mixed.folded": [
+    0.0541,
+    0.0221,
+    0.0878
+   ],
+   "mixed.restored": [
+    0.0764,
+    0.0429,
+    0.1123
+   ],
+   "none.typed": [
+    0.0526,
+    0.0,
+    0.1212
+   ],
+   "rest.typed": [
+    0.0672,
+    0.0281,
+    0.1084
+   ],
+   "machine.schwa": [
+    0.0,
+    0.0,
+    0.002
+   ]
+  },
+  "size": {
+   "mixed.typed": [
+    314,
+    142
+   ],
+   "mixed.folded": [
+    314,
+    142
+   ],
+   "mixed.restored": [
+    314,
+    142
+   ],
+   "none.typed": [
+    76,
+    40
+   ],
+   "rest.typed": [
+    238,
+    115
+   ],
+   "machine.schwa": [
+    1499,
+    300
+   ]
+  }
+ },
+ "trained_xlm-roberta-base_standard": {
+  "rates": {
+   "mixed.typed": [
+    0.0,
+    0.0,
+    0.0012
+   ],
+   "mixed.folded": [
+    0.0,
+    0.0,
+    0.0012
+   ],
+   "mixed.restored": [
+    0.0,
+    0.0,
+    0.0023
+   ],
+   "none.typed": [
+    0.0,
+    0.0,
+    0.0051
+   ],
+   "rest.typed": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "machine.schwa": [
+    0.5379,
+    0.4031,
+    0.6644
+   ]
+  },
+  "size": {
+   "mixed.typed": [
+    314,
+    142
+   ],
+   "mixed.folded": [
+    314,
+    142
+   ],
+   "mixed.restored": [
+    314,
+    142
+   ],
+   "none.typed": [
+    76,
+    40
+   ],
+   "rest.typed": [
+    238,
+    115
+   ],
+   "machine.schwa": [
+    1499,
+    300
+   ]
+  }
+ },
+ "trained_xlm-roberta-base_both": {
+  "rates": {
+   "mixed.typed": [
+    0.0,
+    0.0,
+    0.0038
+   ],
+   "mixed.folded": [
+    0.0,
+    0.0,
+    0.0026
+   ],
+   "mixed.restored": [
+    0.0,
+    0.0,
+    0.0035
+   ],
+   "none.typed": [
+    0.0,
+    0.0,
+    0.0046
+   ],
+   "rest.typed": [
+    0.0,
+    0.0,
+    0.0042
+   ],
+   "machine.schwa": [
+    0.9544,
+    0.9215,
+    0.9711
+   ]
+  },
+  "size": {
+   "mixed.typed": [
+    314,
+    142
+   ],
+   "mixed.folded": [
+    314,
+    142
+   ],
+   "mixed.restored": [
+    314,
+    142
+   ],
+   "none.typed": [
+    76,
+    40
+   ],
+   "rest.typed": [
+    238,
+    115
+   ],
+   "machine.schwa": [
+    1499,
+    300
+   ]
+  }
+ },
+ "trained_mdeberta-v3-base_standard": {
+  "rates": {
+   "mixed.typed": [
+    0.0011,
+    0.0,
+    0.1083
+   ],
+   "mixed.folded": [
+    0.0021,
+    0.0,
+    0.1143
+   ],
+   "mixed.restored": [
+    0.0021,
+    0.0,
+    0.1076
+   ],
+   "none.typed": [
+    0.0,
+    0.0,
+    0.0863
+   ],
+   "rest.typed": [
+    0.0014,
+    0.0,
+    0.1258
+   ],
+   "machine.schwa": [
+    0.847,
+    0.7893,
+    0.9117
+   ]
+  },
+  "size": {
+   "mixed.typed": [
+    314,
+    142
+   ],
+   "mixed.folded": [
+    314,
+    142
+   ],
+   "mixed.restored": [
+    314,
+    142
+   ],
+   "none.typed": [
+    76,
+    40
+   ],
+   "rest.typed": [
+    238,
+    115
+   ],
+   "machine.schwa": [
+    1499,
+    300
+   ]
+  }
+ },
+ "trained_mdeberta-v3-base_both": {
+  "rates": {
+   "mixed.typed": [
+    0.0234,
+    0.0,
+    0.0599
+   ],
+   "mixed.folded": [
+    0.0234,
+    0.0,
+    0.0621
+   ],
+   "mixed.restored": [
+    0.0191,
+    0.0,
+    0.0529
+   ],
+   "none.typed": [
+    0.0044,
+    0.0,
+    0.039
+   ],
+   "rest.typed": [
+    0.0294,
+    0.0,
+    0.07
+   ],
+   "machine.schwa": [
+    0.9731,
+    0.9584,
+    0.9822
+   ]
+  },
+  "size": {
+   "mixed.typed": [
+    314,
+    142
+   ],
+   "mixed.folded": [
+    314,
+    142
+   ],
+   "mixed.restored": [
+    314,
+    142
+   ],
+   "none.typed": [
+    76,
+    40
+   ],
+   "rest.typed": [
+    238,
+    115
+   ],
+   "machine.schwa": [
+    1499,
+    300
+   ]
+  }
+ },
+ "trained_xlm-roberta-base_folded": {
+  "rates": {
+   "mixed.typed": [
+    0.0032,
+    0.0,
+    0.0366
+   ],
+   "mixed.folded": [
+    0.0032,
+    0.0,
+    0.0366
+   ],
+   "mixed.restored": [
+    0.0032,
+    0.0,
+    0.0366
+   ],
+   "none.typed": [
+    0.0088,
+    0.0,
+    0.0349
+   ],
+   "rest.typed": [
+    0.0014,
+    0.0,
+    0.0381
+   ],
+   "machine.schwa": [
+    0.9475,
+    0.911,
+    0.9695
+   ]
+  },
+  "size": {
+   "mixed.typed": [
+    314,
+    142
+   ],
+   "mixed.folded": [
+    314,
+    142
+   ],
+   "mixed.restored": [
+    314,
+    142
+   ],
+   "none.typed": [
+    76,
+    40
+   ],
+   "rest.typed": [
+    238,
+    115
+   ],
+   "machine.schwa": [
+    1499,
+    300
+   ]
+  }
+ },
+ "trained_mdeberta-v3-base_folded": {
+  "rates": {
+   "mixed.typed": [
+    0.0064,
+    0.0,
+    0.0252
+   ],
+   "mixed.folded": [
+    0.0064,
+    0.0,
+    0.0252
+   ],
+   "mixed.restored": [
+    0.0064,
+    0.0,
+    0.0252
+   ],
+   "none.typed": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rest.typed": [
+    0.0084,
+    0.0,
+    0.031
+   ],
+   "machine.schwa": [
+    0.9746,
+    0.9622,
+    0.9844
+   ]
+  },
+  "size": {
+   "mixed.typed": [
+    314,
+    142
+   ],
+   "mixed.folded": [
+    314,
+    142
+   ],
+   "mixed.restored": [
+    314,
+    142
+   ],
+   "none.typed": [
+    76,
+    40
+   ],
+   "rest.typed": [
+    238,
+    115
+   ],
+   "machine.schwa": [
+    1499,
+    300
+   ]
+  }
+ }
+}

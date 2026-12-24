@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code or these data, please cite them as below."
+title: "AI-text detection in Azerbaijani with and without its special letters: code and data"
+type: dataset
+authors:
+  - family-names: Garibli
+    given-names: Nihat
+    orcid: "https://orcid.org/0009-0003-4755-6356"
+    affiliation: "Baku State University, Baku, Azerbaijan"
+version: 1.0.0
+date-released: 2026-12-24
+repository-code: "https://github.com/nihatgaribli/azerbaijani-ai-text-detection"
+keywords:
+  - Azerbaijani
+  - machine-generated text detection
+  - diacritics
+  - orthographic variation
+  - low-resource languages

@@ -1,0 +1,12 @@
+{
+ "kept": 4783,
+ "1-5% special letters": 9877,
+ "under 130 words": 2587,
+ "adult": 1354,
+ "letters shown as ?": 180,
+ "letters missing": 168,
+ "hosts": 504,
+ "kept, at most 10 per host": 1173,
+ "w used for a letter (rate over 0.5%)": 496,
+ "sh, ch or gh (rate over 1%)": 1287
+}

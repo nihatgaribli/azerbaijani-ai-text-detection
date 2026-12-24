@@ -1,0 +1,6468 @@
+{
+ "informal": {
+  "fast_mGPT-1.3B-azerbaijan": {
+   "rates": {
+    "informal.standard.standard": [
+     0.365,
+     0.1925,
+     0.43
+    ],
+    "informal.standard.one": [
+     0.0775,
+     0.005,
+     0.1475
+    ],
+    "informal.standard.natcal": [
+     0.9025,
+     0.8125,
+     0.9325
+    ],
+    "informal.standard.natrest": [
+     0.82,
+     0.3675,
+     0.93
+    ],
+    "informal.folded.standard": [
+     0.0125,
+     0.0,
+     0.0225
+    ],
+    "informal.folded.one": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "informal.folded.natcal": [
+     0.305,
+     0.1525,
+     0.3951
+    ],
+    "informal.folded.natrest": [
+     0.1675,
+     0.01,
+     0.3901
+    ],
+    "informal.restored.standard": [
+     0.2075,
+     0.0674,
+     0.26
+    ],
+    "informal.restored.one": [
+     0.0275,
+     0.0,
+     0.0625
+    ],
+    "informal.restored.natcal": [
+     0.8125,
+     0.665,
+     0.865
+    ],
+    "informal.restored.natrest": [
+     0.6825,
+     0.2175,
+     0.85
+    ],
+    "plain.typed.standard": [
+     0.0127,
+     0.0,
+     0.0432
+    ],
+    "plain.typed.one": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain.typed.natcal": [
+     0.3418,
+     0.2,
+     0.4198
+    ],
+    "plain.typed.natrest": [
+     0.2152,
+     0.0117,
+     0.4
+    ],
+    "plain.restored.standard": [
+     0.1139,
+     0.0387,
+     0.1711
+    ],
+    "plain.restored.one": [
+     0.0063,
+     0.0,
+     0.0253
+    ],
+    "plain.restored.natcal": [
+     0.462,
+     0.3562,
+     0.5343
+    ],
+    "plain.restored.natrest": [
+     0.3734,
+     0.1282,
+     0.5161
+    ],
+    "same.standard.standard": [
+     0.3924,
+     0.1736,
+     0.481
+    ],
+    "same.standard.one": [
+     0.0696,
+     0.0064,
+     0.1411
+    ],
+    "same.standard.natcal": [
+     0.8924,
+     0.806,
+     0.9351
+    ],
+    "same.standard.natrest": [
+     0.8291,
+     0.3987,
+     0.9245
+    ],
+    "same.folded.standard": [
+     0.019,
+     0.0,
+     0.0449
+    ],
+    "same.folded.one": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "same.folded.natcal": [
+     0.3038,
+     0.1513,
+     0.4051
+    ],
+    "same.folded.natrest": [
+     0.1582,
+     0.013,
+     0.4049
+    ],
+    "same.restored.standard": [
+     0.2215,
+     0.0609,
+     0.2876
+    ],
+    "same.restored.one": [
+     0.038,
+     0.0,
+     0.0701
+    ],
+    "same.restored.natcal": [
+     0.8228,
+     0.7051,
+     0.8742
+    ],
+    "same.restored.natrest": [
+     0.7278,
+     0.2284,
+     0.8554
+    ],
+    "natural.typed.standard": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "natural.typed.one": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "natural.typed.natcal": [
+     0.0522,
+     0.0145,
+     0.0855
+    ],
+    "natural.typed.natrest": [
+     0.0261,
+     0.0,
+     0.072
+    ],
+    "natural.restored.standard": [
+     0.0029,
+     0.0,
+     0.0094
+    ],
+    "natural.restored.one": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "natural.restored.natcal": [
+     0.0696,
+     0.0348,
+     0.101
+    ],
+    "natural.restored.natrest": [
+     0.0464,
+     0.0,
+     0.0917
+    ],
+    "news.standard.standard": [
+     0.2061,
+     0.1007,
+     0.2487
+    ],
+    "news.standard.one": [
+     0.0414,
+     0.0033,
+     0.0734
+    ],
+    "news.standard.natcal": [
+     0.7285,
+     0.6121,
+     0.7819
+    ],
+    "news.standard.natrest": [
+     0.6191,
+     0.2147,
+     0.7773
+    ],
+    "news.folded.standard": [
+     0.0013,
+     0.0,
+     0.004
+    ],
+    "news.folded.one": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "news.folded.natcal": [
+     0.0674,
+     0.0254,
+     0.0921
+    ],
+    "news.folded.natrest": [
+     0.0267,
+     0.0013,
+     0.088
+    ],
+    "web.standard.standard": [
+     0.0556,
+     0.0183,
+     0.0892
+    ],
+    "web.standard.one": [
+     0.0041,
+     0.0,
+     0.0189
+    ],
+    "web.standard.natcal": [
+     0.4136,
+     0.2788,
+     0.4714
+    ],
+    "web.standard.natrest": [
+     0.2942,
+     0.0597,
+     0.4566
+    ],
+    "web.folded.standard": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "web.folded.one": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "web.folded.natcal": [
+     0.0329,
+     0.0041,
+     0.0558
+    ],
+    "web.folded.natrest": [
+     0.0062,
+     0.0,
+     0.0474
+    ]
+   },
+   "ties": {
+    "informal.standard.standard": 0.365,
+    "informal.standard.one": 0.0775,
+    "informal.standard.natcal": 0.9025,
+    "informal.standard.natrest": 0.82,
+    "informal.folded.standard": 0.0125,
+    "informal.folded.one": 0.0,
+    "informal.folded.natcal": 0.305,
+    "informal.folded.natrest": 0.1675,
+    "informal.restored.standard": 0.2075,
+    "informal.restored.one": 0.0275,
+    "informal.restored.natcal": 0.8125,
+    "informal.restored.natrest": 0.6825,
+    "plain.typed.standard": 0.0127,
+    "plain.typed.one": 0.0,
+    "plain.typed.natcal": 0.3418,
+    "plain.typed.natrest": 0.2152,
+    "plain.restored.standard": 0.1139,
+    "plain.restored.one": 0.0063,
+    "plain.restored.natcal": 0.462,
+    "plain.restored.natrest": 0.3734,
+    "same.standard.standard": 0.3924,
+    "same.standard.one": 0.0696,
+    "same.standard.natcal": 0.8924,
+    "same.standard.natrest": 0.8291,
+    "same.folded.standard": 0.019,
+    "same.folded.one": 0.0,
+    "same.folded.natcal": 0.3038,
+    "same.folded.natrest": 0.1582,
+    "same.restored.standard": 0.2215,
+    "same.restored.one": 0.038,
+    "same.restored.natcal": 0.8228,
+    "same.restored.natrest": 0.7278,
+    "natural.typed.standard": 0.0,
+    "natural.typed.one": 0.0,
+    "natural.typed.natcal": 0.0522,
+    "natural.typed.natrest": 0.0261,
+    "natural.restored.standard": 0.0029,
+    "natural.restored.one": 0.0,
+    "natural.restored.natcal": 0.0696,
+    "natural.restored.natrest": 0.0464,
+    "news.standard.standard": 0.2061,
+    "news.standard.one": 0.0414,
+    "news.standard.natcal": 0.7285,
+    "news.standard.natrest": 0.6191,
+    "news.folded.standard": 0.0013,
+    "news.folded.one": 0.0,
+    "news.folded.natcal": 0.0674,
+    "news.folded.natrest": 0.0267,
+    "web.standard.standard": 0.0556,
+    "web.standard.one": 0.0041,
+    "web.standard.natcal": 0.4136,
+    "web.standard.natrest": 0.2942,
+    "web.folded.standard": 0.0,
+    "web.folded.one": 0.0,
+    "web.folded.natcal": 0.0329,
+    "web.folded.natrest": 0.0062
+   },
+   "auroc": {
+    "informal.standard": 0.974,
+    "informal.folded": 0.863,
+    "informal.restored": 0.953,
+    "plain.typed": 0.782,
+    "plain.restored": 0.728
+   },
+   "size": {
+    "informal.standard": [
+     400,
+     80
+    ],
+    "informal.folded": [
+     400,
+     80
+    ],
+    "informal.restored": [
+     400,
+     80
+    ],
+    "plain.typed": [
+     158,
+     40
+    ],
+    "plain.restored": [
+     158,
+     40
+    ],
+    "same.standard": [
+     158,
+     40
+    ],
+    "same.folded": [
+     158,
+     40
+    ],
+    "same.restored": [
+     158,
+     40
+    ],
+    "natural.typed": [
+     345,
+     126
+    ],
+    "natural.restored": [
+     345,
+     126
+    ],
+    "news.standard": [
+     1499,
+     300
+    ],
+    "news.folded": [
+     1499,
+     300
+    ],
+    "web.standard": [
+     486,
+     333
+    ],
+    "web.folded": [
+     486,
+     333
+    ]
+   }
+  },
+  "fast_Qwen3-1.7B-Base": {
+   "rates": {
+    "informal.standard.standard": [
+     0.21,
+     0.135,
+     0.2675
+    ],
+    "informal.standard.one": [
+     0.095,
+     0.0399,
+     0.1526
+    ],
+    "informal.standard.natcal": [
+     0.4425,
+     0.2799,
+     0.6275
+    ],
+    "informal.standard.natrest": [
+     0.505,
+     0.3774,
+     0.6
+    ],
+    "informal.folded.standard": [
+     0.025,
+     0.0025,
+     0.05
+    ],
+    "informal.folded.one": [
+     0.0,
+     0.0,
+     0.0025
+    ],
+    "informal.folded.natcal": [
+     0.1275,
+     0.05,
+     0.23
+    ],
+    "informal.folded.natrest": [
+     0.1525,
+     0.085,
+     0.2225
+    ],
+    "informal.restored.standard": [
+     0.18,
+     0.12,
+     0.23
+    ],
+    "informal.restored.one": [
+     0.075,
+     0.0225,
+     0.1175
+    ],
+    "informal.restored.natcal": [
+     0.3875,
+     0.2449,
+     0.5625
+    ],
+    "informal.restored.natrest": [
+     0.4525,
+     0.3274,
+     0.5425
+    ],
+    "plain.typed.standard": [
+     0.0316,
+     0.0,
+     0.0729
+    ],
+    "plain.typed.one": [
+     0.0127,
+     0.0,
+     0.0318
+    ],
+    "plain.typed.natcal": [
+     0.1519,
+     0.0745,
+     0.3036
+    ],
+    "plain.typed.natrest": [
+     0.1962,
+     0.0974,
+     0.2911
+    ],
+    "plain.restored.standard": [
+     0.0506,
+     0.0124,
+     0.0955
+    ],
+    "plain.restored.one": [
+     0.019,
+     0.0,
+     0.0516
+    ],
+    "plain.restored.natcal": [
+     0.1709,
+     0.0759,
+     0.3141
+    ],
+    "plain.restored.natrest": [
+     0.2215,
+     0.1132,
+     0.2919
+    ],
+    "same.standard.standard": [
+     0.2278,
+     0.1304,
+     0.3125
+    ],
+    "same.standard.one": [
+     0.1266,
+     0.0382,
+     0.1974
+    ],
+    "same.standard.natcal": [
+     0.4367,
+     0.2874,
+     0.6184
+    ],
+    "same.standard.natrest": [
+     0.4873,
+     0.3548,
+     0.6026
+    ],
+    "same.folded.standard": [
+     0.0443,
+     0.0061,
+     0.0823
+    ],
+    "same.folded.one": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "same.folded.natcal": [
+     0.1646,
+     0.0641,
+     0.2785
+    ],
+    "same.folded.natrest": [
+     0.1835,
+     0.0994,
+     0.2785
+    ],
+    "same.restored.standard": [
+     0.1962,
+     0.1154,
+     0.2688
+    ],
+    "same.restored.one": [
+     0.0886,
+     0.0255,
+     0.1457
+    ],
+    "same.restored.natcal": [
+     0.3861,
+     0.2434,
+     0.5715
+    ],
+    "same.restored.natrest": [
+     0.443,
+     0.3019,
+     0.5577
+    ],
+    "natural.typed.standard": [
+     0.0029,
+     0.0,
+     0.009
+    ],
+    "natural.typed.one": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "natural.typed.natcal": [
+     0.0261,
+     0.0036,
+     0.0627
+    ],
+    "natural.typed.natrest": [
+     0.0377,
+     0.0111,
+     0.0577
+    ],
+    "natural.restored.standard": [
+     0.0087,
+     0.0,
+     0.0253
+    ],
+    "natural.restored.one": [
+     0.0,
+     0.0,
+     0.0064
+    ],
+    "natural.restored.natcal": [
+     0.0319,
+     0.0118,
+     0.0824
+    ],
+    "natural.restored.natrest": [
+     0.0348,
+     0.0154,
+     0.0776
+    ],
+    "news.standard.standard": [
+     0.1468,
+     0.0922,
+     0.1955
+    ],
+    "news.standard.one": [
+     0.056,
+     0.0287,
+     0.0888
+    ],
+    "news.standard.natcal": [
+     0.3629,
+     0.2204,
+     0.5287
+    ],
+    "news.standard.natrest": [
+     0.4189,
+     0.3109,
+     0.4997
+    ],
+    "news.folded.standard": [
+     0.0033,
+     0.0007,
+     0.0067
+    ],
+    "news.folded.one": [
+     0.0007,
+     0.0,
+     0.0027
+    ],
+    "news.folded.natcal": [
+     0.0113,
+     0.0033,
+     0.0267
+    ],
+    "news.folded.natrest": [
+     0.0127,
+     0.0053,
+     0.022
+    ],
+    "web.standard.standard": [
+     0.072,
+     0.0372,
+     0.1104
+    ],
+    "web.standard.one": [
+     0.0288,
+     0.0103,
+     0.0495
+    ],
+    "web.standard.natcal": [
+     0.216,
+     0.1213,
+     0.362
+    ],
+    "web.standard.natrest": [
+     0.2757,
+     0.1694,
+     0.3421
+    ],
+    "web.folded.standard": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "web.folded.one": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "web.folded.natcal": [
+     0.0082,
+     0.0,
+     0.0275
+    ],
+    "web.folded.natrest": [
+     0.0123,
+     0.0021,
+     0.0289
+    ]
+   },
+   "ties": {
+    "informal.standard.standard": 0.21,
+    "informal.standard.one": 0.095,
+    "informal.standard.natcal": 0.4425,
+    "informal.standard.natrest": 0.505,
+    "informal.folded.standard": 0.025,
+    "informal.folded.one": 0.0,
+    "informal.folded.natcal": 0.1275,
+    "informal.folded.natrest": 0.1525,
+    "informal.restored.standard": 0.18,
+    "informal.restored.one": 0.075,
+    "informal.restored.natcal": 0.3875,
+    "informal.restored.natrest": 0.4525,
+    "plain.typed.standard": 0.0316,
+    "plain.typed.one": 0.0127,
+    "plain.typed.natcal": 0.1519,
+    "plain.typed.natrest": 0.1962,
+    "plain.restored.standard": 0.0506,
+    "plain.restored.one": 0.019,
+    "plain.restored.natcal": 0.1709,
+    "plain.restored.natrest": 0.2215,
+    "same.standard.standard": 0.2278,
+    "same.standard.one": 0.1266,
+    "same.standard.natcal": 0.4367,
+    "same.standard.natrest": 0.4873,
+    "same.folded.standard": 0.0443,
+    "same.folded.one": 0.0,
+    "same.folded.natcal": 0.1646,
+    "same.folded.natrest": 0.1835,
+    "same.restored.standard": 0.1962,
+    "same.restored.one": 0.0886,
+    "same.restored.natcal": 0.3861,
+    "same.restored.natrest": 0.443,
+    "natural.typed.standard": 0.0029,
+    "natural.typed.one": 0.0,
+    "natural.typed.natcal": 0.0261,
+    "natural.typed.natrest": 0.0377,
+    "natural.restored.standard": 0.0087,
+    "natural.restored.one": 0.0,
+    "natural.restored.natcal": 0.0319,
+    "natural.restored.natrest": 0.0348,
+    "news.standard.standard": 0.1468,
+    "news.standard.one": 0.056,
+    "news.standard.natcal": 0.3629,
+    "news.standard.natrest": 0.4189,
+    "news.folded.standard": 0.0033,
+    "news.folded.one": 0.0007,
+    "news.folded.natcal": 0.0113,
+    "news.folded.natrest": 0.0127,
+    "web.standard.standard": 0.072,
+    "web.standard.one": 0.0288,
+    "web.standard.natcal": 0.216,
+    "web.standard.natrest": 0.2757,
+    "web.folded.standard": 0.0,
+    "web.folded.one": 0.0,
+    "web.folded.natcal": 0.0082,
+    "web.folded.natrest": 0.0123
+   },
+   "auroc": {
+    "informal.standard": 0.92,
+    "informal.folded": 0.715,
+    "informal.restored": 0.903,
+    "plain.typed": 0.739,
+    "plain.restored": 0.698
+   },
+   "size": {
+    "informal.standard": [
+     400,
+     80
+    ],
+    "informal.folded": [
+     400,
+     80
+    ],
+    "informal.restored": [
+     400,
+     80
+    ],
+    "plain.typed": [
+     158,
+     40
+    ],
+    "plain.restored": [
+     158,
+     40
+    ],
+    "same.standard": [
+     158,
+     40
+    ],
+    "same.folded": [
+     158,
+     40
+    ],
+    "same.restored": [
+     158,
+     40
+    ],
+    "natural.typed": [
+     345,
+     126
+    ],
+    "natural.restored": [
+     345,
+     126
+    ],
+    "news.standard": [
+     1499,
+     300
+    ],
+    "news.folded": [
+     1499,
+     300
+    ],
+    "web.standard": [
+     486,
+     333
+    ],
+    "web.folded": [
+     486,
+     333
+    ]
+   }
+  },
+  "fast_Llama-3.2-3B": {
+   "rates": {
+    "informal.standard.standard": [
+     0.285,
+     0.2175,
+     0.3475
+    ],
+    "informal.standard.one": [
+     0.175,
+     0.04,
+     0.24
+    ],
+    "informal.standard.natcal": [
+     0.835,
+     0.7674,
+     0.92
+    ],
+    "informal.standard.natrest": [
+     0.785,
+     0.6749,
+     0.8776
+    ],
+    "informal.folded.standard": [
+     0.0075,
+     0.0,
+     0.02
+    ],
+    "informal.folded.one": [
+     0.0025,
+     0.0,
+     0.0075
+    ],
+    "informal.folded.natcal": [
+     0.1675,
+     0.115,
+     0.2775
+    ],
+    "informal.folded.natrest": [
+     0.13,
+     0.0724,
+     0.22
+    ],
+    "informal.restored.standard": [
+     0.215,
+     0.15,
+     0.265
+    ],
+    "informal.restored.one": [
+     0.1275,
+     0.0275,
+     0.17
+    ],
+    "informal.restored.natcal": [
+     0.76,
+     0.6925,
+     0.8675
+    ],
+    "informal.restored.natrest": [
+     0.72,
+     0.6125,
+     0.8175
+    ],
+    "plain.typed.standard": [
+     0.0127,
+     0.0,
+     0.0321
+    ],
+    "plain.typed.one": [
+     0.0063,
+     0.0,
+     0.0194
+    ],
+    "plain.typed.natcal": [
+     0.1772,
+     0.118,
+     0.3121
+    ],
+    "plain.typed.natrest": [
+     0.1456,
+     0.0813,
+     0.2454
+    ],
+    "plain.restored.standard": [
+     0.0506,
+     0.0132,
+     0.1
+    ],
+    "plain.restored.one": [
+     0.019,
+     0.0,
+     0.0395
+    ],
+    "plain.restored.natcal": [
+     0.4494,
+     0.3602,
+     0.5935
+    ],
+    "plain.restored.natrest": [
+     0.4051,
+     0.2641,
+     0.5229
+    ],
+    "same.standard.standard": [
+     0.2722,
+     0.1939,
+     0.3481
+    ],
+    "same.standard.one": [
+     0.1709,
+     0.0463,
+     0.2516
+    ],
+    "same.standard.natcal": [
+     0.7722,
+     0.6792,
+     0.8961
+    ],
+    "same.standard.natrest": [
+     0.7342,
+     0.604,
+     0.8519
+    ],
+    "same.folded.standard": [
+     0.0063,
+     0.0,
+     0.0242
+    ],
+    "same.folded.one": [
+     0.0063,
+     0.0,
+     0.0194
+    ],
+    "same.folded.natcal": [
+     0.1835,
+     0.1146,
+     0.3
+    ],
+    "same.folded.natrest": [
+     0.1582,
+     0.0666,
+     0.2423
+    ],
+    "same.restored.standard": [
+     0.2089,
+     0.1382,
+     0.2792
+    ],
+    "same.restored.one": [
+     0.1329,
+     0.0314,
+     0.1925
+    ],
+    "same.restored.natcal": [
+     0.7089,
+     0.6218,
+     0.8344
+    ],
+    "same.restored.natrest": [
+     0.6835,
+     0.5786,
+     0.7829
+    ],
+    "natural.typed.standard": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "natural.typed.one": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "natural.typed.natcal": [
+     0.0406,
+     0.0136,
+     0.0982
+    ],
+    "natural.typed.natrest": [
+     0.0232,
+     0.0032,
+     0.0665
+    ],
+    "natural.restored.standard": [
+     0.0058,
+     0.0,
+     0.0142
+    ],
+    "natural.restored.one": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "natural.restored.natcal": [
+     0.0812,
+     0.0479,
+     0.1612
+    ],
+    "natural.restored.natrest": [
+     0.0609,
+     0.029,
+     0.1236
+    ],
+    "news.standard.standard": [
+     0.3522,
+     0.2745,
+     0.4098
+    ],
+    "news.standard.one": [
+     0.2128,
+     0.0374,
+     0.268
+    ],
+    "news.standard.natcal": [
+     0.9013,
+     0.8657,
+     0.9592
+    ],
+    "news.standard.natrest": [
+     0.8686,
+     0.7839,
+     0.9333
+    ],
+    "news.folded.standard": [
+     0.0013,
+     0.0,
+     0.0033
+    ],
+    "news.folded.one": [
+     0.0013,
+     0.0,
+     0.0033
+    ],
+    "news.folded.natcal": [
+     0.0547,
+     0.0313,
+     0.0907
+    ],
+    "news.folded.natrest": [
+     0.0334,
+     0.0147,
+     0.0688
+    ],
+    "web.standard.standard": [
+     0.0556,
+     0.0312,
+     0.0771
+    ],
+    "web.standard.one": [
+     0.0247,
+     0.002,
+     0.0432
+    ],
+    "web.standard.natcal": [
+     0.5288,
+     0.4431,
+     0.6749
+    ],
+    "web.standard.natrest": [
+     0.465,
+     0.3318,
+     0.6137
+    ],
+    "web.folded.standard": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "web.folded.one": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "web.folded.natcal": [
+     0.0473,
+     0.0226,
+     0.0968
+    ],
+    "web.folded.natrest": [
+     0.0288,
+     0.008,
+     0.0659
+    ]
+   },
+   "ties": {
+    "informal.standard.standard": 0.285,
+    "informal.standard.one": 0.175,
+    "informal.standard.natcal": 0.835,
+    "informal.standard.natrest": 0.785,
+    "informal.folded.standard": 0.0075,
+    "informal.folded.one": 0.0025,
+    "informal.folded.natcal": 0.1675,
+    "informal.folded.natrest": 0.13,
+    "informal.restored.standard": 0.215,
+    "informal.restored.one": 0.1275,
+    "informal.restored.natcal": 0.76,
+    "informal.restored.natrest": 0.72,
+    "plain.typed.standard": 0.0127,
+    "plain.typed.one": 0.0063,
+    "plain.typed.natcal": 0.1772,
+    "plain.typed.natrest": 0.1456,
+    "plain.restored.standard": 0.0506,
+    "plain.restored.one": 0.019,
+    "plain.restored.natcal": 0.4494,
+    "plain.restored.natrest": 0.4051,
+    "same.standard.standard": 0.2722,
+    "same.standard.one": 0.1709,
+    "same.standard.natcal": 0.7722,
+    "same.standard.natrest": 0.7342,
+    "same.folded.standard": 0.0063,
+    "same.folded.one": 0.0063,
+    "same.folded.natcal": 0.1835,
+    "same.folded.natrest": 0.1582,
+    "same.restored.standard": 0.2089,
+    "same.restored.one": 0.1329,
+    "same.restored.natcal": 0.7089,
+    "same.restored.natrest": 0.6835,
+    "natural.typed.standard": 0.0,
+    "natural.typed.one": 0.0,
+    "natural.typed.natcal": 0.0406,
+    "natural.typed.natrest": 0.0232,
+    "natural.restored.standard": 0.0058,
+    "natural.restored.one": 0.0,
+    "natural.restored.natcal": 0.0812,
+    "natural.restored.natrest": 0.0609,
+    "news.standard.standard": 0.3522,
+    "news.standard.one": 0.2128,
+    "news.standard.natcal": 0.9013,
+    "news.standard.natrest": 0.8686,
+    "news.folded.standard": 0.0013,
+    "news.folded.one": 0.0013,
+    "news.folded.natcal": 0.0547,
+    "news.folded.natrest": 0.0334,
+    "web.standard.standard": 0.0556,
+    "web.standard.one": 0.0247,
+    "web.standard.natcal": 0.5288,
+    "web.standard.natrest": 0.465,
+    "web.folded.standard": 0.0,
+    "web.folded.one": 0.0,
+    "web.folded.natcal": 0.0473,
+    "web.folded.natrest": 0.0288
+   },
+   "auroc": {
+    "informal.standard": 0.949,
+    "informal.folded": 0.696,
+    "informal.restored": 0.93,
+    "plain.typed": 0.734,
+    "plain.restored": 0.762
+   },
+   "size": {
+    "informal.standard": [
+     400,
+     80
+    ],
+    "informal.folded": [
+     400,
+     80
+    ],
+    "informal.restored": [
+     400,
+     80
+    ],
+    "plain.typed": [
+     158,
+     40
+    ],
+    "plain.restored": [
+     158,
+     40
+    ],
+    "same.standard": [
+     158,
+     40
+    ],
+    "same.folded": [
+     158,
+     40
+    ],
+    "same.restored": [
+     158,
+     40
+    ],
+    "natural.typed": [
+     345,
+     126
+    ],
+    "natural.restored": [
+     345,
+     126
+    ],
+    "news.standard": [
+     1499,
+     300
+    ],
+    "news.folded": [
+     1499,
+     300
+    ],
+    "web.standard": [
+     486,
+     333
+    ],
+    "web.folded": [
+     486,
+     333
+    ]
+   }
+  },
+  "binoculars_Qwen3-1.7B-Base": {
+   "rates": {
+    "informal.standard.standard": [
+     0.1675,
+     0.1125,
+     0.225
+    ],
+    "informal.standard.one": [
+     0.0475,
+     0.0075,
+     0.0975
+    ],
+    "informal.standard.natcal": [
+     0.4375,
+     0.2399,
+     0.585
+    ],
+    "informal.standard.natrest": [
+     0.4075,
+     0.2975,
+     0.6625
+    ],
+    "informal.folded.standard": [
+     0.0075,
+     0.0,
+     0.02
+    ],
+    "informal.folded.one": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "informal.folded.natcal": [
+     0.1325,
+     0.0275,
+     0.235
+    ],
+    "informal.folded.natrest": [
+     0.1075,
+     0.0425,
+     0.3225
+    ],
+    "informal.restored.standard": [
+     0.1275,
+     0.0875,
+     0.1775
+    ],
+    "informal.restored.one": [
+     0.0325,
+     0.005,
+     0.08
+    ],
+    "informal.restored.natcal": [
+     0.3975,
+     0.1975,
+     0.5276
+    ],
+    "informal.restored.natrest": [
+     0.3675,
+     0.255,
+     0.61
+    ],
+    "plain.typed.standard": [
+     0.0316,
+     0.0,
+     0.0679
+    ],
+    "plain.typed.one": [
+     0.0063,
+     0.0,
+     0.037
+    ],
+    "plain.typed.natcal": [
+     0.1709,
+     0.0555,
+     0.2938
+    ],
+    "plain.typed.natrest": [
+     0.1582,
+     0.0675,
+     0.3735
+    ],
+    "plain.restored.standard": [
+     0.0506,
+     0.0182,
+     0.0938
+    ],
+    "plain.restored.one": [
+     0.0127,
+     0.0,
+     0.0385
+    ],
+    "plain.restored.natcal": [
+     0.1709,
+     0.0629,
+     0.2612
+    ],
+    "plain.restored.natrest": [
+     0.1582,
+     0.0666,
+     0.3439
+    ],
+    "same.standard.standard": [
+     0.1646,
+     0.0875,
+     0.2453
+    ],
+    "same.standard.one": [
+     0.057,
+     0.0,
+     0.1132
+    ],
+    "same.standard.natcal": [
+     0.4114,
+     0.2312,
+     0.5641
+    ],
+    "same.standard.natrest": [
+     0.3924,
+     0.2564,
+     0.6364
+    ],
+    "same.folded.standard": [
+     0.0127,
+     0.0,
+     0.0387
+    ],
+    "same.folded.one": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "same.folded.natcal": [
+     0.1582,
+     0.0325,
+     0.2468
+    ],
+    "same.folded.natrest": [
+     0.1266,
+     0.0452,
+     0.3165
+    ],
+    "same.restored.standard": [
+     0.1203,
+     0.0705,
+     0.1887
+    ],
+    "same.restored.one": [
+     0.038,
+     0.0,
+     0.0892
+    ],
+    "same.restored.natcal": [
+     0.3734,
+     0.1946,
+     0.5256
+    ],
+    "same.restored.natrest": [
+     0.3481,
+     0.2075,
+     0.5891
+    ],
+    "natural.typed.standard": [
+     0.0029,
+     0.0,
+     0.0116
+    ],
+    "natural.typed.one": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "natural.typed.natcal": [
+     0.0319,
+     0.0062,
+     0.0698
+    ],
+    "natural.typed.natrest": [
+     0.0261,
+     0.0055,
+     0.1162
+    ],
+    "natural.restored.standard": [
+     0.0058,
+     0.0,
+     0.0173
+    ],
+    "natural.restored.one": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "natural.restored.natcal": [
+     0.0551,
+     0.0159,
+     0.0889
+    ],
+    "natural.restored.natrest": [
+     0.0522,
+     0.019,
+     0.1
+    ],
+    "news.standard.standard": [
+     0.1261,
+     0.0854,
+     0.1647
+    ],
+    "news.standard.one": [
+     0.022,
+     0.0087,
+     0.0607
+    ],
+    "news.standard.natcal": [
+     0.3989,
+     0.1855,
+     0.5057
+    ],
+    "news.standard.natrest": [
+     0.3796,
+     0.2601,
+     0.6084
+    ],
+    "news.folded.standard": [
+     0.004,
+     0.0007,
+     0.0073
+    ],
+    "news.folded.one": [
+     0.0007,
+     0.0,
+     0.002
+    ],
+    "news.folded.natcal": [
+     0.0213,
+     0.0067,
+     0.0453
+    ],
+    "news.folded.natrest": [
+     0.02,
+     0.0067,
+     0.078
+    ],
+    "web.standard.standard": [
+     0.0741,
+     0.045,
+     0.1061
+    ],
+    "web.standard.one": [
+     0.0144,
+     0.0041,
+     0.0398
+    ],
+    "web.standard.natcal": [
+     0.2263,
+     0.0984,
+     0.3197
+    ],
+    "web.standard.natrest": [
+     0.216,
+     0.1355,
+     0.3919
+    ],
+    "web.folded.standard": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "web.folded.one": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "web.folded.natcal": [
+     0.0123,
+     0.0,
+     0.0467
+    ],
+    "web.folded.natrest": [
+     0.0082,
+     0.0,
+     0.0723
+    ]
+   },
+   "ties": {
+    "informal.standard.standard": 0.1675,
+    "informal.standard.one": 0.0475,
+    "informal.standard.natcal": 0.4375,
+    "informal.standard.natrest": 0.4075,
+    "informal.folded.standard": 0.0075,
+    "informal.folded.one": 0.0,
+    "informal.folded.natcal": 0.1325,
+    "informal.folded.natrest": 0.1075,
+    "informal.restored.standard": 0.1275,
+    "informal.restored.one": 0.0325,
+    "informal.restored.natcal": 0.3975,
+    "informal.restored.natrest": 0.3675,
+    "plain.typed.standard": 0.0316,
+    "plain.typed.one": 0.0063,
+    "plain.typed.natcal": 0.1709,
+    "plain.typed.natrest": 0.1582,
+    "plain.restored.standard": 0.0506,
+    "plain.restored.one": 0.0127,
+    "plain.restored.natcal": 0.1709,
+    "plain.restored.natrest": 0.1582,
+    "same.standard.standard": 0.1646,
+    "same.standard.one": 0.057,
+    "same.standard.natcal": 0.4114,
+    "same.standard.natrest": 0.3924,
+    "same.folded.standard": 0.0127,
+    "same.folded.one": 0.0,
+    "same.folded.natcal": 0.1582,
+    "same.folded.natrest": 0.1266,
+    "same.restored.standard": 0.1203,
+    "same.restored.one": 0.038,
+    "same.restored.natcal": 0.3734,
+    "same.restored.natrest": 0.3481,
+    "natural.typed.standard": 0.0029,
+    "natural.typed.one": 0.0,
+    "natural.typed.natcal": 0.0319,
+    "natural.typed.natrest": 0.0261,
+    "natural.restored.standard": 0.0058,
+    "natural.restored.one": 0.0,
+    "natural.restored.natcal": 0.0551,
+    "natural.restored.natrest": 0.0522,
+    "news.standard.standard": 0.1261,
+    "news.standard.one": 0.022,
+    "news.standard.natcal": 0.3989,
+    "news.standard.natrest": 0.3796,
+    "news.folded.standard": 0.004,
+    "news.folded.one": 0.0007,
+    "news.folded.natcal": 0.0213,
+    "news.folded.natrest": 0.02,
+    "web.standard.standard": 0.0741,
+    "web.standard.one": 0.0144,
+    "web.standard.natcal": 0.2263,
+    "web.standard.natrest": 0.216,
+    "web.folded.standard": 0.0,
+    "web.folded.one": 0.0,
+    "web.folded.natcal": 0.0123,
+    "web.folded.natrest": 0.0082
+   },
+   "auroc": {
+    "informal.standard": 0.893,
+    "informal.folded": 0.694,
+    "informal.restored": 0.876,
+    "plain.typed": 0.723,
+    "plain.restored": 0.689
+   },
+   "size": {
+    "informal.standard": [
+     400,
+     80
+    ],
+    "informal.folded": [
+     400,
+     80
+    ],
+    "informal.restored": [
+     400,
+     80
+    ],
+    "plain.typed": [
+     158,
+     40
+    ],
+    "plain.restored": [
+     158,
+     40
+    ],
+    "same.standard": [
+     158,
+     40
+    ],
+    "same.folded": [
+     158,
+     40
+    ],
+    "same.restored": [
+     158,
+     40
+    ],
+    "natural.typed": [
+     345,
+     126
+    ],
+    "natural.restored": [
+     345,
+     126
+    ],
+    "news.standard": [
+     1499,
+     300
+    ],
+    "news.folded": [
+     1499,
+     300
+    ],
+    "web.standard": [
+     486,
+     333
+    ],
+    "web.folded": [
+     486,
+     333
+    ]
+   }
+  },
+  "classifier_roberta-base-ai-text-detection-v1_70": {
+   "rates": {
+    "informal.standard.standard": [
+     0.0425,
+     0.01,
+     0.0925
+    ],
+    "informal.standard.one": [
+     0.0025,
+     0.0,
+     0.015
+    ],
+    "informal.standard.natcal": [
+     0.1175,
+     0.0,
+     0.4701
+    ],
+    "informal.standard.natrest": [
+     0.1875,
+     0.03,
+     0.6476
+    ],
+    "informal.folded.standard": [
+     0.0375,
+     0.005,
+     0.0775
+    ],
+    "informal.folded.one": [
+     0.005,
+     0.0,
+     0.015
+    ],
+    "informal.folded.natcal": [
+     0.0925,
+     0.0025,
+     0.4601
+    ],
+    "informal.folded.natrest": [
+     0.14,
+     0.0275,
+     0.6201
+    ],
+    "informal.restored.standard": [
+     0.035,
+     0.01,
+     0.0801
+    ],
+    "informal.restored.one": [
+     0.0025,
+     0.0,
+     0.015
+    ],
+    "informal.restored.natcal": [
+     0.115,
+     0.0,
+     0.4526
+    ],
+    "informal.restored.natrest": [
+     0.175,
+     0.0225,
+     0.6451
+    ],
+    "plain.typed.standard": [
+     0.038,
+     0.0,
+     0.0714
+    ],
+    "plain.typed.one": [
+     0.0,
+     0.0,
+     0.0129
+    ],
+    "plain.typed.natcal": [
+     0.057,
+     0.0,
+     0.3846
+    ],
+    "plain.typed.natrest": [
+     0.1139,
+     0.0184,
+     0.5346
+    ],
+    "plain.restored.standard": [
+     0.0316,
+     0.0,
+     0.0671
+    ],
+    "plain.restored.one": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain.restored.natcal": [
+     0.0696,
+     0.0,
+     0.2989
+    ],
+    "plain.restored.natrest": [
+     0.1076,
+     0.0184,
+     0.4473
+    ],
+    "same.standard.standard": [
+     0.0443,
+     0.0,
+     0.1234
+    ],
+    "same.standard.one": [
+     0.0,
+     0.0,
+     0.0127
+    ],
+    "same.standard.natcal": [
+     0.1329,
+     0.0,
+     0.4774
+    ],
+    "same.standard.natrest": [
+     0.1899,
+     0.0247,
+     0.6875
+    ],
+    "same.folded.standard": [
+     0.0506,
+     0.0062,
+     0.1
+    ],
+    "same.folded.one": [
+     0.0127,
+     0.0,
+     0.0312
+    ],
+    "same.folded.natcal": [
+     0.0949,
+     0.0065,
+     0.4937
+    ],
+    "same.folded.natrest": [
+     0.1329,
+     0.0318,
+     0.681
+    ],
+    "same.restored.standard": [
+     0.0316,
+     0.0,
+     0.095
+    ],
+    "same.restored.one": [
+     0.0,
+     0.0,
+     0.0128
+    ],
+    "same.restored.natcal": [
+     0.1203,
+     0.0,
+     0.4516
+    ],
+    "same.restored.natrest": [
+     0.1772,
+     0.0123,
+     0.6876
+    ],
+    "natural.typed.standard": [
+     0.0348,
+     0.014,
+     0.0612
+    ],
+    "natural.typed.one": [
+     0.0145,
+     0.0028,
+     0.0321
+    ],
+    "natural.typed.natcal": [
+     0.0522,
+     0.0128,
+     0.125
+    ],
+    "natural.typed.natrest": [
+     0.0609,
+     0.0237,
+     0.1591
+    ],
+    "natural.restored.standard": [
+     0.0116,
+     0.0028,
+     0.027
+    ],
+    "natural.restored.one": [
+     0.0058,
+     0.0,
+     0.0166
+    ],
+    "natural.restored.natcal": [
+     0.0232,
+     0.0032,
+     0.0772
+    ],
+    "natural.restored.natrest": [
+     0.029,
+     0.0056,
+     0.1386
+    ],
+    "news.standard.standard": [
+     0.026,
+     0.0107,
+     0.0527
+    ],
+    "news.standard.one": [
+     0.004,
+     0.0007,
+     0.0113
+    ],
+    "news.standard.natcal": [
+     0.0647,
+     0.0053,
+     0.2595
+    ],
+    "news.standard.natrest": [
+     0.0907,
+     0.022,
+     0.4039
+    ],
+    "news.folded.standard": [
+     0.0247,
+     0.0153,
+     0.0493
+    ],
+    "news.folded.one": [
+     0.0053,
+     0.0013,
+     0.0167
+    ],
+    "news.folded.natcal": [
+     0.056,
+     0.0073,
+     0.263
+    ],
+    "news.folded.natrest": [
+     0.0834,
+     0.0227,
+     0.4315
+    ],
+    "web.standard.standard": [
+     0.0309,
+     0.0162,
+     0.0529
+    ],
+    "web.standard.one": [
+     0.0103,
+     0.002,
+     0.0246
+    ],
+    "web.standard.natcal": [
+     0.0576,
+     0.0121,
+     0.202
+    ],
+    "web.standard.natrest": [
+     0.072,
+     0.0227,
+     0.2766
+    ],
+    "web.folded.standard": [
+     0.0267,
+     0.0123,
+     0.0481
+    ],
+    "web.folded.one": [
+     0.0103,
+     0.002,
+     0.0266
+    ],
+    "web.folded.natcal": [
+     0.0514,
+     0.0143,
+     0.1481
+    ],
+    "web.folded.natrest": [
+     0.0617,
+     0.0184,
+     0.2029
+    ]
+   },
+   "ties": {
+    "informal.standard.standard": 0.0425,
+    "informal.standard.one": 0.0025,
+    "informal.standard.natcal": 0.1175,
+    "informal.standard.natrest": 0.1875,
+    "informal.folded.standard": 0.0375,
+    "informal.folded.one": 0.005,
+    "informal.folded.natcal": 0.0925,
+    "informal.folded.natrest": 0.14,
+    "informal.restored.standard": 0.035,
+    "informal.restored.one": 0.0025,
+    "informal.restored.natcal": 0.115,
+    "informal.restored.natrest": 0.175,
+    "plain.typed.standard": 0.038,
+    "plain.typed.one": 0.0,
+    "plain.typed.natcal": 0.057,
+    "plain.typed.natrest": 0.1139,
+    "plain.restored.standard": 0.0316,
+    "plain.restored.one": 0.0,
+    "plain.restored.natcal": 0.0696,
+    "plain.restored.natrest": 0.1076,
+    "same.standard.standard": 0.0443,
+    "same.standard.one": 0.0,
+    "same.standard.natcal": 0.1329,
+    "same.standard.natrest": 0.1899,
+    "same.folded.standard": 0.0506,
+    "same.folded.one": 0.0127,
+    "same.folded.natcal": 0.0949,
+    "same.folded.natrest": 0.1329,
+    "same.restored.standard": 0.0316,
+    "same.restored.one": 0.0,
+    "same.restored.natcal": 0.1203,
+    "same.restored.natrest": 0.1772,
+    "natural.typed.standard": 0.0348,
+    "natural.typed.one": 0.0145,
+    "natural.typed.natcal": 0.0522,
+    "natural.typed.natrest": 0.0609,
+    "natural.restored.standard": 0.0116,
+    "natural.restored.one": 0.0058,
+    "natural.restored.natcal": 0.0232,
+    "natural.restored.natrest": 0.029,
+    "news.standard.standard": 0.026,
+    "news.standard.one": 0.004,
+    "news.standard.natcal": 0.0647,
+    "news.standard.natrest": 0.0907,
+    "news.folded.standard": 0.0247,
+    "news.folded.one": 0.0053,
+    "news.folded.natcal": 0.056,
+    "news.folded.natrest": 0.0834,
+    "web.standard.standard": 0.0309,
+    "web.standard.one": 0.0103,
+    "web.standard.natcal": 0.0576,
+    "web.standard.natrest": 0.072,
+    "web.folded.standard": 0.0267,
+    "web.folded.one": 0.0103,
+    "web.folded.natcal": 0.0514,
+    "web.folded.natrest": 0.0617
+   },
+   "auroc": {
+    "informal.standard": 0.868,
+    "informal.folded": 0.838,
+    "informal.restored": 0.866,
+    "plain.typed": 0.814,
+    "plain.restored": 0.771
+   },
+   "size": {
+    "informal.standard": [
+     400,
+     80
+    ],
+    "informal.folded": [
+     400,
+     80
+    ],
+    "informal.restored": [
+     400,
+     80
+    ],
+    "plain.typed": [
+     158,
+     40
+    ],
+    "plain.restored": [
+     158,
+     40
+    ],
+    "same.standard": [
+     158,
+     40
+    ],
+    "same.folded": [
+     158,
+     40
+    ],
+    "same.restored": [
+     158,
+     40
+    ],
+    "natural.typed": [
+     345,
+     126
+    ],
+    "natural.restored": [
+     345,
+     126
+    ],
+    "news.standard": [
+     1499,
+     300
+    ],
+    "news.folded": [
+     1499,
+     300
+    ],
+    "web.standard": [
+     486,
+     333
+    ],
+    "web.folded": [
+     486,
+     333
+    ]
+   }
+  },
+  "classifier_chatgpt-detector-roberta_70": {
+   "rates": {
+    "informal.standard.standard": [
+     0.015,
+     0.0025,
+     0.03
+    ],
+    "informal.standard.one": [
+     0.0,
+     0.0,
+     0.005
+    ],
+    "informal.standard.natcal": [
+     0.0,
+     0.0,
+     0.0426
+    ],
+    "informal.standard.natrest": [
+     0.0,
+     0.0,
+     0.0075
+    ],
+    "informal.folded.standard": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "informal.folded.one": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "informal.folded.natcal": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "informal.folded.natrest": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "informal.restored.standard": [
+     0.015,
+     0.0025,
+     0.03
+    ],
+    "informal.restored.one": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "informal.restored.natcal": [
+     0.0,
+     0.0,
+     0.0401
+    ],
+    "informal.restored.natrest": [
+     0.0,
+     0.0,
+     0.0001
+    ],
+    "plain.typed.standard": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain.typed.one": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain.typed.natcal": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain.typed.natrest": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain.restored.standard": [
+     0.0063,
+     0.0,
+     0.0197
+    ],
+    "plain.restored.one": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain.restored.natcal": [
+     0.0,
+     0.0,
+     0.0256
+    ],
+    "plain.restored.natrest": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "same.standard.standard": [
+     0.0253,
+     0.0,
+     0.0526
+    ],
+    "same.standard.one": [
+     0.0,
+     0.0,
+     0.0123
+    ],
+    "same.standard.natcal": [
+     0.0,
+     0.0,
+     0.0556
+    ],
+    "same.standard.natrest": [
+     0.0,
+     0.0,
+     0.0128
+    ],
+    "same.folded.standard": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "same.folded.one": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "same.folded.natcal": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "same.folded.natrest": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "same.restored.standard": [
+     0.0253,
+     0.0,
+     0.0592
+    ],
+    "same.restored.one": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "same.restored.natcal": [
+     0.0,
+     0.0,
+     0.0573
+    ],
+    "same.restored.natrest": [
+     0.0,
+     0.0,
+     0.0002
+    ],
+    "natural.typed.standard": [
+     0.029,
+     0.0115,
+     0.0501
+    ],
+    "natural.typed.one": [
+     0.0174,
+     0.0054,
+     0.0377
+    ],
+    "natural.typed.natcal": [
+     0.029,
+     0.0058,
+     0.0528
+    ],
+    "natural.typed.natrest": [
+     0.0116,
+     0.0029,
+     0.0403
+    ],
+    "natural.restored.standard": [
+     0.0696,
+     0.0362,
+     0.1044
+    ],
+    "natural.restored.one": [
+     0.0232,
+     0.006,
+     0.0467
+    ],
+    "natural.restored.natcal": [
+     0.0261,
+     0.0034,
+     0.1222
+    ],
+    "natural.restored.natrest": [
+     0.0145,
+     0.0031,
+     0.0525
+    ],
+    "news.standard.standard": [
+     0.02,
+     0.008,
+     0.0307
+    ],
+    "news.standard.one": [
+     0.0027,
+     0.0,
+     0.0067
+    ],
+    "news.standard.natcal": [
+     0.004,
+     0.0,
+     0.0387
+    ],
+    "news.standard.natrest": [
+     0.0,
+     0.0,
+     0.0093
+    ],
+    "news.folded.standard": [
+     0.0007,
+     0.0,
+     0.002
+    ],
+    "news.folded.one": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "news.folded.natcal": [
+     0.0,
+     0.0,
+     0.002
+    ],
+    "news.folded.natrest": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "web.standard.standard": [
+     0.0823,
+     0.0422,
+     0.1064
+    ],
+    "web.standard.one": [
+     0.0144,
+     0.0021,
+     0.0352
+    ],
+    "web.standard.natcal": [
+     0.0226,
+     0.002,
+     0.1184
+    ],
+    "web.standard.natrest": [
+     0.0041,
+     0.0,
+     0.0457
+    ],
+    "web.folded.standard": [
+     0.0185,
+     0.0042,
+     0.0326
+    ],
+    "web.folded.one": [
+     0.0021,
+     0.0,
+     0.0123
+    ],
+    "web.folded.natcal": [
+     0.0082,
+     0.0,
+     0.0335
+    ],
+    "web.folded.natrest": [
+     0.0,
+     0.0,
+     0.0157
+    ]
+   },
+   "ties": {
+    "informal.standard.standard": 0.015,
+    "informal.standard.one": 0.0,
+    "informal.standard.natcal": 0.0,
+    "informal.standard.natrest": 0.0,
+    "informal.folded.standard": 0.0,
+    "informal.folded.one": 0.0,
+    "informal.folded.natcal": 0.0,
+    "informal.folded.natrest": 0.0,
+    "informal.restored.standard": 0.015,
+    "informal.restored.one": 0.0,
+    "informal.restored.natcal": 0.0,
+    "informal.restored.natrest": 0.0,
+    "plain.typed.standard": 0.0,
+    "plain.typed.one": 0.0,
+    "plain.typed.natcal": 0.0,
+    "plain.typed.natrest": 0.0,
+    "plain.restored.standard": 0.0063,
+    "plain.restored.one": 0.0,
+    "plain.restored.natcal": 0.0,
+    "plain.restored.natrest": 0.0,
+    "same.standard.standard": 0.0253,
+    "same.standard.one": 0.0,
+    "same.standard.natcal": 0.0,
+    "same.standard.natrest": 0.0,
+    "same.folded.standard": 0.0,
+    "same.folded.one": 0.0,
+    "same.folded.natcal": 0.0,
+    "same.folded.natrest": 0.0,
+    "same.restored.standard": 0.0253,
+    "same.restored.one": 0.0,
+    "same.restored.natcal": 0.0,
+    "same.restored.natrest": 0.0,
+    "natural.typed.standard": 0.029,
+    "natural.typed.one": 0.0174,
+    "natural.typed.natcal": 0.029,
+    "natural.typed.natrest": 0.0116,
+    "natural.restored.standard": 0.0696,
+    "natural.restored.one": 0.0232,
+    "natural.restored.natcal": 0.0261,
+    "natural.restored.natrest": 0.0145,
+    "news.standard.standard": 0.02,
+    "news.standard.one": 0.0027,
+    "news.standard.natcal": 0.004,
+    "news.standard.natrest": 0.0,
+    "news.folded.standard": 0.0007,
+    "news.folded.one": 0.0,
+    "news.folded.natcal": 0.0,
+    "news.folded.natrest": 0.0,
+    "web.standard.standard": 0.0823,
+    "web.standard.one": 0.0144,
+    "web.standard.natcal": 0.0226,
+    "web.standard.natrest": 0.0041,
+    "web.folded.standard": 0.0185,
+    "web.folded.one": 0.0021,
+    "web.folded.natcal": 0.0082,
+    "web.folded.natrest": 0.0
+   },
+   "auroc": {
+    "informal.standard": 0.59,
+    "informal.folded": 0.538,
+    "informal.restored": 0.589,
+    "plain.typed": 0.529,
+    "plain.restored": 0.541
+   },
+   "size": {
+    "informal.standard": [
+     400,
+     80
+    ],
+    "informal.folded": [
+     400,
+     80
+    ],
+    "informal.restored": [
+     400,
+     80
+    ],
+    "plain.typed": [
+     158,
+     40
+    ],
+    "plain.restored": [
+     158,
+     40
+    ],
+    "same.standard": [
+     158,
+     40
+    ],
+    "same.folded": [
+     158,
+     40
+    ],
+    "same.restored": [
+     158,
+     40
+    ],
+    "natural.typed": [
+     345,
+     126
+    ],
+    "natural.restored": [
+     345,
+     126
+    ],
+    "news.standard": [
+     1499,
+     300
+    ],
+    "news.folded": [
+     1499,
+     300
+    ],
+    "web.standard": [
+     486,
+     333
+    ],
+    "web.folded": [
+     486,
+     333
+    ]
+   }
+  },
+  "trained_xlm-roberta-base_standard": {
+   "rates": {
+    "informal.standard.standard": [
+     0.5808,
+     0.4183,
+     0.7475
+    ],
+    "informal.standard.one": [
+     0.1683,
+     0.0692,
+     0.3092
+    ],
+    "informal.standard.natcal": [
+     0.8467,
+     0.8075,
+     0.8809
+    ],
+    "informal.standard.natrest": [
+     0.9392,
+     0.9066,
+     0.9675
+    ],
+    "informal.folded.standard": [
+     0.0,
+     0.0,
+     0.0033
+    ],
+    "informal.folded.one": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "informal.folded.natcal": [
+     0.0067,
+     0.0017,
+     0.0158
+    ],
+    "informal.folded.natrest": [
+     0.1017,
+     0.0292,
+     0.205
+    ],
+    "informal.restored.standard": [
+     0.555,
+     0.3942,
+     0.7208
+    ],
+    "informal.restored.one": [
+     0.1542,
+     0.0617,
+     0.29
+    ],
+    "informal.restored.natcal": [
+     0.8217,
+     0.7783,
+     0.8625
+    ],
+    "informal.restored.natrest": [
+     0.9208,
+     0.885,
+     0.955
+    ],
+    "plain.typed.standard": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain.typed.one": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain.typed.natcal": [
+     0.0148,
+     0.0042,
+     0.0285
+    ],
+    "plain.typed.natrest": [
+     0.0928,
+     0.0344,
+     0.1781
+    ],
+    "plain.restored.standard": [
+     0.0865,
+     0.0271,
+     0.2068
+    ],
+    "plain.restored.one": [
+     0.0105,
+     0.0,
+     0.0352
+    ],
+    "plain.restored.natcal": [
+     0.3038,
+     0.2363,
+     0.3779
+    ],
+    "plain.restored.natrest": [
+     0.4599,
+     0.3781,
+     0.5773
+    ],
+    "same.standard.standard": [
+     0.5127,
+     0.3249,
+     0.7134
+    ],
+    "same.standard.one": [
+     0.1224,
+     0.0452,
+     0.2396
+    ],
+    "same.standard.natcal": [
+     0.8059,
+     0.7432,
+     0.8604
+    ],
+    "same.standard.natrest": [
+     0.9114,
+     0.8581,
+     0.9596
+    ],
+    "same.folded.standard": [
+     0.0,
+     0.0,
+     0.0062
+    ],
+    "same.folded.one": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "same.folded.natcal": [
+     0.0021,
+     0.0,
+     0.0068
+    ],
+    "same.folded.natrest": [
+     0.1055,
+     0.0323,
+     0.2272
+    ],
+    "same.restored.standard": [
+     0.4958,
+     0.3032,
+     0.6863
+    ],
+    "same.restored.one": [
+     0.1203,
+     0.0389,
+     0.2289
+    ],
+    "same.restored.natcal": [
+     0.7911,
+     0.7187,
+     0.8496
+    ],
+    "same.restored.natrest": [
+     0.8966,
+     0.8423,
+     0.9509
+    ],
+    "natural.typed.standard": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "natural.typed.one": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "natural.typed.natcal": [
+     0.0425,
+     0.0156,
+     0.1019
+    ],
+    "natural.typed.natrest": [
+     0.4271,
+     0.3223,
+     0.5521
+    ],
+    "natural.restored.standard": [
+     0.0019,
+     0.0,
+     0.0063
+    ],
+    "natural.restored.one": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "natural.restored.natcal": [
+     0.0116,
+     0.002,
+     0.0235
+    ],
+    "natural.restored.natrest": [
+     0.0589,
+     0.0301,
+     0.1158
+    ],
+    "news.standard.standard": [
+     0.9593,
+     0.935,
+     0.9762
+    ],
+    "news.standard.one": [
+     0.8346,
+     0.7431,
+     0.9022
+    ],
+    "news.standard.natcal": [
+     0.9827,
+     0.9744,
+     0.9893
+    ],
+    "news.standard.natrest": [
+     0.988,
+     0.9815,
+     0.9938
+    ],
+    "news.folded.standard": [
+     0.0338,
+     0.0136,
+     0.0701
+    ],
+    "news.folded.one": [
+     0.0033,
+     0.0,
+     0.0093
+    ],
+    "news.folded.natcal": [
+     0.1274,
+     0.1047,
+     0.1562
+    ],
+    "news.folded.natrest": [
+     0.266,
+     0.1898,
+     0.3471
+    ],
+    "web.standard.standard": [
+     0.0542,
+     0.0333,
+     0.0915
+    ],
+    "web.standard.one": [
+     0.0185,
+     0.0055,
+     0.0352
+    ],
+    "web.standard.natcal": [
+     0.1132,
+     0.0866,
+     0.1397
+    ],
+    "web.standard.natrest": [
+     0.1879,
+     0.151,
+     0.2801
+    ],
+    "web.folded.standard": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "web.folded.one": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "web.folded.natcal": [
+     0.011,
+     0.0033,
+     0.028
+    ],
+    "web.folded.natrest": [
+     0.1996,
+     0.1402,
+     0.2963
+    ]
+   },
+   "ties": {
+    "informal.standard.standard": 0.5833,
+    "informal.standard.one": 0.19,
+    "informal.standard.natcal": 0.8475,
+    "informal.standard.natrest": 0.9425,
+    "informal.folded.standard": 0.0,
+    "informal.folded.one": 0.0,
+    "informal.folded.natcal": 0.0075,
+    "informal.folded.natrest": 0.115,
+    "informal.restored.standard": 0.5567,
+    "informal.restored.one": 0.1792,
+    "informal.restored.natcal": 0.8225,
+    "informal.restored.natrest": 0.9225,
+    "plain.typed.standard": 0.0,
+    "plain.typed.one": 0.0,
+    "plain.typed.natcal": 0.0148,
+    "plain.typed.natrest": 0.1034,
+    "plain.restored.standard": 0.0865,
+    "plain.restored.one": 0.0105,
+    "plain.restored.natcal": 0.308,
+    "plain.restored.natrest": 0.4726,
+    "same.standard.standard": 0.5169,
+    "same.standard.one": 0.135,
+    "same.standard.natcal": 0.8059,
+    "same.standard.natrest": 0.9156,
+    "same.folded.standard": 0.0,
+    "same.folded.one": 0.0,
+    "same.folded.natcal": 0.0021,
+    "same.folded.natrest": 0.1245,
+    "same.restored.standard": 0.5,
+    "same.restored.one": 0.1329,
+    "same.restored.natcal": 0.7911,
+    "same.restored.natrest": 0.8987,
+    "natural.typed.standard": 0.0,
+    "natural.typed.one": 0.0,
+    "natural.typed.natcal": 0.0464,
+    "natural.typed.natrest": 0.4444,
+    "natural.restored.standard": 0.0019,
+    "natural.restored.one": 0.0,
+    "natural.restored.natcal": 0.0116,
+    "natural.restored.natrest": 0.0618,
+    "news.standard.standard": 0.9593,
+    "news.standard.one": 0.8581,
+    "news.standard.natcal": 0.9829,
+    "news.standard.natrest": 0.9884,
+    "news.folded.standard": 0.034,
+    "news.folded.one": 0.0038,
+    "news.folded.natcal": 0.1274,
+    "news.folded.natrest": 0.2766,
+    "web.standard.standard": 0.0542,
+    "web.standard.one": 0.0185,
+    "web.standard.natcal": 0.1132,
+    "web.standard.natrest": 0.19,
+    "web.folded.standard": 0.0,
+    "web.folded.one": 0.0,
+    "web.folded.natcal": 0.011,
+    "web.folded.natrest": 0.2112
+   },
+   "auroc": {
+    "informal.standard": 0.984,
+    "informal.folded": 0.268,
+    "informal.restored": 0.978,
+    "plain.typed": 0.239,
+    "plain.restored": 0.815
+   },
+   "size": {
+    "informal.standard": [
+     400,
+     80
+    ],
+    "informal.folded": [
+     400,
+     80
+    ],
+    "informal.restored": [
+     400,
+     80
+    ],
+    "plain.typed": [
+     158,
+     40
+    ],
+    "plain.restored": [
+     158,
+     40
+    ],
+    "same.standard": [
+     158,
+     40
+    ],
+    "same.folded": [
+     158,
+     40
+    ],
+    "same.restored": [
+     158,
+     40
+    ],
+    "natural.typed": [
+     345,
+     126
+    ],
+    "natural.restored": [
+     345,
+     126
+    ],
+    "news.standard": [
+     1499,
+     300
+    ],
+    "news.folded": [
+     1499,
+     300
+    ],
+    "web.standard": [
+     486,
+     333
+    ],
+    "web.folded": [
+     486,
+     333
+    ]
+   }
+  },
+  "trained_xlm-roberta-base_both": {
+   "rates": {
+    "informal.standard.standard": [
+     0.5375,
+     0.3399,
+     0.67
+    ],
+    "informal.standard.one": [
+     0.1183,
+     0.0408,
+     0.26
+    ],
+    "informal.standard.natcal": [
+     0.8442,
+     0.7933,
+     0.8817
+    ],
+    "informal.standard.natrest": [
+     0.8625,
+     0.795,
+     0.8975
+    ],
+    "informal.folded.standard": [
+     0.5292,
+     0.3233,
+     0.6759
+    ],
+    "informal.folded.one": [
+     0.1275,
+     0.0466,
+     0.2542
+    ],
+    "informal.folded.natcal": [
+     0.8408,
+     0.7841,
+     0.8875
+    ],
+    "informal.folded.natrest": [
+     0.8692,
+     0.8058,
+     0.9075
+    ],
+    "informal.restored.standard": [
+     0.5242,
+     0.3308,
+     0.6558
+    ],
+    "informal.restored.one": [
+     0.1158,
+     0.0367,
+     0.255
+    ],
+    "informal.restored.natcal": [
+     0.8425,
+     0.7917,
+     0.8792
+    ],
+    "informal.restored.natrest": [
+     0.8592,
+     0.795,
+     0.8925
+    ],
+    "plain.typed.standard": [
+     0.2004,
+     0.099,
+     0.3103
+    ],
+    "plain.typed.one": [
+     0.0338,
+     0.0065,
+     0.0843
+    ],
+    "plain.typed.natcal": [
+     0.5042,
+     0.4118,
+     0.5888
+    ],
+    "plain.typed.natrest": [
+     0.5359,
+     0.4161,
+     0.6319
+    ],
+    "plain.restored.standard": [
+     0.1456,
+     0.071,
+     0.2566
+    ],
+    "plain.restored.one": [
+     0.0232,
+     0.0,
+     0.0711
+    ],
+    "plain.restored.natcal": [
+     0.4599,
+     0.3561,
+     0.5385
+    ],
+    "plain.restored.natrest": [
+     0.4831,
+     0.3506,
+     0.5849
+    ],
+    "same.standard.standard": [
+     0.443,
+     0.2599,
+     0.6191
+    ],
+    "same.standard.one": [
+     0.0802,
+     0.0108,
+     0.2073
+    ],
+    "same.standard.natcal": [
+     0.8165,
+     0.7387,
+     0.8663
+    ],
+    "same.standard.natrest": [
+     0.8354,
+     0.7394,
+     0.886
+    ],
+    "same.folded.standard": [
+     0.443,
+     0.253,
+     0.6125
+    ],
+    "same.folded.one": [
+     0.0907,
+     0.0289,
+     0.1941
+    ],
+    "same.folded.natcal": [
+     0.8207,
+     0.7329,
+     0.8693
+    ],
+    "same.folded.natrest": [
+     0.8397,
+     0.7505,
+     0.8911
+    ],
+    "same.restored.standard": [
+     0.4325,
+     0.25,
+     0.6059
+    ],
+    "same.restored.one": [
+     0.0802,
+     0.012,
+     0.1972
+    ],
+    "same.restored.natcal": [
+     0.8101,
+     0.7393,
+     0.8658
+    ],
+    "same.restored.natrest": [
+     0.8376,
+     0.7386,
+     0.881
+    ],
+    "natural.typed.standard": [
+     0.0068,
+     0.0,
+     0.0165
+    ],
+    "natural.typed.one": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "natural.typed.natcal": [
+     0.0773,
+     0.037,
+     0.1232
+    ],
+    "natural.typed.natrest": [
+     0.0986,
+     0.0569,
+     0.164
+    ],
+    "natural.restored.standard": [
+     0.0087,
+     0.0,
+     0.0211
+    ],
+    "natural.restored.one": [
+     0.0,
+     0.0,
+     0.0018
+    ],
+    "natural.restored.natcal": [
+     0.0618,
+     0.0283,
+     0.0993
+    ],
+    "natural.restored.natrest": [
+     0.0783,
+     0.0387,
+     0.1314
+    ],
+    "news.standard.standard": [
+     0.9546,
+     0.922,
+     0.9716
+    ],
+    "news.standard.one": [
+     0.8303,
+     0.7435,
+     0.9016
+    ],
+    "news.standard.natcal": [
+     0.9833,
+     0.9744,
+     0.99
+    ],
+    "news.standard.natrest": [
+     0.986,
+     0.976,
+     0.9913
+    ],
+    "news.folded.standard": [
+     0.9504,
+     0.9164,
+     0.9678
+    ],
+    "news.folded.one": [
+     0.8279,
+     0.7369,
+     0.8956
+    ],
+    "news.folded.natcal": [
+     0.9807,
+     0.972,
+     0.9867
+    ],
+    "news.folded.natrest": [
+     0.982,
+     0.9742,
+     0.988
+    ],
+    "web.standard.standard": [
+     0.0549,
+     0.0311,
+     0.0966
+    ],
+    "web.standard.one": [
+     0.0151,
+     0.0041,
+     0.032
+    ],
+    "web.standard.natcal": [
+     0.2627,
+     0.189,
+     0.3185
+    ],
+    "web.standard.natrest": [
+     0.2826,
+     0.2083,
+     0.3509
+    ],
+    "web.folded.standard": [
+     0.0521,
+     0.0278,
+     0.0838
+    ],
+    "web.folded.one": [
+     0.0103,
+     0.0021,
+     0.0249
+    ],
+    "web.folded.natcal": [
+     0.2805,
+     0.1976,
+     0.3585
+    ],
+    "web.folded.natrest": [
+     0.3368,
+     0.2505,
+     0.4031
+    ]
+   },
+   "ties": {
+    "informal.standard.standard": 0.5383,
+    "informal.standard.one": 0.1225,
+    "informal.standard.natcal": 0.85,
+    "informal.standard.natrest": 0.8683,
+    "informal.folded.standard": 0.5292,
+    "informal.folded.one": 0.1317,
+    "informal.folded.natcal": 0.8483,
+    "informal.folded.natrest": 0.8733,
+    "informal.restored.standard": 0.5242,
+    "informal.restored.one": 0.1225,
+    "informal.restored.natcal": 0.8475,
+    "informal.restored.natrest": 0.8633,
+    "plain.typed.standard": 0.2004,
+    "plain.typed.one": 0.0338,
+    "plain.typed.natcal": 0.5127,
+    "plain.typed.natrest": 0.557,
+    "plain.restored.standard": 0.1456,
+    "plain.restored.one": 0.0232,
+    "plain.restored.natcal": 0.4895,
+    "plain.restored.natrest": 0.4937,
+    "same.standard.standard": 0.443,
+    "same.standard.one": 0.0823,
+    "same.standard.natcal": 0.827,
+    "same.standard.natrest": 0.8418,
+    "same.folded.standard": 0.443,
+    "same.folded.one": 0.0928,
+    "same.folded.natcal": 0.8312,
+    "same.folded.natrest": 0.8439,
+    "same.restored.standard": 0.4325,
+    "same.restored.one": 0.0823,
+    "same.restored.natcal": 0.8165,
+    "same.restored.natrest": 0.8481,
+    "natural.typed.standard": 0.0068,
+    "natural.typed.one": 0.0,
+    "natural.typed.natcal": 0.0976,
+    "natural.typed.natrest": 0.1043,
+    "natural.restored.standard": 0.0087,
+    "natural.restored.one": 0.0,
+    "natural.restored.natcal": 0.0705,
+    "natural.restored.natrest": 0.0841,
+    "news.standard.standard": 0.9546,
+    "news.standard.one": 0.8361,
+    "news.standard.natcal": 0.9847,
+    "news.standard.natrest": 0.9864,
+    "news.folded.standard": 0.9504,
+    "news.folded.one": 0.8312,
+    "news.folded.natcal": 0.9809,
+    "news.folded.natrest": 0.9827,
+    "web.standard.standard": 0.0549,
+    "web.standard.one": 0.0151,
+    "web.standard.natcal": 0.2771,
+    "web.standard.natrest": 0.3018,
+    "web.folded.standard": 0.0521,
+    "web.folded.one": 0.0103,
+    "web.folded.natcal": 0.2922,
+    "web.folded.natrest": 0.3484
+   },
+   "auroc": {
+    "informal.standard": 0.953,
+    "informal.folded": 0.954,
+    "informal.restored": 0.951,
+    "plain.typed": 0.828,
+    "plain.restored": 0.807
+   },
+   "size": {
+    "informal.standard": [
+     400,
+     80
+    ],
+    "informal.folded": [
+     400,
+     80
+    ],
+    "informal.restored": [
+     400,
+     80
+    ],
+    "plain.typed": [
+     158,
+     40
+    ],
+    "plain.restored": [
+     158,
+     40
+    ],
+    "same.standard": [
+     158,
+     40
+    ],
+    "same.folded": [
+     158,
+     40
+    ],
+    "same.restored": [
+     158,
+     40
+    ],
+    "natural.typed": [
+     345,
+     126
+    ],
+    "natural.restored": [
+     345,
+     126
+    ],
+    "news.standard": [
+     1499,
+     300
+    ],
+    "news.folded": [
+     1499,
+     300
+    ],
+    "web.standard": [
+     486,
+     333
+    ],
+    "web.folded": [
+     486,
+     333
+    ]
+   }
+  },
+  "trained_mdeberta-v3-base_standard": {
+   "rates": {
+    "informal.standard.standard": [
+     0.645,
+     0.5341,
+     0.7825
+    ],
+    "informal.standard.one": [
+     0.2167,
+     0.1466,
+     0.4259
+    ],
+    "informal.standard.natcal": [
+     0.83,
+     0.7808,
+     0.88
+    ],
+    "informal.standard.natrest": [
+     0.8442,
+     0.7942,
+     0.8767
+    ],
+    "informal.folded.standard": [
+     0.2175,
+     0.1475,
+     0.3442
+    ],
+    "informal.folded.one": [
+     0.0358,
+     0.0142,
+     0.1067
+    ],
+    "informal.folded.natcal": [
+     0.4775,
+     0.41,
+     0.5833
+    ],
+    "informal.folded.natrest": [
+     0.53,
+     0.4317,
+     0.5867
+    ],
+    "informal.restored.standard": [
+     0.5683,
+     0.46,
+     0.7033
+    ],
+    "informal.restored.one": [
+     0.1658,
+     0.1133,
+     0.3625
+    ],
+    "informal.restored.natcal": [
+     0.76,
+     0.7067,
+     0.8192
+    ],
+    "informal.restored.natrest": [
+     0.7867,
+     0.7275,
+     0.82
+    ],
+    "plain.typed.standard": [
+     0.0295,
+     0.0066,
+     0.1021
+    ],
+    "plain.typed.one": [
+     0.0,
+     0.0,
+     0.0062
+    ],
+    "plain.typed.natcal": [
+     0.2257,
+     0.1456,
+     0.3032
+    ],
+    "plain.typed.natrest": [
+     0.2553,
+     0.1645,
+     0.3206
+    ],
+    "plain.restored.standard": [
+     0.0506,
+     0.0125,
+     0.1974
+    ],
+    "plain.restored.one": [
+     0.0063,
+     0.0,
+     0.0265
+    ],
+    "plain.restored.natcal": [
+     0.3186,
+     0.23,
+     0.4217
+    ],
+    "plain.restored.natrest": [
+     0.3671,
+     0.2574,
+     0.4292
+    ],
+    "same.standard.standard": [
+     0.597,
+     0.4464,
+     0.7613
+    ],
+    "same.standard.one": [
+     0.1646,
+     0.0989,
+     0.3521
+    ],
+    "same.standard.natcal": [
+     0.8059,
+     0.7358,
+     0.8786
+    ],
+    "same.standard.natrest": [
+     0.8249,
+     0.7528,
+     0.8758
+    ],
+    "same.folded.standard": [
+     0.1667,
+     0.0946,
+     0.2901
+    ],
+    "same.folded.one": [
+     0.0295,
+     0.0061,
+     0.0876
+    ],
+    "same.folded.natcal": [
+     0.4283,
+     0.3291,
+     0.5451
+    ],
+    "same.folded.natrest": [
+     0.4768,
+     0.3513,
+     0.5563
+    ],
+    "same.restored.standard": [
+     0.5084,
+     0.3785,
+     0.6625
+    ],
+    "same.restored.one": [
+     0.1329,
+     0.0806,
+     0.3015
+    ],
+    "same.restored.natcal": [
+     0.7194,
+     0.6512,
+     0.8028
+    ],
+    "same.restored.natrest": [
+     0.7616,
+     0.6667,
+     0.8063
+    ],
+    "natural.typed.standard": [
+     0.0,
+     0.0,
+     0.0223
+    ],
+    "natural.typed.one": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "natural.typed.natcal": [
+     0.0435,
+     0.0232,
+     0.0887
+    ],
+    "natural.typed.natrest": [
+     0.0618,
+     0.0246,
+     0.1003
+    ],
+    "natural.restored.standard": [
+     0.0029,
+     0.0,
+     0.0386
+    ],
+    "natural.restored.one": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "natural.restored.natcal": [
+     0.0502,
+     0.0259,
+     0.1065
+    ],
+    "natural.restored.natrest": [
+     0.0609,
+     0.0269,
+     0.0996
+    ],
+    "news.standard.standard": [
+     0.9775,
+     0.9677,
+     0.9878
+    ],
+    "news.standard.one": [
+     0.9288,
+     0.8826,
+     0.9658
+    ],
+    "news.standard.natcal": [
+     0.9867,
+     0.9795,
+     0.9927
+    ],
+    "news.standard.natrest": [
+     0.9873,
+     0.9804,
+     0.9927
+    ],
+    "news.folded.standard": [
+     0.8828,
+     0.84,
+     0.9288
+    ],
+    "news.folded.one": [
+     0.5866,
+     0.4647,
+     0.7852
+    ],
+    "news.folded.natcal": [
+     0.9464,
+     0.9313,
+     0.9615
+    ],
+    "news.folded.natrest": [
+     0.9497,
+     0.9346,
+     0.9595
+    ],
+    "web.standard.standard": [
+     0.0604,
+     0.0368,
+     0.0993
+    ],
+    "web.standard.one": [
+     0.011,
+     0.0035,
+     0.0341
+    ],
+    "web.standard.natcal": [
+     0.118,
+     0.0908,
+     0.1557
+    ],
+    "web.standard.natrest": [
+     0.1317,
+     0.0969,
+     0.1629
+    ],
+    "web.folded.standard": [
+     0.0103,
+     0.0027,
+     0.0207
+    ],
+    "web.folded.one": [
+     0.0021,
+     0.0,
+     0.0081
+    ],
+    "web.folded.natcal": [
+     0.0638,
+     0.0419,
+     0.0896
+    ],
+    "web.folded.natrest": [
+     0.0789,
+     0.0437,
+     0.1036
+    ]
+   },
+   "ties": {
+    "informal.standard.standard": 0.645,
+    "informal.standard.one": 0.2183,
+    "informal.standard.natcal": 0.8333,
+    "informal.standard.natrest": 0.8483,
+    "informal.folded.standard": 0.2175,
+    "informal.folded.one": 0.0367,
+    "informal.folded.natcal": 0.4842,
+    "informal.folded.natrest": 0.5408,
+    "informal.restored.standard": 0.5692,
+    "informal.restored.one": 0.1675,
+    "informal.restored.natcal": 0.7642,
+    "informal.restored.natrest": 0.7925,
+    "plain.typed.standard": 0.0295,
+    "plain.typed.one": 0.0,
+    "plain.typed.natcal": 0.2321,
+    "plain.typed.natrest": 0.2595,
+    "plain.restored.standard": 0.0506,
+    "plain.restored.one": 0.0063,
+    "plain.restored.natcal": 0.327,
+    "plain.restored.natrest": 0.3734,
+    "same.standard.standard": 0.597,
+    "same.standard.one": 0.1646,
+    "same.standard.natcal": 0.8122,
+    "same.standard.natrest": 0.8333,
+    "same.folded.standard": 0.1667,
+    "same.folded.one": 0.0316,
+    "same.folded.natcal": 0.4388,
+    "same.folded.natrest": 0.4916,
+    "same.restored.standard": 0.5105,
+    "same.restored.one": 0.1329,
+    "same.restored.natcal": 0.7278,
+    "same.restored.natrest": 0.7658,
+    "natural.typed.standard": 0.0,
+    "natural.typed.one": 0.0,
+    "natural.typed.natcal": 0.0454,
+    "natural.typed.natrest": 0.0696,
+    "natural.restored.standard": 0.0029,
+    "natural.restored.one": 0.0,
+    "natural.restored.natcal": 0.0551,
+    "natural.restored.natrest": 0.0676,
+    "news.standard.standard": 0.9775,
+    "news.standard.one": 0.9291,
+    "news.standard.natcal": 0.9867,
+    "news.standard.natrest": 0.9875,
+    "news.folded.standard": 0.8828,
+    "news.folded.one": 0.5917,
+    "news.folded.natcal": 0.9475,
+    "news.folded.natrest": 0.9509,
+    "web.standard.standard": 0.0604,
+    "web.standard.one": 0.0117,
+    "web.standard.natcal": 0.1207,
+    "web.standard.natrest": 0.1365,
+    "web.folded.standard": 0.0103,
+    "web.folded.one": 0.0021,
+    "web.folded.natcal": 0.0672,
+    "web.folded.natrest": 0.0837
+   },
+   "auroc": {
+    "informal.standard": 0.951,
+    "informal.folded": 0.821,
+    "informal.restored": 0.922,
+    "plain.typed": 0.646,
+    "plain.restored": 0.689
+   },
+   "size": {
+    "informal.standard": [
+     400,
+     80
+    ],
+    "informal.folded": [
+     400,
+     80
+    ],
+    "informal.restored": [
+     400,
+     80
+    ],
+    "plain.typed": [
+     158,
+     40
+    ],
+    "plain.restored": [
+     158,
+     40
+    ],
+    "same.standard": [
+     158,
+     40
+    ],
+    "same.folded": [
+     158,
+     40
+    ],
+    "same.restored": [
+     158,
+     40
+    ],
+    "natural.typed": [
+     345,
+     126
+    ],
+    "natural.restored": [
+     345,
+     126
+    ],
+    "news.standard": [
+     1499,
+     300
+    ],
+    "news.folded": [
+     1499,
+     300
+    ],
+    "web.standard": [
+     486,
+     333
+    ],
+    "web.folded": [
+     486,
+     333
+    ]
+   }
+  },
+  "trained_mdeberta-v3-base_both": {
+   "rates": {
+    "informal.standard.standard": [
+     0.7292,
+     0.5875,
+     0.8058
+    ],
+    "informal.standard.one": [
+     0.2333,
+     0.165,
+     0.455
+    ],
+    "informal.standard.natcal": [
+     0.8825,
+     0.83,
+     0.9158
+    ],
+    "informal.standard.natrest": [
+     0.89,
+     0.8325,
+     0.9208
+    ],
+    "informal.folded.standard": [
+     0.6992,
+     0.55,
+     0.7742
+    ],
+    "informal.folded.one": [
+     0.2533,
+     0.18,
+     0.4309
+    ],
+    "informal.folded.natcal": [
+     0.8383,
+     0.7792,
+     0.8733
+    ],
+    "informal.folded.natrest": [
+     0.8408,
+     0.78,
+     0.8775
+    ],
+    "informal.restored.standard": [
+     0.6867,
+     0.56,
+     0.7717
+    ],
+    "informal.restored.one": [
+     0.2083,
+     0.1475,
+     0.4268
+    ],
+    "informal.restored.natcal": [
+     0.8542,
+     0.79,
+     0.89
+    ],
+    "informal.restored.natrest": [
+     0.8617,
+     0.7967,
+     0.8967
+    ],
+    "plain.typed.standard": [
+     0.2932,
+     0.1738,
+     0.3947
+    ],
+    "plain.typed.one": [
+     0.0527,
+     0.0169,
+     0.1316
+    ],
+    "plain.typed.natcal": [
+     0.5084,
+     0.3774,
+     0.5942
+    ],
+    "plain.typed.natrest": [
+     0.5063,
+     0.3871,
+     0.591
+    ],
+    "plain.restored.standard": [
+     0.2278,
+     0.1047,
+     0.3313
+    ],
+    "plain.restored.one": [
+     0.0169,
+     0.0,
+     0.0763
+    ],
+    "plain.restored.natcal": [
+     0.4388,
+     0.322,
+     0.5329
+    ],
+    "plain.restored.natrest": [
+     0.4494,
+     0.3312,
+     0.5445
+    ],
+    "same.standard.standard": [
+     0.692,
+     0.4979,
+     0.7904
+    ],
+    "same.standard.one": [
+     0.1582,
+     0.1013,
+     0.3716
+    ],
+    "same.standard.natcal": [
+     0.8734,
+     0.7991,
+     0.9156
+    ],
+    "same.standard.natrest": [
+     0.8797,
+     0.7978,
+     0.9215
+    ],
+    "same.folded.standard": [
+     0.6435,
+     0.4444,
+     0.7462
+    ],
+    "same.folded.one": [
+     0.1899,
+     0.119,
+     0.3477
+    ],
+    "same.folded.natcal": [
+     0.8228,
+     0.7412,
+     0.8679
+    ],
+    "same.folded.natrest": [
+     0.8186,
+     0.735,
+     0.8716
+    ],
+    "same.restored.standard": [
+     0.6266,
+     0.4718,
+     0.7485
+    ],
+    "same.restored.one": [
+     0.1435,
+     0.0949,
+     0.348
+    ],
+    "same.restored.natcal": [
+     0.8481,
+     0.7558,
+     0.8924
+    ],
+    "same.restored.natrest": [
+     0.8502,
+     0.7588,
+     0.9051
+    ],
+    "natural.typed.standard": [
+     0.0019,
+     0.0,
+     0.0124
+    ],
+    "natural.typed.one": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "natural.typed.natcal": [
+     0.0435,
+     0.0186,
+     0.0803
+    ],
+    "natural.typed.natrest": [
+     0.0676,
+     0.0225,
+     0.0989
+    ],
+    "natural.restored.standard": [
+     0.0019,
+     0.0,
+     0.0092
+    ],
+    "natural.restored.one": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "natural.restored.natcal": [
+     0.0396,
+     0.014,
+     0.0692
+    ],
+    "natural.restored.natrest": [
+     0.0531,
+     0.0185,
+     0.0852
+    ],
+    "news.standard.standard": [
+     0.9793,
+     0.9676,
+     0.9873
+    ],
+    "news.standard.one": [
+     0.9251,
+     0.8934,
+     0.9598
+    ],
+    "news.standard.natcal": [
+     0.9904,
+     0.984,
+     0.9949
+    ],
+    "news.standard.natrest": [
+     0.9907,
+     0.9842,
+     0.9951
+    ],
+    "news.folded.standard": [
+     0.9762,
+     0.9638,
+     0.9844
+    ],
+    "news.folded.one": [
+     0.9237,
+     0.8997,
+     0.9581
+    ],
+    "news.folded.natcal": [
+     0.9842,
+     0.9769,
+     0.9907
+    ],
+    "news.folded.natrest": [
+     0.9853,
+     0.9773,
+     0.9911
+    ],
+    "web.standard.standard": [
+     0.0645,
+     0.0338,
+     0.0899
+    ],
+    "web.standard.one": [
+     0.011,
+     0.0034,
+     0.0294
+    ],
+    "web.standard.natcal": [
+     0.1529,
+     0.0963,
+     0.2057
+    ],
+    "web.standard.natrest": [
+     0.1612,
+     0.1034,
+     0.2027
+    ],
+    "web.folded.standard": [
+     0.048,
+     0.0262,
+     0.0734
+    ],
+    "web.folded.one": [
+     0.0117,
+     0.004,
+     0.026
+    ],
+    "web.folded.natcal": [
+     0.1063,
+     0.0751,
+     0.145
+    ],
+    "web.folded.natrest": [
+     0.12,
+     0.0801,
+     0.159
+    ]
+   },
+   "ties": {
+    "informal.standard.standard": 0.7325,
+    "informal.standard.one": 0.2358,
+    "informal.standard.natcal": 0.8867,
+    "informal.standard.natrest": 0.8958,
+    "informal.folded.standard": 0.7017,
+    "informal.folded.one": 0.2533,
+    "informal.folded.natcal": 0.84,
+    "informal.folded.natrest": 0.8517,
+    "informal.restored.standard": 0.6908,
+    "informal.restored.one": 0.2092,
+    "informal.restored.natcal": 0.8575,
+    "informal.restored.natrest": 0.8725,
+    "plain.typed.standard": 0.2975,
+    "plain.typed.one": 0.0527,
+    "plain.typed.natcal": 0.5253,
+    "plain.typed.natrest": 0.519,
+    "plain.restored.standard": 0.2342,
+    "plain.restored.one": 0.0169,
+    "plain.restored.natcal": 0.4536,
+    "plain.restored.natrest": 0.4768,
+    "same.standard.standard": 0.6941,
+    "same.standard.one": 0.1582,
+    "same.standard.natcal": 0.8755,
+    "same.standard.natrest": 0.8861,
+    "same.folded.standard": 0.6456,
+    "same.folded.one": 0.1899,
+    "same.folded.natcal": 0.8228,
+    "same.folded.natrest": 0.8333,
+    "same.restored.standard": 0.6329,
+    "same.restored.one": 0.1435,
+    "same.restored.natcal": 0.8544,
+    "same.restored.natrest": 0.8671,
+    "natural.typed.standard": 0.0019,
+    "natural.typed.one": 0.0,
+    "natural.typed.natcal": 0.0522,
+    "natural.typed.natrest": 0.0812,
+    "natural.restored.standard": 0.0019,
+    "natural.restored.one": 0.0,
+    "natural.restored.natcal": 0.0425,
+    "natural.restored.natrest": 0.0676,
+    "news.standard.standard": 0.9793,
+    "news.standard.one": 0.9253,
+    "news.standard.natcal": 0.9909,
+    "news.standard.natrest": 0.9918,
+    "news.folded.standard": 0.9762,
+    "news.folded.one": 0.9237,
+    "news.folded.natcal": 0.9855,
+    "news.folded.natrest": 0.9858,
+    "web.standard.standard": 0.0645,
+    "web.standard.one": 0.011,
+    "web.standard.natcal": 0.1564,
+    "web.standard.natrest": 0.1708,
+    "web.folded.standard": 0.048,
+    "web.folded.one": 0.0117,
+    "web.folded.natcal": 0.1145,
+    "web.folded.natrest": 0.1337
+   },
+   "auroc": {
+    "informal.standard": 0.966,
+    "informal.folded": 0.937,
+    "informal.restored": 0.952,
+    "plain.typed": 0.799,
+    "plain.restored": 0.782
+   },
+   "size": {
+    "informal.standard": [
+     400,
+     80
+    ],
+    "informal.folded": [
+     400,
+     80
+    ],
+    "informal.restored": [
+     400,
+     80
+    ],
+    "plain.typed": [
+     158,
+     40
+    ],
+    "plain.restored": [
+     158,
+     40
+    ],
+    "same.standard": [
+     158,
+     40
+    ],
+    "same.folded": [
+     158,
+     40
+    ],
+    "same.restored": [
+     158,
+     40
+    ],
+    "natural.typed": [
+     345,
+     126
+    ],
+    "natural.restored": [
+     345,
+     126
+    ],
+    "news.standard": [
+     1499,
+     300
+    ],
+    "news.folded": [
+     1499,
+     300
+    ],
+    "web.standard": [
+     486,
+     333
+    ],
+    "web.folded": [
+     486,
+     333
+    ]
+   }
+  },
+  "trained_surface_standard": {
+   "rates": {
+    "informal.standard.standard": [
+     0.25,
+     0.1425,
+     0.4025
+    ],
+    "informal.standard.one": [
+     0.01,
+     0.0,
+     0.13
+    ],
+    "informal.standard.natcal": [
+     0.575,
+     0.3674,
+     0.8075
+    ],
+    "informal.standard.natrest": [
+     0.575,
+     0.37,
+     0.8126
+    ],
+    "informal.folded.standard": [
+     0.2475,
+     0.1349,
+     0.3925
+    ],
+    "informal.folded.one": [
+     0.01,
+     0.0,
+     0.1251
+    ],
+    "informal.folded.natcal": [
+     0.565,
+     0.3575,
+     0.7975
+    ],
+    "informal.folded.natrest": [
+     0.565,
+     0.3625,
+     0.805
+    ],
+    "informal.restored.standard": [
+     0.25,
+     0.145,
+     0.3976
+    ],
+    "informal.restored.one": [
+     0.0125,
+     0.0,
+     0.135
+    ],
+    "informal.restored.natcal": [
+     0.5775,
+     0.3674,
+     0.805
+    ],
+    "informal.restored.natrest": [
+     0.5775,
+     0.37,
+     0.8075
+    ],
+    "plain.typed.standard": [
+     0.0886,
+     0.0497,
+     0.2179
+    ],
+    "plain.typed.one": [
+     0.0443,
+     0.0183,
+     0.0915
+    ],
+    "plain.typed.natcal": [
+     0.3101,
+     0.1699,
+     0.6078
+    ],
+    "plain.typed.natrest": [
+     0.3101,
+     0.1718,
+     0.6093
+    ],
+    "plain.restored.standard": [
+     0.0886,
+     0.0497,
+     0.223
+    ],
+    "plain.restored.one": [
+     0.0443,
+     0.0187,
+     0.0915
+    ],
+    "plain.restored.natcal": [
+     0.3038,
+     0.1739,
+     0.6144
+    ],
+    "plain.restored.natrest": [
+     0.3038,
+     0.173,
+     0.6144
+    ],
+    "same.standard.standard": [
+     0.2215,
+     0.1321,
+     0.4103
+    ],
+    "same.standard.one": [
+     0.0127,
+     0.0,
+     0.1355
+    ],
+    "same.standard.natcal": [
+     0.5443,
+     0.35,
+     0.8176
+    ],
+    "same.standard.natrest": [
+     0.5443,
+     0.3544,
+     0.8258
+    ],
+    "same.folded.standard": [
+     0.2215,
+     0.1321,
+     0.4088
+    ],
+    "same.folded.one": [
+     0.0127,
+     0.0,
+     0.1316
+    ],
+    "same.folded.natcal": [
+     0.5443,
+     0.35,
+     0.8141
+    ],
+    "same.folded.natrest": [
+     0.5443,
+     0.3544,
+     0.825
+    ],
+    "same.restored.standard": [
+     0.2215,
+     0.1355,
+     0.4091
+    ],
+    "same.restored.one": [
+     0.019,
+     0.0,
+     0.1429
+    ],
+    "same.restored.natcal": [
+     0.5443,
+     0.35,
+     0.8158
+    ],
+    "same.restored.natrest": [
+     0.5443,
+     0.3544,
+     0.8267
+    ],
+    "natural.typed.standard": [
+     0.0174,
+     0.0031,
+     0.0378
+    ],
+    "natural.typed.one": [
+     0.0029,
+     0.0,
+     0.0148
+    ],
+    "natural.typed.natcal": [
+     0.0667,
+     0.0174,
+     0.1326
+    ],
+    "natural.typed.natrest": [
+     0.0667,
+     0.0181,
+     0.1354
+    ],
+    "natural.restored.standard": [
+     0.0203,
+     0.003,
+     0.041
+    ],
+    "natural.restored.one": [
+     0.0029,
+     0.0,
+     0.0148
+    ],
+    "natural.restored.natcal": [
+     0.0667,
+     0.0216,
+     0.1366
+    ],
+    "natural.restored.natrest": [
+     0.0667,
+     0.0211,
+     0.1442
+    ],
+    "news.standard.standard": [
+     0.6718,
+     0.568,
+     0.8079
+    ],
+    "news.standard.one": [
+     0.2675,
+     0.0127,
+     0.5147
+    ],
+    "news.standard.natcal": [
+     0.9006,
+     0.7904,
+     0.95
+    ],
+    "news.standard.natrest": [
+     0.9006,
+     0.7912,
+     0.9506
+    ],
+    "news.folded.standard": [
+     0.6684,
+     0.5654,
+     0.8059
+    ],
+    "news.folded.one": [
+     0.2648,
+     0.012,
+     0.5124
+    ],
+    "news.folded.natcal": [
+     0.8979,
+     0.7865,
+     0.9499
+    ],
+    "news.folded.natrest": [
+     0.8979,
+     0.7876,
+     0.9506
+    ],
+    "web.standard.standard": [
+     0.0453,
+     0.0248,
+     0.089
+    ],
+    "web.standard.one": [
+     0.0062,
+     0.0,
+     0.029
+    ],
+    "web.standard.natcal": [
+     0.1523,
+     0.0729,
+     0.2754
+    ],
+    "web.standard.natrest": [
+     0.1523,
+     0.0711,
+     0.2889
+    ],
+    "web.folded.standard": [
+     0.0453,
+     0.0244,
+     0.0865
+    ],
+    "web.folded.one": [
+     0.0062,
+     0.0,
+     0.029
+    ],
+    "web.folded.natcal": [
+     0.1461,
+     0.0697,
+     0.2754
+    ],
+    "web.folded.natrest": [
+     0.1461,
+     0.0665,
+     0.2882
+    ]
+   },
+   "ties": {
+    "informal.standard.standard": 0.25,
+    "informal.standard.one": 0.01,
+    "informal.standard.natcal": 0.575,
+    "informal.standard.natrest": 0.575,
+    "informal.folded.standard": 0.2475,
+    "informal.folded.one": 0.01,
+    "informal.folded.natcal": 0.565,
+    "informal.folded.natrest": 0.565,
+    "informal.restored.standard": 0.25,
+    "informal.restored.one": 0.0125,
+    "informal.restored.natcal": 0.5775,
+    "informal.restored.natrest": 0.5775,
+    "plain.typed.standard": 0.0886,
+    "plain.typed.one": 0.0443,
+    "plain.typed.natcal": 0.3101,
+    "plain.typed.natrest": 0.3101,
+    "plain.restored.standard": 0.0886,
+    "plain.restored.one": 0.0443,
+    "plain.restored.natcal": 0.3038,
+    "plain.restored.natrest": 0.3038,
+    "same.standard.standard": 0.2215,
+    "same.standard.one": 0.0127,
+    "same.standard.natcal": 0.5443,
+    "same.standard.natrest": 0.5443,
+    "same.folded.standard": 0.2215,
+    "same.folded.one": 0.0127,
+    "same.folded.natcal": 0.5443,
+    "same.folded.natrest": 0.5443,
+    "same.restored.standard": 0.2215,
+    "same.restored.one": 0.019,
+    "same.restored.natcal": 0.5443,
+    "same.restored.natrest": 0.5443,
+    "natural.typed.standard": 0.0174,
+    "natural.typed.one": 0.0029,
+    "natural.typed.natcal": 0.0667,
+    "natural.typed.natrest": 0.0667,
+    "natural.restored.standard": 0.0203,
+    "natural.restored.one": 0.0029,
+    "natural.restored.natcal": 0.0667,
+    "natural.restored.natrest": 0.0667,
+    "news.standard.standard": 0.6718,
+    "news.standard.one": 0.2675,
+    "news.standard.natcal": 0.9006,
+    "news.standard.natrest": 0.9006,
+    "news.folded.standard": 0.6684,
+    "news.folded.one": 0.2648,
+    "news.folded.natcal": 0.8979,
+    "news.folded.natrest": 0.8979,
+    "web.standard.standard": 0.0453,
+    "web.standard.one": 0.0062,
+    "web.standard.natcal": 0.1523,
+    "web.standard.natrest": 0.1523,
+    "web.folded.standard": 0.0453,
+    "web.folded.one": 0.0062,
+    "web.folded.natcal": 0.1461,
+    "web.folded.natrest": 0.1461
+   },
+   "auroc": {
+    "informal.standard": 0.923,
+    "informal.folded": 0.923,
+    "informal.restored": 0.923,
+    "plain.typed": 0.852,
+    "plain.restored": 0.85
+   },
+   "size": {
+    "informal.standard": [
+     400,
+     80
+    ],
+    "informal.folded": [
+     400,
+     80
+    ],
+    "informal.restored": [
+     400,
+     80
+    ],
+    "plain.typed": [
+     158,
+     40
+    ],
+    "plain.restored": [
+     158,
+     40
+    ],
+    "same.standard": [
+     158,
+     40
+    ],
+    "same.folded": [
+     158,
+     40
+    ],
+    "same.restored": [
+     158,
+     40
+    ],
+    "natural.typed": [
+     345,
+     126
+    ],
+    "natural.restored": [
+     345,
+     126
+    ],
+    "news.standard": [
+     1499,
+     300
+    ],
+    "news.folded": [
+     1499,
+     300
+    ],
+    "web.standard": [
+     486,
+     333
+    ],
+    "web.folded": [
+     486,
+     333
+    ]
+   }
+  },
+  "trained_xlm-roberta-base_folded": {
+   "rates": {
+    "informal.standard.standard": [
+     0.485,
+     0.3333,
+     0.66
+    ],
+    "informal.standard.one": [
+     0.1275,
+     0.035,
+     0.2867
+    ],
+    "informal.standard.natcal": [
+     0.8675,
+     0.7225,
+     0.9258
+    ],
+    "informal.standard.natrest": [
+     0.8675,
+     0.7217,
+     0.9275
+    ],
+    "informal.folded.standard": [
+     0.485,
+     0.3333,
+     0.66
+    ],
+    "informal.folded.one": [
+     0.1275,
+     0.035,
+     0.2867
+    ],
+    "informal.folded.natcal": [
+     0.8675,
+     0.7225,
+     0.9258
+    ],
+    "informal.folded.natrest": [
+     0.8675,
+     0.7217,
+     0.9275
+    ],
+    "informal.restored.standard": [
+     0.485,
+     0.3333,
+     0.66
+    ],
+    "informal.restored.one": [
+     0.1275,
+     0.035,
+     0.2867
+    ],
+    "informal.restored.natcal": [
+     0.8675,
+     0.7225,
+     0.9258
+    ],
+    "informal.restored.natrest": [
+     0.8675,
+     0.7217,
+     0.9275
+    ],
+    "plain.typed.standard": [
+     0.1899,
+     0.0911,
+     0.3706
+    ],
+    "plain.typed.one": [
+     0.0295,
+     0.004,
+     0.0982
+    ],
+    "plain.typed.natcal": [
+     0.6519,
+     0.413,
+     0.7468
+    ],
+    "plain.typed.natrest": [
+     0.6519,
+     0.415,
+     0.7495
+    ],
+    "plain.restored.standard": [
+     0.1899,
+     0.0911,
+     0.3706
+    ],
+    "plain.restored.one": [
+     0.0295,
+     0.004,
+     0.0982
+    ],
+    "plain.restored.natcal": [
+     0.6519,
+     0.413,
+     0.7468
+    ],
+    "plain.restored.natrest": [
+     0.6519,
+     0.415,
+     0.7495
+    ],
+    "same.standard.standard": [
+     0.4177,
+     0.2458,
+     0.6017
+    ],
+    "same.standard.one": [
+     0.1076,
+     0.0314,
+     0.2458
+    ],
+    "same.standard.natcal": [
+     0.8418,
+     0.6564,
+     0.9162
+    ],
+    "same.standard.natrest": [
+     0.8418,
+     0.6562,
+     0.9167
+    ],
+    "same.folded.standard": [
+     0.4177,
+     0.2458,
+     0.6017
+    ],
+    "same.folded.one": [
+     0.1076,
+     0.0314,
+     0.2458
+    ],
+    "same.folded.natcal": [
+     0.8418,
+     0.6564,
+     0.9162
+    ],
+    "same.folded.natrest": [
+     0.8418,
+     0.6562,
+     0.9167
+    ],
+    "same.restored.standard": [
+     0.4177,
+     0.2458,
+     0.6017
+    ],
+    "same.restored.one": [
+     0.1076,
+     0.0314,
+     0.2458
+    ],
+    "same.restored.natcal": [
+     0.8418,
+     0.6564,
+     0.9162
+    ],
+    "same.restored.natrest": [
+     0.8418,
+     0.6562,
+     0.9167
+    ],
+    "natural.typed.standard": [
+     0.0068,
+     0.0,
+     0.0201
+    ],
+    "natural.typed.one": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "natural.typed.natcal": [
+     0.056,
+     0.0153,
+     0.102
+    ],
+    "natural.typed.natrest": [
+     0.056,
+     0.0151,
+     0.1001
+    ],
+    "natural.restored.standard": [
+     0.0068,
+     0.0,
+     0.0201
+    ],
+    "natural.restored.one": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "natural.restored.natcal": [
+     0.056,
+     0.0153,
+     0.102
+    ],
+    "natural.restored.natrest": [
+     0.056,
+     0.0151,
+     0.1001
+    ],
+    "news.standard.standard": [
+     0.9475,
+     0.9121,
+     0.9693
+    ],
+    "news.standard.one": [
+     0.7772,
+     0.4573,
+     0.8962
+    ],
+    "news.standard.natcal": [
+     0.9831,
+     0.9696,
+     0.99
+    ],
+    "news.standard.natrest": [
+     0.9831,
+     0.9693,
+     0.9896
+    ],
+    "news.folded.standard": [
+     0.9475,
+     0.9121,
+     0.9693
+    ],
+    "news.folded.one": [
+     0.7772,
+     0.4573,
+     0.8962
+    ],
+    "news.folded.natcal": [
+     0.9831,
+     0.9696,
+     0.99
+    ],
+    "news.folded.natrest": [
+     0.9831,
+     0.9693,
+     0.9896
+    ],
+    "web.standard.standard": [
+     0.0528,
+     0.0289,
+     0.1026
+    ],
+    "web.standard.one": [
+     0.011,
+     0.0027,
+     0.0335
+    ],
+    "web.standard.natcal": [
+     0.2181,
+     0.1321,
+     0.2745
+    ],
+    "web.standard.natrest": [
+     0.2181,
+     0.1276,
+     0.2759
+    ],
+    "web.folded.standard": [
+     0.0528,
+     0.0289,
+     0.1026
+    ],
+    "web.folded.one": [
+     0.011,
+     0.0027,
+     0.0335
+    ],
+    "web.folded.natcal": [
+     0.2181,
+     0.1321,
+     0.2745
+    ],
+    "web.folded.natrest": [
+     0.2181,
+     0.1276,
+     0.2759
+    ]
+   },
+   "ties": {
+    "informal.standard.standard": 0.4858,
+    "informal.standard.one": 0.1483,
+    "informal.standard.natcal": 0.8783,
+    "informal.standard.natrest": 0.8783,
+    "informal.folded.standard": 0.4858,
+    "informal.folded.one": 0.1483,
+    "informal.folded.natcal": 0.8783,
+    "informal.folded.natrest": 0.8783,
+    "informal.restored.standard": 0.4858,
+    "informal.restored.one": 0.1483,
+    "informal.restored.natcal": 0.8783,
+    "informal.restored.natrest": 0.8783,
+    "plain.typed.standard": 0.1899,
+    "plain.typed.one": 0.0359,
+    "plain.typed.natcal": 0.6646,
+    "plain.typed.natrest": 0.6646,
+    "plain.restored.standard": 0.1899,
+    "plain.restored.one": 0.0359,
+    "plain.restored.natcal": 0.6646,
+    "plain.restored.natrest": 0.6646,
+    "same.standard.standard": 0.4177,
+    "same.standard.one": 0.1203,
+    "same.standard.natcal": 0.8565,
+    "same.standard.natrest": 0.8565,
+    "same.folded.standard": 0.4177,
+    "same.folded.one": 0.1203,
+    "same.folded.natcal": 0.8565,
+    "same.folded.natrest": 0.8565,
+    "same.restored.standard": 0.4177,
+    "same.restored.one": 0.1203,
+    "same.restored.natcal": 0.8565,
+    "same.restored.natrest": 0.8565,
+    "natural.typed.standard": 0.0068,
+    "natural.typed.one": 0.0,
+    "natural.typed.natcal": 0.0628,
+    "natural.typed.natrest": 0.0628,
+    "natural.restored.standard": 0.0068,
+    "natural.restored.one": 0.0,
+    "natural.restored.natcal": 0.0628,
+    "natural.restored.natrest": 0.0628,
+    "news.standard.standard": 0.9477,
+    "news.standard.one": 0.8108,
+    "news.standard.natcal": 0.9844,
+    "news.standard.natrest": 0.9844,
+    "news.folded.standard": 0.9477,
+    "news.folded.one": 0.8108,
+    "news.folded.natcal": 0.9844,
+    "news.folded.natrest": 0.9844,
+    "web.standard.standard": 0.0528,
+    "web.standard.one": 0.013,
+    "web.standard.natcal": 0.227,
+    "web.standard.natrest": 0.227,
+    "web.folded.standard": 0.0528,
+    "web.folded.one": 0.013,
+    "web.folded.natcal": 0.227,
+    "web.folded.natrest": 0.227
+   },
+   "auroc": {
+    "informal.standard": 0.965,
+    "informal.folded": 0.965,
+    "informal.restored": 0.965,
+    "plain.typed": 0.889,
+    "plain.restored": 0.889
+   },
+   "size": {
+    "informal.standard": [
+     400,
+     80
+    ],
+    "informal.folded": [
+     400,
+     80
+    ],
+    "informal.restored": [
+     400,
+     80
+    ],
+    "plain.typed": [
+     158,
+     40
+    ],
+    "plain.restored": [
+     158,
+     40
+    ],
+    "same.standard": [
+     158,
+     40
+    ],
+    "same.folded": [
+     158,
+     40
+    ],
+    "same.restored": [
+     158,
+     40
+    ],
+    "natural.typed": [
+     345,
+     126
+    ],
+    "natural.restored": [
+     345,
+     126
+    ],
+    "news.standard": [
+     1499,
+     300
+    ],
+    "news.folded": [
+     1499,
+     300
+    ],
+    "web.standard": [
+     486,
+     333
+    ],
+    "web.folded": [
+     486,
+     333
+    ]
+   }
+  },
+  "trained_mdeberta-v3-base_folded": {
+   "rates": {
+    "informal.standard.standard": [
+     0.5925,
+     0.4783,
+     0.7067
+    ],
+    "informal.standard.one": [
+     0.205,
+     0.0958,
+     0.3833
+    ],
+    "informal.standard.natcal": [
+     0.8767,
+     0.8317,
+     0.9225
+    ],
+    "informal.standard.natrest": [
+     0.8892,
+     0.8325,
+     0.9225
+    ],
+    "informal.folded.standard": [
+     0.5925,
+     0.4775,
+     0.7067
+    ],
+    "informal.folded.one": [
+     0.2042,
+     0.0958,
+     0.3833
+    ],
+    "informal.folded.natcal": [
+     0.8758,
+     0.8308,
+     0.9225
+    ],
+    "informal.folded.natrest": [
+     0.8892,
+     0.8317,
+     0.9225
+    ],
+    "informal.restored.standard": [
+     0.5925,
+     0.4758,
+     0.7067
+    ],
+    "informal.restored.one": [
+     0.205,
+     0.0958,
+     0.3833
+    ],
+    "informal.restored.natcal": [
+     0.8758,
+     0.8308,
+     0.9225
+    ],
+    "informal.restored.natrest": [
+     0.8892,
+     0.8317,
+     0.9217
+    ],
+    "plain.typed.standard": [
+     0.2511,
+     0.1469,
+     0.3669
+    ],
+    "plain.typed.one": [
+     0.0422,
+     0.0105,
+     0.1333
+    ],
+    "plain.typed.natcal": [
+     0.5823,
+     0.4848,
+     0.696
+    ],
+    "plain.typed.natrest": [
+     0.5928,
+     0.4832,
+     0.6885
+    ],
+    "plain.restored.standard": [
+     0.2511,
+     0.1469,
+     0.3669
+    ],
+    "plain.restored.one": [
+     0.0422,
+     0.0105,
+     0.1333
+    ],
+    "plain.restored.natcal": [
+     0.5823,
+     0.485,
+     0.6962
+    ],
+    "plain.restored.natrest": [
+     0.5928,
+     0.4846,
+     0.6885
+    ],
+    "same.standard.standard": [
+     0.5063,
+     0.3797,
+     0.656
+    ],
+    "same.standard.one": [
+     0.1624,
+     0.0684,
+     0.309
+    ],
+    "same.standard.natcal": [
+     0.865,
+     0.8089,
+     0.925
+    ],
+    "same.standard.natrest": [
+     0.8776,
+     0.8054,
+     0.9259
+    ],
+    "same.folded.standard": [
+     0.5063,
+     0.3797,
+     0.656
+    ],
+    "same.folded.one": [
+     0.1624,
+     0.0684,
+     0.309
+    ],
+    "same.folded.natcal": [
+     0.8629,
+     0.8075,
+     0.925
+    ],
+    "same.folded.natrest": [
+     0.8776,
+     0.8049,
+     0.9257
+    ],
+    "same.restored.standard": [
+     0.5084,
+     0.3794,
+     0.656
+    ],
+    "same.restored.one": [
+     0.1646,
+     0.0684,
+     0.3101
+    ],
+    "same.restored.natcal": [
+     0.8629,
+     0.8075,
+     0.925
+    ],
+    "same.restored.natrest": [
+     0.8776,
+     0.8049,
+     0.9257
+    ],
+    "natural.typed.standard": [
+     0.0019,
+     0.0,
+     0.0085
+    ],
+    "natural.typed.one": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "natural.typed.natcal": [
+     0.0812,
+     0.0401,
+     0.1381
+    ],
+    "natural.typed.natrest": [
+     0.0879,
+     0.0414,
+     0.1376
+    ],
+    "natural.restored.standard": [
+     0.0019,
+     0.0,
+     0.0085
+    ],
+    "natural.restored.one": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "natural.restored.natcal": [
+     0.0812,
+     0.0398,
+     0.1397
+    ],
+    "natural.restored.natrest": [
+     0.0879,
+     0.0411,
+     0.1383
+    ],
+    "news.standard.standard": [
+     0.9744,
+     0.9618,
+     0.9833
+    ],
+    "news.standard.one": [
+     0.9233,
+     0.8485,
+     0.9566
+    ],
+    "news.standard.natcal": [
+     0.9913,
+     0.9851,
+     0.9962
+    ],
+    "news.standard.natrest": [
+     0.9918,
+     0.9855,
+     0.9962
+    ],
+    "news.folded.standard": [
+     0.9744,
+     0.9618,
+     0.9833
+    ],
+    "news.folded.one": [
+     0.9233,
+     0.8482,
+     0.9566
+    ],
+    "news.folded.natcal": [
+     0.9911,
+     0.9847,
+     0.996
+    ],
+    "news.folded.natrest": [
+     0.9915,
+     0.9853,
+     0.996
+    ],
+    "web.standard.standard": [
+     0.0439,
+     0.0232,
+     0.0822
+    ],
+    "web.standard.one": [
+     0.011,
+     0.0021,
+     0.0258
+    ],
+    "web.standard.natcal": [
+     0.2284,
+     0.1734,
+     0.2922
+    ],
+    "web.standard.natrest": [
+     0.2407,
+     0.176,
+     0.2915
+    ],
+    "web.folded.standard": [
+     0.0439,
+     0.0232,
+     0.0822
+    ],
+    "web.folded.one": [
+     0.011,
+     0.0021,
+     0.0258
+    ],
+    "web.folded.natcal": [
+     0.2284,
+     0.1734,
+     0.2924
+    ],
+    "web.folded.natrest": [
+     0.2407,
+     0.176,
+     0.2935
+    ]
+   },
+   "ties": {
+    "informal.standard.standard": 0.5942,
+    "informal.standard.one": 0.2058,
+    "informal.standard.natcal": 0.8917,
+    "informal.standard.natrest": 0.8983,
+    "informal.folded.standard": 0.5942,
+    "informal.folded.one": 0.205,
+    "informal.folded.natcal": 0.8908,
+    "informal.folded.natrest": 0.8983,
+    "informal.restored.standard": 0.5942,
+    "informal.restored.one": 0.2058,
+    "informal.restored.natcal": 0.8908,
+    "informal.restored.natrest": 0.8983,
+    "plain.typed.standard": 0.2511,
+    "plain.typed.one": 0.0422,
+    "plain.typed.natcal": 0.6034,
+    "plain.typed.natrest": 0.6181,
+    "plain.restored.standard": 0.2511,
+    "plain.restored.one": 0.0422,
+    "plain.restored.natcal": 0.6034,
+    "plain.restored.natrest": 0.6181,
+    "same.standard.standard": 0.5084,
+    "same.standard.one": 0.1646,
+    "same.standard.natcal": 0.8819,
+    "same.standard.natrest": 0.8882,
+    "same.folded.standard": 0.5084,
+    "same.folded.one": 0.1646,
+    "same.folded.natcal": 0.8797,
+    "same.folded.natrest": 0.8882,
+    "same.restored.standard": 0.5105,
+    "same.restored.one": 0.1667,
+    "same.restored.natcal": 0.8797,
+    "same.restored.natrest": 0.8882,
+    "natural.typed.standard": 0.0019,
+    "natural.typed.one": 0.0,
+    "natural.typed.natcal": 0.0947,
+    "natural.typed.natrest": 0.1014,
+    "natural.restored.standard": 0.0019,
+    "natural.restored.one": 0.0,
+    "natural.restored.natcal": 0.0947,
+    "natural.restored.natrest": 0.1014,
+    "news.standard.standard": 0.9744,
+    "news.standard.one": 0.9233,
+    "news.standard.natcal": 0.9922,
+    "news.standard.natrest": 0.9929,
+    "news.folded.standard": 0.9744,
+    "news.folded.one": 0.9233,
+    "news.folded.natcal": 0.9924,
+    "news.folded.natrest": 0.9931,
+    "web.standard.standard": 0.0446,
+    "web.standard.one": 0.011,
+    "web.standard.natcal": 0.2428,
+    "web.standard.natrest": 0.2565,
+    "web.folded.standard": 0.0446,
+    "web.folded.one": 0.011,
+    "web.folded.natcal": 0.2428,
+    "web.folded.natrest": 0.2572
+   },
+   "auroc": {
+    "informal.standard": 0.964,
+    "informal.folded": 0.964,
+    "informal.restored": 0.964,
+    "plain.typed": 0.85,
+    "plain.restored": 0.85
+   },
+   "size": {
+    "informal.standard": [
+     400,
+     80
+    ],
+    "informal.folded": [
+     400,
+     80
+    ],
+    "informal.restored": [
+     400,
+     80
+    ],
+    "plain.typed": [
+     158,
+     40
+    ],
+    "plain.restored": [
+     158,
+     40
+    ],
+    "same.standard": [
+     158,
+     40
+    ],
+    "same.folded": [
+     158,
+     40
+    ],
+    "same.restored": [
+     158,
+     40
+    ],
+    "natural.typed": [
+     345,
+     126
+    ],
+    "natural.restored": [
+     345,
+     126
+    ],
+    "news.standard": [
+     1499,
+     300
+    ],
+    "news.folded": [
+     1499,
+     300
+    ],
+    "web.standard": [
+     486,
+     333
+    ],
+    "web.folded": [
+     486,
+     333
+    ]
+   }
+  },
+  "binoculars_gemma-4-E2B_start": {
+   "rates": {
+    "informal.standard.standard": [
+     0.855,
+     0.765,
+     0.9175
+    ],
+    "informal.standard.one": [
+     0.5625,
+     0.47,
+     0.7525
+    ],
+    "informal.standard.natcal": [
+     0.935,
+     0.9075,
+     0.9775
+    ],
+    "informal.standard.natrest": [
+     0.93,
+     0.8675,
+     0.9575
+    ],
+    "informal.folded.standard": [
+     0.155,
+     0.0775,
+     0.2325
+    ],
+    "informal.folded.one": [
+     0.0125,
+     0.0025,
+     0.065
+    ],
+    "informal.folded.natcal": [
+     0.3825,
+     0.3124,
+     0.5025
+    ],
+    "informal.folded.natrest": [
+     0.3475,
+     0.1675,
+     0.425
+    ],
+    "informal.restored.standard": [
+     0.815,
+     0.72,
+     0.88
+    ],
+    "informal.restored.one": [
+     0.5425,
+     0.4275,
+     0.7026
+    ],
+    "informal.restored.natcal": [
+     0.9375,
+     0.8975,
+     0.97
+    ],
+    "informal.restored.natrest": [
+     0.9175,
+     0.83,
+     0.9525
+    ],
+    "plain.typed.standard": [
+     0.3228,
+     0.1613,
+     0.4207
+    ],
+    "plain.typed.one": [
+     0.0759,
+     0.0256,
+     0.141
+    ],
+    "plain.typed.natcal": [
+     0.6013,
+     0.4904,
+     0.7205
+    ],
+    "plain.typed.natrest": [
+     0.5506,
+     0.3313,
+     0.6584
+    ],
+    "plain.restored.standard": [
+     0.6076,
+     0.4654,
+     0.6923
+    ],
+    "plain.restored.one": [
+     0.2975,
+     0.1863,
+     0.4684
+    ],
+    "plain.restored.natcal": [
+     0.7722,
+     0.7032,
+     0.8571
+    ],
+    "plain.restored.natrest": [
+     0.7595,
+     0.589,
+     0.82
+    ],
+    "same.standard.standard": [
+     0.8228,
+     0.7012,
+     0.9193
+    ],
+    "same.standard.one": [
+     0.5,
+     0.3921,
+     0.7037
+    ],
+    "same.standard.natcal": [
+     0.9304,
+     0.8881,
+     0.9752
+    ],
+    "same.standard.natrest": [
+     0.9241,
+     0.828,
+     0.9618
+    ],
+    "same.folded.standard": [
+     0.1519,
+     0.0645,
+     0.2357
+    ],
+    "same.folded.one": [
+     0.0063,
+     0.0,
+     0.0614
+    ],
+    "same.folded.natcal": [
+     0.3734,
+     0.2756,
+     0.521
+    ],
+    "same.folded.natrest": [
+     0.3354,
+     0.1677,
+     0.4303
+    ],
+    "same.restored.standard": [
+     0.7975,
+     0.6797,
+     0.8868
+    ],
+    "same.restored.one": [
+     0.519,
+     0.3642,
+     0.6711
+    ],
+    "same.restored.natcal": [
+     0.9367,
+     0.879,
+     0.9756
+    ],
+    "same.restored.natrest": [
+     0.9177,
+     0.8024,
+     0.9613
+    ],
+    "natural.typed.standard": [
+     0.0087,
+     0.0,
+     0.0311
+    ],
+    "natural.typed.one": [
+     0.0,
+     0.0,
+     0.0082
+    ],
+    "natural.typed.natcal": [
+     0.0638,
+     0.0316,
+     0.1147
+    ],
+    "natural.typed.natrest": [
+     0.0493,
+     0.0127,
+     0.0791
+    ],
+    "natural.restored.standard": [
+     0.029,
+     0.0087,
+     0.0549
+    ],
+    "natural.restored.one": [
+     0.0116,
+     0.0026,
+     0.0273
+    ],
+    "natural.restored.natcal": [
+     0.0899,
+     0.0618,
+     0.1557
+    ],
+    "natural.restored.natrest": [
+     0.0899,
+     0.0282,
+     0.1219
+    ],
+    "news.standard.standard": [
+     0.7065,
+     0.6153,
+     0.777
+    ],
+    "news.standard.one": [
+     0.4203,
+     0.3429,
+     0.5764
+    ],
+    "news.standard.natcal": [
+     0.8659,
+     0.8372,
+     0.902
+    ],
+    "news.standard.natrest": [
+     0.8519,
+     0.7258,
+     0.8813
+    ],
+    "news.folded.standard": [
+     0.028,
+     0.012,
+     0.056
+    ],
+    "news.folded.one": [
+     0.0007,
+     0.0,
+     0.006
+    ],
+    "news.folded.natcal": [
+     0.1454,
+     0.1101,
+     0.2307
+    ],
+    "news.folded.natrest": [
+     0.1281,
+     0.0327,
+     0.1583
+    ],
+    "web.standard.standard": [
+     0.0514,
+     0.0207,
+     0.0835
+    ],
+    "web.standard.one": [
+     0.0082,
+     0.0,
+     0.0289
+    ],
+    "web.standard.natcal": [
+     0.1523,
+     0.112,
+     0.202
+    ],
+    "web.standard.natrest": [
+     0.1337,
+     0.059,
+     0.1723
+    ],
+    "web.folded.standard": [
+     0.0041,
+     0.0,
+     0.0122
+    ],
+    "web.folded.one": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "web.folded.natcal": [
+     0.0206,
+     0.0083,
+     0.0564
+    ],
+    "web.folded.natrest": [
+     0.0165,
+     0.004,
+     0.0321
+    ]
+   },
+   "ties": {
+    "informal.standard.standard": 0.855,
+    "informal.standard.one": 0.5625,
+    "informal.standard.natcal": 0.935,
+    "informal.standard.natrest": 0.93,
+    "informal.folded.standard": 0.155,
+    "informal.folded.one": 0.0125,
+    "informal.folded.natcal": 0.3825,
+    "informal.folded.natrest": 0.3475,
+    "informal.restored.standard": 0.815,
+    "informal.restored.one": 0.5425,
+    "informal.restored.natcal": 0.9375,
+    "informal.restored.natrest": 0.9175,
+    "plain.typed.standard": 0.3228,
+    "plain.typed.one": 0.0759,
+    "plain.typed.natcal": 0.6013,
+    "plain.typed.natrest": 0.5506,
+    "plain.restored.standard": 0.6076,
+    "plain.restored.one": 0.2975,
+    "plain.restored.natcal": 0.7722,
+    "plain.restored.natrest": 0.7595,
+    "same.standard.standard": 0.8228,
+    "same.standard.one": 0.5,
+    "same.standard.natcal": 0.9304,
+    "same.standard.natrest": 0.9241,
+    "same.folded.standard": 0.1519,
+    "same.folded.one": 0.0063,
+    "same.folded.natcal": 0.3734,
+    "same.folded.natrest": 0.3354,
+    "same.restored.standard": 0.7975,
+    "same.restored.one": 0.519,
+    "same.restored.natcal": 0.9367,
+    "same.restored.natrest": 0.9177,
+    "natural.typed.standard": 0.0087,
+    "natural.typed.one": 0.0,
+    "natural.typed.natcal": 0.0638,
+    "natural.typed.natrest": 0.0493,
+    "natural.restored.standard": 0.029,
+    "natural.restored.one": 0.0116,
+    "natural.restored.natcal": 0.0899,
+    "natural.restored.natrest": 0.0899,
+    "news.standard.standard": 0.7065,
+    "news.standard.one": 0.4203,
+    "news.standard.natcal": 0.8659,
+    "news.standard.natrest": 0.8519,
+    "news.folded.standard": 0.028,
+    "news.folded.one": 0.0007,
+    "news.folded.natcal": 0.1454,
+    "news.folded.natrest": 0.1281,
+    "web.standard.standard": 0.0514,
+    "web.standard.one": 0.0082,
+    "web.standard.natcal": 0.1523,
+    "web.standard.natrest": 0.1337,
+    "web.folded.standard": 0.0041,
+    "web.folded.one": 0.0,
+    "web.folded.natcal": 0.0206,
+    "web.folded.natrest": 0.0165
+   },
+   "auroc": {
+    "informal.standard": 0.976,
+    "informal.folded": 0.815,
+    "informal.restored": 0.97,
+    "plain.typed": 0.889,
+    "plain.restored": 0.918
+   },
+   "size": {
+    "informal.standard": [
+     400,
+     80
+    ],
+    "informal.folded": [
+     400,
+     80
+    ],
+    "informal.restored": [
+     400,
+     80
+    ],
+    "plain.typed": [
+     158,
+     40
+    ],
+    "plain.restored": [
+     158,
+     40
+    ],
+    "same.standard": [
+     158,
+     40
+    ],
+    "same.folded": [
+     158,
+     40
+    ],
+    "same.restored": [
+     158,
+     40
+    ],
+    "natural.typed": [
+     345,
+     126
+    ],
+    "natural.restored": [
+     345,
+     126
+    ],
+    "news.standard": [
+     1499,
+     300
+    ],
+    "news.folded": [
+     1499,
+     300
+    ],
+    "web.standard": [
+     486,
+     333
+    ],
+    "web.folded": [
+     486,
+     333
+    ]
+   }
+  }
+ },
+ "ties": {
+  "trained_xlm-roberta-base_standard": {
+   "rates": {
+    "machine.standard.standard": [
+     0.9593,
+     0.9593
+    ],
+    "machine.folded.standard": [
+     0.0338,
+     0.034
+    ],
+    "machine.restored.standard": [
+     0.9584,
+     0.9584
+    ],
+    "natural.typed.standard": [
+     0.0,
+     0.0
+    ],
+    "natural.restored.standard": [
+     0.0019,
+     0.0019
+    ],
+    "web.standard.standard": [
+     0.0542,
+     0.0542
+    ],
+    "web.folded.standard": [
+     0.0,
+     0.0
+    ],
+    "machine.standard.own": [
+     0.9844,
+     0.9844
+    ],
+    "machine.folded.own": [
+     0.1719,
+     0.1734
+    ],
+    "machine.restored.own": [
+     0.984,
+     0.984
+    ],
+    "natural.typed.own": [
+     0.1768,
+     0.1787
+    ],
+    "natural.restored.own": [
+     0.0242,
+     0.0271
+    ],
+    "web.standard.own": [
+     0.1276,
+     0.1283
+    ],
+    "web.folded.own": [
+     0.0453,
+     0.0466
+    ],
+    "machine.standard.natcal": [
+     0.9827,
+     0.9829
+    ],
+    "machine.folded.natcal": [
+     0.1274,
+     0.1274
+    ],
+    "machine.restored.natcal": [
+     0.9818,
+     0.982
+    ],
+    "natural.typed.natcal": [
+     0.0425,
+     0.0464
+    ],
+    "natural.restored.natcal": [
+     0.0116,
+     0.0116
+    ],
+    "web.standard.natcal": [
+     0.1132,
+     0.1132
+    ],
+    "web.folded.natcal": [
+     0.011,
+     0.011
+    ]
+   },
+   "distinct": [
+    84,
+    75,
+    66
+   ]
+  },
+  "trained_xlm-roberta-base_both": {
+   "rates": {
+    "machine.standard.standard": [
+     0.9546,
+     0.9546
+    ],
+    "machine.folded.standard": [
+     0.9504,
+     0.9504
+    ],
+    "machine.restored.standard": [
+     0.9549,
+     0.9551
+    ],
+    "natural.typed.standard": [
+     0.0068,
+     0.0068
+    ],
+    "natural.restored.standard": [
+     0.0087,
+     0.0087
+    ],
+    "web.standard.standard": [
+     0.0549,
+     0.0549
+    ],
+    "web.folded.standard": [
+     0.0521,
+     0.0521
+    ],
+    "machine.standard.own": [
+     0.9593,
+     0.9593
+    ],
+    "machine.folded.own": [
+     0.9555,
+     0.9555
+    ],
+    "machine.restored.own": [
+     0.9593,
+     0.9593
+    ],
+    "natural.typed.own": [
+     0.0087,
+     0.0087
+    ],
+    "natural.restored.own": [
+     0.0097,
+     0.0097
+    ],
+    "web.standard.own": [
+     0.07,
+     0.07
+    ],
+    "web.folded.own": [
+     0.0562,
+     0.0562
+    ],
+    "machine.standard.natcal": [
+     0.9833,
+     0.9847
+    ],
+    "machine.folded.natcal": [
+     0.9807,
+     0.9809
+    ],
+    "machine.restored.natcal": [
+     0.9831,
+     0.9844
+    ],
+    "natural.typed.natcal": [
+     0.0773,
+     0.0976
+    ],
+    "natural.restored.natcal": [
+     0.0618,
+     0.0705
+    ],
+    "web.standard.natcal": [
+     0.2627,
+     0.2771
+    ],
+    "web.folded.natcal": [
+     0.2805,
+     0.2922
+    ]
+   },
+   "distinct": [
+    13,
+    36,
+    32
+   ]
+  },
+  "trained_mdeberta-v3-base_standard": {
+   "rates": {
+    "machine.standard.standard": [
+     0.9775,
+     0.9775
+    ],
+    "machine.folded.standard": [
+     0.8828,
+     0.8828
+    ],
+    "machine.restored.standard": [
+     0.9762,
+     0.9762
+    ],
+    "natural.typed.standard": [
+     0.0,
+     0.0
+    ],
+    "natural.restored.standard": [
+     0.0029,
+     0.0029
+    ],
+    "web.standard.standard": [
+     0.0604,
+     0.0604
+    ],
+    "web.folded.standard": [
+     0.0103,
+     0.0103
+    ],
+    "machine.standard.own": [
+     0.9884,
+     0.9891
+    ],
+    "machine.folded.own": [
+     0.9542,
+     0.9549
+    ],
+    "machine.restored.own": [
+     0.9875,
+     0.9878
+    ],
+    "natural.typed.own": [
+     0.0802,
+     0.0899
+    ],
+    "natural.restored.own": [
+     0.1005,
+     0.1082
+    ],
+    "web.standard.own": [
+     0.1337,
+     0.1365
+    ],
+    "web.folded.own": [
+     0.046,
+     0.0514
+    ],
+    "machine.standard.natcal": [
+     0.9867,
+     0.9867
+    ],
+    "machine.folded.natcal": [
+     0.9464,
+     0.9475
+    ],
+    "machine.restored.natcal": [
+     0.9862,
+     0.9862
+    ],
+    "natural.typed.natcal": [
+     0.0435,
+     0.0454
+    ],
+    "natural.restored.natcal": [
+     0.0502,
+     0.0551
+    ],
+    "web.standard.natcal": [
+     0.118,
+     0.1207
+    ],
+    "web.folded.natcal": [
+     0.0638,
+     0.0672
+    ]
+   },
+   "distinct": [
+    35,
+    64,
+    26
+   ]
+  },
+  "trained_mdeberta-v3-base_both": {
+   "rates": {
+    "machine.standard.standard": [
+     0.9793,
+     0.9793
+    ],
+    "machine.folded.standard": [
+     0.9762,
+     0.9762
+    ],
+    "machine.restored.standard": [
+     0.9791,
+     0.9793
+    ],
+    "natural.typed.standard": [
+     0.0019,
+     0.0019
+    ],
+    "natural.restored.standard": [
+     0.0019,
+     0.0019
+    ],
+    "web.standard.standard": [
+     0.0645,
+     0.0645
+    ],
+    "web.folded.standard": [
+     0.048,
+     0.048
+    ],
+    "machine.standard.own": [
+     0.978,
+     0.978
+    ],
+    "machine.folded.own": [
+     0.976,
+     0.9762
+    ],
+    "machine.restored.own": [
+     0.9784,
+     0.9784
+    ],
+    "natural.typed.own": [
+     0.0039,
+     0.0039
+    ],
+    "natural.restored.own": [
+     0.0019,
+     0.0019
+    ],
+    "web.standard.own": [
+     0.0631,
+     0.0638
+    ],
+    "web.folded.own": [
+     0.048,
+     0.0487
+    ],
+    "machine.standard.natcal": [
+     0.9904,
+     0.9909
+    ],
+    "machine.folded.natcal": [
+     0.9842,
+     0.9855
+    ],
+    "machine.restored.natcal": [
+     0.9898,
+     0.9904
+    ],
+    "natural.typed.natcal": [
+     0.0435,
+     0.0522
+    ],
+    "natural.restored.natcal": [
+     0.0396,
+     0.0425
+    ],
+    "web.standard.natcal": [
+     0.1529,
+     0.1564
+    ],
+    "web.folded.natcal": [
+     0.1063,
+     0.1145
+    ]
+   },
+   "distinct": [
+    24,
+    21,
+    31
+   ]
+  },
+  "trained_xlm-roberta-base_folded": {
+   "rates": {
+    "machine.standard.standard": [
+     0.9475,
+     0.9477
+    ],
+    "machine.folded.standard": [
+     0.9475,
+     0.9477
+    ],
+    "machine.restored.standard": [
+     0.9475,
+     0.9477
+    ],
+    "natural.typed.standard": [
+     0.0068,
+     0.0068
+    ],
+    "natural.restored.standard": [
+     0.0068,
+     0.0068
+    ],
+    "web.standard.standard": [
+     0.0528,
+     0.0528
+    ],
+    "web.folded.standard": [
+     0.0528,
+     0.0528
+    ],
+    "machine.standard.own": [
+     0.9475,
+     0.9477
+    ],
+    "machine.folded.own": [
+     0.9475,
+     0.9477
+    ],
+    "machine.restored.own": [
+     0.9475,
+     0.9477
+    ],
+    "natural.typed.own": [
+     0.0068,
+     0.0068
+    ],
+    "natural.restored.own": [
+     0.0068,
+     0.0068
+    ],
+    "web.standard.own": [
+     0.0528,
+     0.0528
+    ],
+    "web.folded.own": [
+     0.0528,
+     0.0528
+    ],
+    "machine.standard.natcal": [
+     0.9831,
+     0.9844
+    ],
+    "machine.folded.natcal": [
+     0.9831,
+     0.9844
+    ],
+    "machine.restored.natcal": [
+     0.9831,
+     0.9844
+    ],
+    "natural.typed.natcal": [
+     0.056,
+     0.0628
+    ],
+    "natural.restored.natcal": [
+     0.056,
+     0.0628
+    ],
+    "web.standard.natcal": [
+     0.2181,
+     0.227
+    ],
+    "web.folded.natcal": [
+     0.2181,
+     0.227
+    ]
+   },
+   "distinct": [
+    28,
+    18,
+    18
+   ]
+  },
+  "trained_mdeberta-v3-base_folded": {
+   "rates": {
+    "machine.standard.standard": [
+     0.9744,
+     0.9744
+    ],
+    "machine.folded.standard": [
+     0.9744,
+     0.9744
+    ],
+    "machine.restored.standard": [
+     0.9744,
+     0.9744
+    ],
+    "natural.typed.standard": [
+     0.0019,
+     0.0019
+    ],
+    "natural.restored.standard": [
+     0.0019,
+     0.0019
+    ],
+    "web.standard.standard": [
+     0.0439,
+     0.0446
+    ],
+    "web.folded.standard": [
+     0.0439,
+     0.0446
+    ],
+    "machine.standard.own": [
+     0.9744,
+     0.9744
+    ],
+    "machine.folded.own": [
+     0.9744,
+     0.9744
+    ],
+    "machine.restored.own": [
+     0.9744,
+     0.9744
+    ],
+    "natural.typed.own": [
+     0.0019,
+     0.0019
+    ],
+    "natural.restored.own": [
+     0.0019,
+     0.0019
+    ],
+    "web.standard.own": [
+     0.0439,
+     0.0446
+    ],
+    "web.folded.own": [
+     0.0439,
+     0.0446
+    ],
+    "machine.standard.natcal": [
+     0.9913,
+     0.9922
+    ],
+    "machine.folded.natcal": [
+     0.9911,
+     0.9924
+    ],
+    "machine.restored.natcal": [
+     0.9911,
+     0.9924
+    ],
+    "natural.typed.natcal": [
+     0.0812,
+     0.0947
+    ],
+    "natural.restored.natcal": [
+     0.0812,
+     0.0947
+    ],
+    "web.standard.natcal": [
+     0.2284,
+     0.2428
+    ],
+    "web.folded.natcal": [
+     0.2284,
+     0.2428
+    ]
+   },
+   "distinct": [
+    22,
+    20,
+    23
+   ]
+  }
+ },
+ "strict": {
+  "trained_xlm-roberta-base_standard": {
+   "value": 0.1254,
+   "strict": [
+    0.0228,
+    0.2279
+   ],
+   "seeds": [
+    0.0536,
+    0.1956
+   ]
+  },
+  "trained_mdeberta-v3-base_both": {
+   "value": -0.0249,
+   "strict": [
+    -0.0755,
+    0.0034
+   ],
+   "seeds": [
+    -0.0556,
+    -0.0033
+   ]
+  }
+ },
+ "tokens": {
+  "fast_mGPT-1.3B-azerbaijan": {
+   "human.standard": 365.0,
+   "human.folded": 275.3,
+   "human.restored": 364.8,
+   "machine.standard": 381.9,
+   "machine.folded": 277.3,
+   "machine.restored": 382.0
+  },
+  "fast_Qwen3-1.7B-Base": {
+   "human.standard": 371.2,
+   "human.folded": 294.5,
+   "human.restored": 371.0,
+   "machine.standard": 382.5,
+   "machine.folded": 293.9,
+   "machine.restored": 382.6
+  },
+  "fast_Llama-3.2-3B": {
+   "human.standard": 354.8,
+   "human.folded": 272.0,
+   "human.restored": 354.5,
+   "machine.standard": 367.3,
+   "machine.folded": 269.5,
+   "machine.restored": 367.4
+  },
+  "binoculars_Qwen3-1.7B-Base": {
+   "human.standard": 371.2,
+   "human.folded": 294.5,
+   "human.restored": 371.0,
+   "machine.standard": 382.5,
+   "machine.folded": 293.9,
+   "machine.restored": 382.6
+  },
+  "classifier_roberta-base-ai-text-detection-v1_70": {
+   "human.standard": 350.1,
+   "human.folded": 223.7,
+   "human.restored": 349.4,
+   "machine.standard": 371.5,
+   "machine.folded": 228.0,
+   "machine.restored": 371.5
+  },
+  "classifier_chatgpt-detector-roberta_70": {
+   "human.standard": 350.1,
+   "human.folded": 223.7,
+   "human.restored": 349.4,
+   "machine.standard": 371.5,
+   "machine.folded": 228.0,
+   "machine.restored": 371.5
+  },
+  "trained_xlm-roberta-base_standard": {
+   "human.standard": 190.6,
+   "human.folded": 230.5,
+   "human.restored": 190.7,
+   "machine.standard": 178.8,
+   "machine.folded": 229.0,
+   "machine.restored": 179.0
+  },
+  "trained_mdeberta-v3-base_standard": {
+   "human.standard": 247.9,
+   "human.folded": 240.7,
+   "human.restored": 247.9,
+   "machine.standard": 246.2,
+   "machine.folded": 238.9,
+   "machine.restored": 246.2
+  },
+  "binoculars_gemma-4-E2B_start": {
+   "machine.folded": 254.0,
+   "human.folded": 259.7,
+   "machine.restored": 302.4,
+   "machine.standard": 302.4,
+   "human.standard": 301.4,
+   "human.restored": 301.3
+  }
+ },
+ "digraphs": {
+  "passages": 356,
+  "three": 44,
+  "by_model": {
+   "anthropic/claude-sonnet-5@default": [
+    9,
+    74
+   ],
+   "google/gemini-3-flash-preview": [
+    11,
+    100
+   ],
+   "google/gemini-3.1-flash-lite-preview": [
+    11,
+    86
+   ],
+   "openai/gpt-5.4-nano-2026-03-17": [
+    7,
+    39
+   ],
+   "openai/gpt-oss-120b": [
+    6,
+    57
+   ]
+  },
+  "informal": [
+   19,
+   158
+  ],
+  "trained_xlm-roberta-base_standard.three": [
+   0.8106,
+   44
+  ],
+  "trained_xlm-roberta-base_standard.fewer": [
+   0.9434,
+   312
+  ],
+  "trained_mdeberta-v3-base_standard.three": [
+   0.7955,
+   44
+  ],
+  "trained_mdeberta-v3-base_standard.fewer": [
+   0.922,
+   312
+  ]
+ },
+ "wiki": {
+  "wiki": [
+   0.1475,
+   0.09,
+   0.245
+  ],
+  "matched": [
+   0.0309,
+   0.0068,
+   0.0774
+  ],
+  "gap": [
+   0.1166,
+   0.0534,
+   0.1874
+  ]
+ },
+ "genres": {
+  "personal": 125,
+  "literary": 64,
+  "expository": 156,
+  "trained_xlm-roberta-base_standard.personal": [
+   0.2267,
+   0.1338,
+   0.3265
+  ],
+  "trained_xlm-roberta-base_standard.literary": [
+   0.2188,
+   0.1364,
+   0.2867
+  ],
+  "trained_xlm-roberta-base_standard.expository": [
+   0.1197,
+   0.0679,
+   0.1746
+  ],
+  "trained_xlm-roberta-base_standard.difference": [
+   0.107,
+   0.0165,
+   0.214
+  ],
+  "trained_mdeberta-v3-base_standard.personal": [
+   0.12,
+   0.0556,
+   0.2347
+  ],
+  "trained_mdeberta-v3-base_standard.literary": [
+   0.0208,
+   0.0,
+   0.0953
+  ],
+  "trained_mdeberta-v3-base_standard.expository": [
+   0.0726,
+   0.0222,
+   0.1257
+  ],
+  "trained_mdeberta-v3-base_standard.difference": [
+   0.0474,
+   -0.0028,
+   0.1427
+  ]
+ }
+}

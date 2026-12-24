@@ -1,0 +1,188 @@
+{
+ "answered": 120,
+ "missing": [],
+ "called": {
+  "human | all": {
+   "n": 90,
+   "İnsan": 45,
+   "Süni intellekt": 45,
+   "called_machine": [
+    0.5,
+    0.399,
+    0.601
+   ]
+  },
+  "human | matched": {
+   "n": 12,
+   "İnsan": 8,
+   "Süni intellekt": 4,
+   "called_machine": [
+    0.333,
+    0.138,
+    0.609
+   ]
+  },
+  "human | natural": {
+   "n": 45,
+   "İnsan": 29,
+   "Süni intellekt": 16,
+   "called_machine": [
+    0.356,
+    0.232,
+    0.502
+   ]
+  },
+  "human | no letters": {
+   "n": 60,
+   "İnsan": 34,
+   "Süni intellekt": 26,
+   "called_machine": [
+    0.433,
+    0.316,
+    0.559
+   ]
+  },
+  "human | standard": {
+   "n": 30,
+   "Süni intellekt": 19,
+   "İnsan": 11,
+   "called_machine": [
+    0.633,
+    0.455,
+    0.781
+   ]
+  },
+  "human | web": {
+   "n": 22,
+   "İnsan": 7,
+   "Süni intellekt": 15,
+   "called_machine": [
+    0.682,
+    0.473,
+    0.836
+   ]
+  },
+  "human | wiki": {
+   "n": 11,
+   "Süni intellekt": 10,
+   "İnsan": 1,
+   "called_machine": [
+    0.909,
+    0.623,
+    0.984
+   ]
+  },
+  "machine | all": {
+   "n": 30,
+   "İnsan": 5,
+   "Süni intellekt": 25,
+   "called_machine": [
+    0.833,
+    0.664,
+    0.927
+   ]
+  },
+  "machine | anthropic/claude-sonnet-5@default": {
+   "n": 6,
+   "Süni intellekt": 4,
+   "İnsan": 2,
+   "called_machine": [
+    0.667,
+    0.3,
+    0.903
+   ]
+  },
+  "machine | google/gemini-3-flash-preview": {
+   "n": 6,
+   "Süni intellekt": 6,
+   "called_machine": [
+    1.0,
+    0.61,
+    1.0
+   ]
+  },
+  "machine | google/gemini-3.1-flash-lite-preview": {
+   "n": 6,
+   "Süni intellekt": 5,
+   "İnsan": 1,
+   "called_machine": [
+    0.833,
+    0.436,
+    0.97
+   ]
+  },
+  "machine | no letters": {
+   "n": 15,
+   "İnsan": 3,
+   "Süni intellekt": 12,
+   "called_machine": [
+    0.8,
+    0.548,
+    0.93
+   ]
+  },
+  "machine | openai/gpt-5.4-nano-2026-03-17": {
+   "n": 6,
+   "İnsan": 2,
+   "Süni intellekt": 4,
+   "called_machine": [
+    0.667,
+    0.3,
+    0.903
+   ]
+  },
+  "machine | openai/gpt-oss-120b": {
+   "n": 6,
+   "Süni intellekt": 6,
+   "called_machine": [
+    1.0,
+    0.61,
+    1.0
+   ]
+  },
+  "machine | standard": {
+   "n": 15,
+   "İnsan": 2,
+   "Süni intellekt": 13,
+   "called_machine": [
+    0.867,
+    0.621,
+    0.963
+   ]
+  }
+ },
+ "rejected": [
+  {
+   "row": null,
+   "source": "human",
+   "group": "natural",
+   "id": null,
+   "problem": "Başqa dil",
+   "note": null,
+   "split": "calibration"
+  },
+  {
+   "row": null,
+   "source": "human",
+   "group": "natural",
+   "id": null,
+   "problem": "Başqa dil",
+   "note": null,
+   "split": "train"
+  },
+  {
+   "row": null,
+   "source": "human",
+   "group": "natural",
+   "id": null,
+   "problem": "Hərflər itib",
+   "note": null,
+   "split": "test"
+  }
+ ],
+ "human_with_defect": [
+  0.033,
+  0.011,
+  0.093
+ ]
+}

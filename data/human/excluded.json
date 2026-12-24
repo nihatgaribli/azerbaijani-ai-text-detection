@@ -1,0 +1,114 @@
+[
+ {
+  "id": null,
+  "group": "natural",
+  "split": "train",
+  "by": "reading after the manual check",
+  "reason": "scanned book, letters misread"
+ },
+ {
+  "id": null,
+  "group": "natural",
+  "split": "calibration",
+  "by": "reading after the manual check",
+  "reason": "letters lost"
+ },
+ {
+  "id": null,
+  "group": "natural",
+  "split": "calibration",
+  "by": "reading after the manual check",
+  "reason": "letters lost"
+ },
+ {
+  "id": null,
+  "group": "natural",
+  "split": "test",
+  "by": "reading after the manual check",
+  "reason": "letters lost"
+ },
+ {
+  "id": null,
+  "group": "natural",
+  "split": "test",
+  "by": "reading after the manual check",
+  "reason": "letters lost"
+ },
+ {
+  "id": null,
+  "group": "natural",
+  "split": "calibration",
+  "by": "reading after the manual check",
+  "reason": "letters lost"
+ },
+ {
+  "id": null,
+  "group": "natural",
+  "split": "train",
+  "by": "reading after the manual check",
+  "reason": "scanned book, letters misread"
+ },
+ {
+  "id": null,
+  "group": "natural",
+  "split": "train",
+  "by": "manual check (author)",
+  "reason": "other language"
+ },
+ {
+  "id": null,
+  "group": "natural",
+  "split": "train",
+  "by": "reading after the manual check",
+  "reason": "letters lost"
+ },
+ {
+  "id": null,
+  "group": "natural",
+  "split": "test",
+  "by": "manual check (author)",
+  "reason": "letters lost (in fact \"$\" typed for \"ş\")"
+ },
+ {
+  "id": null,
+  "group": "natural",
+  "split": "calibration",
+  "by": "manual check (author)",
+  "reason": "other language, letters lost"
+ },
+ {
+  "id": null,
+  "group": "natural",
+  "split": "test",
+  "by": "reading after the manual check",
+  "reason": "letters lost"
+ },
+ {
+  "id": null,
+  "group": "natural",
+  "split": "train",
+  "by": "reading after the manual check",
+  "reason": "letters lost"
+ },
+ {
+  "id": null,
+  "group": "natural",
+  "split": "calibration",
+  "by": "reading after the manual check",
+  "reason": "letters lost"
+ },
+ {
+  "id": null,
+  "group": "natural",
+  "split": "test",
+  "by": "reading after the manual check",
+  "reason": "letters lost"
+ },
+ {
+  "id": null,
+  "group": "natural",
+  "split": "calibration",
+  "by": "reading after the manual check",
+  "reason": "scanned book, letters misread"
+ }
+]

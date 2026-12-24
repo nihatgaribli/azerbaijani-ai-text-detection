@@ -1,0 +1,5992 @@
+{
+ "binoculars_gemma-4-E2B_plain": {
+  "seeds": 1,
+  "auroc": {
+   "standard": 0.6083,
+   "folded": 0.4776,
+   "restored": 0.6133
+  },
+  "0.95": {
+   "n": {
+    "human web": 486,
+    "human matched": 162,
+    "human wiki": 400,
+    "human natural": 345,
+    "machine anthropic/claude-sonnet-5@default": 299,
+    "plain anthropic/claude-sonnet-5@default": 76,
+    "machine google/gemini-3-flash-preview": 300,
+    "plain google/gemini-3-flash-preview": 100,
+    "machine google/gemini-3.1-flash-lite-preview": 300,
+    "plain google/gemini-3.1-flash-lite-preview": 100,
+    "machine openai/gpt-5.4-nano-2026-03-17": 300,
+    "plain openai/gpt-5.4-nano-2026-03-17": 100,
+    "machine openai/gpt-oss-120b": 300,
+    "plain openai/gpt-oss-120b": 100,
+    "machine all": 1499,
+    "plain all": 476,
+    "plain, letters left out": 356
+   },
+   "rates": {
+    "human web | standard": [
+     0.0391,
+     0.0189,
+     0.0771
+    ],
+    "human web | folded": [
+     0.0021,
+     0.0,
+     0.0083
+    ],
+    "human web | folded, own threshold": [
+     0.07,
+     0.0423,
+     0.1025
+    ],
+    "human web | restored": [
+     0.0412,
+     0.022,
+     0.0717
+    ],
+    "human matched | standard": [
+     0.0185,
+     0.0,
+     0.0581
+    ],
+    "human matched | folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "human matched | folded, own threshold": [
+     0.0309,
+     0.0061,
+     0.066
+    ],
+    "human matched | restored": [
+     0.0309,
+     0.0,
+     0.0795
+    ],
+    "human wiki | standard": [
+     0.015,
+     0.005,
+     0.0325
+    ],
+    "human wiki | folded": [
+     0.0025,
+     0.0,
+     0.0075
+    ],
+    "human wiki | folded, own threshold": [
+     0.075,
+     0.04,
+     0.105
+    ],
+    "human wiki | restored": [
+     0.0075,
+     0.0,
+     0.025
+    ],
+    "human natural | restored": [
+     0.0174,
+     0.0,
+     0.0427
+    ],
+    "human natural | typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "human natural | typed, own threshold": [
+     0.029,
+     0.0147,
+     0.0529
+    ],
+    "machine anthropic/claude-sonnet-5@default | standard": [
+     0.0535,
+     0.0201,
+     0.1104
+    ],
+    "machine anthropic/claude-sonnet-5@default | folded": [
+     0.0033,
+     0.0,
+     0.01
+    ],
+    "machine anthropic/claude-sonnet-5@default | folded, own threshold": [
+     0.0268,
+     0.01,
+     0.0535
+    ],
+    "machine anthropic/claude-sonnet-5@default | restored": [
+     0.0569,
+     0.0201,
+     0.1137
+    ],
+    "plain anthropic/claude-sonnet-5@default | restored": [
+     0.0526,
+     0.0132,
+     0.1053
+    ],
+    "plain anthropic/claude-sonnet-5@default | typed": [
+     0.0132,
+     0.0,
+     0.0395
+    ],
+    "plain anthropic/claude-sonnet-5@default | typed, own threshold": [
+     0.0395,
+     0.0,
+     0.1184
+    ],
+    "machine google/gemini-3-flash-preview | standard": [
+     0.09,
+     0.0367,
+     0.15
+    ],
+    "machine google/gemini-3-flash-preview | folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine google/gemini-3-flash-preview | folded, own threshold": [
+     0.06,
+     0.0267,
+     0.0933
+    ],
+    "machine google/gemini-3-flash-preview | restored": [
+     0.0867,
+     0.04,
+     0.15
+    ],
+    "plain google/gemini-3-flash-preview | restored": [
+     0.1,
+     0.04,
+     0.17
+    ],
+    "plain google/gemini-3-flash-preview | typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain google/gemini-3-flash-preview | typed, own threshold": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | standard": [
+     0.0633,
+     0.0233,
+     0.1033
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | folded": [
+     0.0,
+     0.0,
+     0.0067
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | folded, own threshold": [
+     0.04,
+     0.0133,
+     0.0733
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | restored": [
+     0.06,
+     0.0267,
+     0.1133
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | restored": [
+     0.08,
+     0.03,
+     0.2
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | typed, own threshold": [
+     0.02,
+     0.0,
+     0.1
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | standard": [
+     0.0433,
+     0.0133,
+     0.0867
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | folded": [
+     0.0033,
+     0.0,
+     0.0133
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | folded, own threshold": [
+     0.0433,
+     0.0167,
+     0.0767
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | restored": [
+     0.0533,
+     0.0167,
+     0.09
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | restored": [
+     0.03,
+     0.0,
+     0.07
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | typed, own threshold": [
+     0.05,
+     0.0,
+     0.09
+    ],
+    "machine openai/gpt-oss-120b | standard": [
+     0.0533,
+     0.03,
+     0.09
+    ],
+    "machine openai/gpt-oss-120b | folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine openai/gpt-oss-120b | folded, own threshold": [
+     0.0367,
+     0.0133,
+     0.0667
+    ],
+    "machine openai/gpt-oss-120b | restored": [
+     0.0567,
+     0.03,
+     0.0967
+    ],
+    "plain openai/gpt-oss-120b | restored": [
+     0.06,
+     0.01,
+     0.11
+    ],
+    "plain openai/gpt-oss-120b | typed": [
+     0.01,
+     0.0,
+     0.03
+    ],
+    "plain openai/gpt-oss-120b | typed, own threshold": [
+     0.11,
+     0.04,
+     0.17
+    ],
+    "machine all | standard": [
+     0.0607,
+     0.0307,
+     0.0961
+    ],
+    "machine all | folded": [
+     0.0013,
+     0.0,
+     0.0047
+    ],
+    "machine all | folded, own threshold": [
+     0.0414,
+     0.0227,
+     0.064
+    ],
+    "machine all | restored": [
+     0.0627,
+     0.034,
+     0.1013
+    ],
+    "plain all | restored": [
+     0.0651,
+     0.0373,
+     0.1
+    ],
+    "plain all | typed": [
+     0.0042,
+     0.0,
+     0.0104
+    ],
+    "plain all | typed, own threshold": [
+     0.0441,
+     0.019,
+     0.0756
+    ],
+    "plain, letters left out | restored": [
+     0.0787,
+     0.0437,
+     0.1203
+    ],
+    "plain, letters left out | typed": [
+     0.0028,
+     0.0,
+     0.0086
+    ],
+    "plain, letters left out | typed, own threshold": [
+     0.014,
+     0.0028,
+     0.04
+    ]
+   },
+   "changes": {
+    "human web | folded minus standard": [
+     -0.037,
+     -0.072,
+     -0.0177
+    ],
+    "human web | folded, own threshold minus folded": [
+     0.0679,
+     0.0398,
+     0.1002
+    ],
+    "human web | restored minus folded": [
+     0.0391,
+     0.0201,
+     0.0677
+    ],
+    "human web | restored minus standard": [
+     0.0021,
+     -0.0139,
+     0.0127
+    ],
+    "human matched | folded minus standard": [
+     -0.0185,
+     -0.0581,
+     0.0
+    ],
+    "human matched | folded, own threshold minus folded": [
+     0.0309,
+     0.0061,
+     0.066
+    ],
+    "human matched | restored minus folded": [
+     0.0309,
+     0.0,
+     0.0795
+    ],
+    "human matched | restored minus standard": [
+     0.0123,
+     -0.0067,
+     0.0347
+    ],
+    "human wiki | folded minus standard": [
+     -0.0125,
+     -0.03,
+     0.0
+    ],
+    "human wiki | folded, own threshold minus folded": [
+     0.0725,
+     0.0375,
+     0.1025
+    ],
+    "human wiki | restored minus folded": [
+     0.005,
+     -0.0025,
+     0.0225
+    ],
+    "human wiki | restored minus standard": [
+     -0.0075,
+     -0.0175,
+     0.0026
+    ],
+    "human natural | restored minus typed": [
+     0.0174,
+     0.0,
+     0.0427
+    ],
+    "human natural | typed, own threshold minus typed": [
+     0.029,
+     0.0147,
+     0.0529
+    ],
+    "machine anthropic/claude-sonnet-5@default | folded minus standard": [
+     -0.0502,
+     -0.107,
+     -0.02
+    ],
+    "machine anthropic/claude-sonnet-5@default | folded, own threshold minus folded": [
+     0.0234,
+     0.01,
+     0.0535
+    ],
+    "machine anthropic/claude-sonnet-5@default | restored minus folded": [
+     0.0535,
+     0.0201,
+     0.1104
+    ],
+    "machine anthropic/claude-sonnet-5@default | restored minus standard": [
+     0.0033,
+     -0.01,
+     0.0167
+    ],
+    "plain anthropic/claude-sonnet-5@default | restored minus typed": [
+     0.0395,
+     0.0,
+     0.0921
+    ],
+    "plain anthropic/claude-sonnet-5@default | typed, own threshold minus typed": [
+     0.0263,
+     0.0,
+     0.1053
+    ],
+    "machine google/gemini-3-flash-preview | folded minus standard": [
+     -0.09,
+     -0.15,
+     -0.0367
+    ],
+    "machine google/gemini-3-flash-preview | folded, own threshold minus folded": [
+     0.06,
+     0.0267,
+     0.0933
+    ],
+    "machine google/gemini-3-flash-preview | restored minus folded": [
+     0.0867,
+     0.04,
+     0.15
+    ],
+    "machine google/gemini-3-flash-preview | restored minus standard": [
+     -0.0033,
+     -0.0167,
+     0.0167
+    ],
+    "plain google/gemini-3-flash-preview | restored minus typed": [
+     0.1,
+     0.04,
+     0.17
+    ],
+    "plain google/gemini-3-flash-preview | typed, own threshold minus typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | folded minus standard": [
+     -0.0633,
+     -0.1,
+     -0.0233
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | folded, own threshold minus folded": [
+     0.04,
+     0.01,
+     0.0701
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | restored minus folded": [
+     0.06,
+     0.0267,
+     0.11
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | restored minus standard": [
+     -0.0033,
+     -0.0133,
+     0.02
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | restored minus typed": [
+     0.08,
+     0.03,
+     0.2
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | typed, own threshold minus typed": [
+     0.02,
+     0.0,
+     0.1
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | folded minus standard": [
+     -0.04,
+     -0.08,
+     -0.0133
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | folded, own threshold minus folded": [
+     0.04,
+     0.0133,
+     0.0733
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | restored minus folded": [
+     0.05,
+     0.0167,
+     0.0833
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | restored minus standard": [
+     0.01,
+     -0.01,
+     0.0233
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | restored minus typed": [
+     0.03,
+     0.0,
+     0.07
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | typed, own threshold minus typed": [
+     0.05,
+     0.0,
+     0.09
+    ],
+    "machine openai/gpt-oss-120b | folded minus standard": [
+     -0.0533,
+     -0.09,
+     -0.03
+    ],
+    "machine openai/gpt-oss-120b | folded, own threshold minus folded": [
+     0.0367,
+     0.0133,
+     0.0667
+    ],
+    "machine openai/gpt-oss-120b | restored minus folded": [
+     0.0567,
+     0.03,
+     0.0967
+    ],
+    "machine openai/gpt-oss-120b | restored minus standard": [
+     0.0033,
+     -0.0067,
+     0.02
+    ],
+    "plain openai/gpt-oss-120b | restored minus typed": [
+     0.05,
+     0.0,
+     0.1
+    ],
+    "plain openai/gpt-oss-120b | typed, own threshold minus typed": [
+     0.1,
+     0.04,
+     0.16
+    ],
+    "machine all | folded minus standard": [
+     -0.0594,
+     -0.0928,
+     -0.0307
+    ],
+    "machine all | folded, own threshold minus folded": [
+     0.04,
+     0.0213,
+     0.0633
+    ],
+    "machine all | restored minus folded": [
+     0.0614,
+     0.034,
+     0.0975
+    ],
+    "machine all | restored minus standard": [
+     0.002,
+     -0.0027,
+     0.0087
+    ],
+    "plain all | restored minus typed": [
+     0.0609,
+     0.0356,
+     0.0962
+    ],
+    "plain all | typed, own threshold minus typed": [
+     0.0399,
+     0.0168,
+     0.0722
+    ],
+    "plain, letters left out | restored minus typed": [
+     0.0758,
+     0.0418,
+     0.1185
+    ],
+    "plain, letters left out | typed, own threshold minus typed": [
+     0.0112,
+     0.0,
+     0.0369
+    ],
+    "natural typed minus matched folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "natural typed, own threshold minus matched folded, own threshold": [
+     -0.0019,
+     -0.0363,
+     0.0272
+    ]
+   }
+  },
+  "0.99": {
+   "n": {
+    "human web": 486,
+    "human matched": 162,
+    "human wiki": 400,
+    "human natural": 345,
+    "machine anthropic/claude-sonnet-5@default": 299,
+    "plain anthropic/claude-sonnet-5@default": 76,
+    "machine google/gemini-3-flash-preview": 300,
+    "plain google/gemini-3-flash-preview": 100,
+    "machine google/gemini-3.1-flash-lite-preview": 300,
+    "plain google/gemini-3.1-flash-lite-preview": 100,
+    "machine openai/gpt-5.4-nano-2026-03-17": 300,
+    "plain openai/gpt-5.4-nano-2026-03-17": 100,
+    "machine openai/gpt-oss-120b": 300,
+    "plain openai/gpt-oss-120b": 100,
+    "machine all": 1499,
+    "plain all": 476,
+    "plain, letters left out": 356
+   },
+   "rates": {
+    "human web | standard": [
+     0.0103,
+     0.0021,
+     0.0249
+    ],
+    "human web | folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "human web | folded, own threshold": [
+     0.0041,
+     0.0,
+     0.0359
+    ],
+    "human web | restored": [
+     0.0082,
+     0.002,
+     0.0273
+    ],
+    "human matched | standard": [
+     0.0062,
+     0.0,
+     0.0261
+    ],
+    "human matched | folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "human matched | folded, own threshold": [
+     0.0,
+     0.0,
+     0.012
+    ],
+    "human matched | restored": [
+     0.0123,
+     0.0,
+     0.0377
+    ],
+    "human wiki | standard": [
+     0.005,
+     0.0,
+     0.015
+    ],
+    "human wiki | folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "human wiki | folded, own threshold": [
+     0.0025,
+     0.0,
+     0.04
+    ],
+    "human wiki | restored": [
+     0.0025,
+     0.0,
+     0.0125
+    ],
+    "human natural | restored": [
+     0.0029,
+     0.0,
+     0.0128
+    ],
+    "human natural | typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "human natural | typed, own threshold": [
+     0.0029,
+     0.0,
+     0.0273
+    ],
+    "machine anthropic/claude-sonnet-5@default | standard": [
+     0.0067,
+     0.0,
+     0.0234
+    ],
+    "machine anthropic/claude-sonnet-5@default | folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine anthropic/claude-sonnet-5@default | folded, own threshold": [
+     0.0033,
+     0.0,
+     0.0167
+    ],
+    "machine anthropic/claude-sonnet-5@default | restored": [
+     0.0067,
+     0.0,
+     0.0234
+    ],
+    "plain anthropic/claude-sonnet-5@default | restored": [
+     0.0132,
+     0.0,
+     0.0526
+    ],
+    "plain anthropic/claude-sonnet-5@default | typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain anthropic/claude-sonnet-5@default | typed, own threshold": [
+     0.0132,
+     0.0,
+     0.0526
+    ],
+    "machine google/gemini-3-flash-preview | standard": [
+     0.0167,
+     0.0067,
+     0.0433
+    ],
+    "machine google/gemini-3-flash-preview | folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine google/gemini-3-flash-preview | folded, own threshold": [
+     0.0033,
+     0.0,
+     0.03
+    ],
+    "machine google/gemini-3-flash-preview | restored": [
+     0.0167,
+     0.0067,
+     0.0467
+    ],
+    "plain google/gemini-3-flash-preview | restored": [
+     0.02,
+     0.0,
+     0.08
+    ],
+    "plain google/gemini-3-flash-preview | typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain google/gemini-3-flash-preview | typed, own threshold": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | standard": [
+     0.0233,
+     0.01,
+     0.0467
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | folded, own threshold": [
+     0.0033,
+     0.0,
+     0.0133
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | restored": [
+     0.03,
+     0.01,
+     0.05
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | restored": [
+     0.02,
+     0.0,
+     0.06
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | typed, own threshold": [
+     0.0,
+     0.0,
+     0.02
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | standard": [
+     0.01,
+     0.0,
+     0.03
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | folded, own threshold": [
+     0.01,
+     0.0,
+     0.03
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | restored": [
+     0.0067,
+     0.0,
+     0.03
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | restored": [
+     0.02,
+     0.0,
+     0.06
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | typed, own threshold": [
+     0.0,
+     0.0,
+     0.03
+    ],
+    "machine openai/gpt-oss-120b | standard": [
+     0.0267,
+     0.01,
+     0.05
+    ],
+    "machine openai/gpt-oss-120b | folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine openai/gpt-oss-120b | folded, own threshold": [
+     0.0,
+     0.0,
+     0.02
+    ],
+    "machine openai/gpt-oss-120b | restored": [
+     0.0267,
+     0.01,
+     0.05
+    ],
+    "plain openai/gpt-oss-120b | restored": [
+     0.0,
+     0.0,
+     0.03
+    ],
+    "plain openai/gpt-oss-120b | typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain openai/gpt-oss-120b | typed, own threshold": [
+     0.02,
+     0.0,
+     0.07
+    ],
+    "machine all | standard": [
+     0.0167,
+     0.01,
+     0.0307
+    ],
+    "machine all | folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine all | folded, own threshold": [
+     0.004,
+     0.0007,
+     0.0167
+    ],
+    "machine all | restored": [
+     0.0173,
+     0.01,
+     0.0314
+    ],
+    "plain all | restored": [
+     0.0147,
+     0.0062,
+     0.0403
+    ],
+    "plain all | typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain all | typed, own threshold": [
+     0.0063,
+     0.0,
+     0.0252
+    ],
+    "plain, letters left out | restored": [
+     0.014,
+     0.0028,
+     0.0472
+    ],
+    "plain, letters left out | typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain, letters left out | typed, own threshold": [
+     0.0028,
+     0.0,
+     0.0138
+    ]
+   },
+   "changes": {
+    "human web | folded minus standard": [
+     -0.0103,
+     -0.0246,
+     -0.0021
+    ],
+    "human web | folded, own threshold minus folded": [
+     0.0041,
+     0.0,
+     0.0359
+    ],
+    "human web | restored minus folded": [
+     0.0082,
+     0.002,
+     0.0267
+    ],
+    "human web | restored minus standard": [
+     -0.0021,
+     -0.0063,
+     0.0084
+    ],
+    "human matched | folded minus standard": [
+     -0.0062,
+     -0.0261,
+     0.0
+    ],
+    "human matched | folded, own threshold minus folded": [
+     0.0,
+     0.0,
+     0.012
+    ],
+    "human matched | restored minus folded": [
+     0.0123,
+     0.0,
+     0.0377
+    ],
+    "human matched | restored minus standard": [
+     0.0062,
+     -0.0132,
+     0.0164
+    ],
+    "human wiki | folded minus standard": [
+     -0.005,
+     -0.015,
+     0.0
+    ],
+    "human wiki | folded, own threshold minus folded": [
+     0.0025,
+     0.0,
+     0.04
+    ],
+    "human wiki | restored minus folded": [
+     0.0025,
+     0.0,
+     0.0125
+    ],
+    "human wiki | restored minus standard": [
+     -0.0025,
+     -0.0075,
+     0.005
+    ],
+    "human natural | restored minus typed": [
+     0.0029,
+     0.0,
+     0.0128
+    ],
+    "human natural | typed, own threshold minus typed": [
+     0.0029,
+     0.0,
+     0.0273
+    ],
+    "machine anthropic/claude-sonnet-5@default | folded minus standard": [
+     -0.0067,
+     -0.0234,
+     0.0
+    ],
+    "machine anthropic/claude-sonnet-5@default | folded, own threshold minus folded": [
+     0.0033,
+     0.0,
+     0.0167
+    ],
+    "machine anthropic/claude-sonnet-5@default | restored minus folded": [
+     0.0067,
+     0.0,
+     0.0234
+    ],
+    "machine anthropic/claude-sonnet-5@default | restored minus standard": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain anthropic/claude-sonnet-5@default | restored minus typed": [
+     0.0132,
+     0.0,
+     0.0526
+    ],
+    "plain anthropic/claude-sonnet-5@default | typed, own threshold minus typed": [
+     0.0132,
+     0.0,
+     0.0526
+    ],
+    "machine google/gemini-3-flash-preview | folded minus standard": [
+     -0.0167,
+     -0.0433,
+     -0.0067
+    ],
+    "machine google/gemini-3-flash-preview | folded, own threshold minus folded": [
+     0.0033,
+     0.0,
+     0.03
+    ],
+    "machine google/gemini-3-flash-preview | restored minus folded": [
+     0.0167,
+     0.0067,
+     0.0467
+    ],
+    "machine google/gemini-3-flash-preview | restored minus standard": [
+     0.0,
+     -0.0067,
+     0.01
+    ],
+    "plain google/gemini-3-flash-preview | restored minus typed": [
+     0.02,
+     0.0,
+     0.08
+    ],
+    "plain google/gemini-3-flash-preview | typed, own threshold minus typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | folded minus standard": [
+     -0.0233,
+     -0.0467,
+     -0.01
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | folded, own threshold minus folded": [
+     0.0033,
+     0.0,
+     0.0133
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | restored minus folded": [
+     0.03,
+     0.01,
+     0.05
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | restored minus standard": [
+     0.0067,
+     -0.0067,
+     0.0133
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | restored minus typed": [
+     0.02,
+     0.0,
+     0.06
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | typed, own threshold minus typed": [
+     0.0,
+     0.0,
+     0.02
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | folded minus standard": [
+     -0.01,
+     -0.03,
+     0.0
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | folded, own threshold minus folded": [
+     0.01,
+     0.0,
+     0.03
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | restored minus folded": [
+     0.0067,
+     0.0,
+     0.03
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | restored minus standard": [
+     -0.0033,
+     -0.01,
+     0.0
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | restored minus typed": [
+     0.02,
+     0.0,
+     0.06
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | typed, own threshold minus typed": [
+     0.0,
+     0.0,
+     0.03
+    ],
+    "machine openai/gpt-oss-120b | folded minus standard": [
+     -0.0267,
+     -0.05,
+     -0.01
+    ],
+    "machine openai/gpt-oss-120b | folded, own threshold minus folded": [
+     0.0,
+     0.0,
+     0.02
+    ],
+    "machine openai/gpt-oss-120b | restored minus folded": [
+     0.0267,
+     0.01,
+     0.05
+    ],
+    "machine openai/gpt-oss-120b | restored minus standard": [
+     0.0,
+     -0.0067,
+     0.01
+    ],
+    "plain openai/gpt-oss-120b | restored minus typed": [
+     0.0,
+     0.0,
+     0.03
+    ],
+    "plain openai/gpt-oss-120b | typed, own threshold minus typed": [
+     0.02,
+     0.0,
+     0.07
+    ],
+    "machine all | folded minus standard": [
+     -0.0167,
+     -0.0307,
+     -0.01
+    ],
+    "machine all | folded, own threshold minus folded": [
+     0.004,
+     0.0007,
+     0.0167
+    ],
+    "machine all | restored minus folded": [
+     0.0173,
+     0.01,
+     0.0314
+    ],
+    "machine all | restored minus standard": [
+     0.0007,
+     -0.0027,
+     0.0033
+    ],
+    "plain all | restored minus typed": [
+     0.0147,
+     0.0062,
+     0.0403
+    ],
+    "plain all | typed, own threshold minus typed": [
+     0.0063,
+     0.0,
+     0.0252
+    ],
+    "plain, letters left out | restored minus typed": [
+     0.014,
+     0.0028,
+     0.0472
+    ],
+    "plain, letters left out | typed, own threshold minus typed": [
+     0.0028,
+     0.0,
+     0.0138
+    ],
+    "natural typed minus matched folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "natural typed, own threshold minus matched folded, own threshold": [
+     0.0029,
+     0.0,
+     0.0257
+    ]
+   }
+  }
+ },
+ "binoculars_gemma-4-E2B_start": {
+  "seeds": 1,
+  "auroc": {
+   "standard": 0.9271,
+   "folded": 0.6779,
+   "restored": 0.9231
+  },
+  "0.95": {
+   "n": {
+    "human web": 486,
+    "human matched": 162,
+    "human wiki": 400,
+    "human natural": 345,
+    "machine anthropic/claude-sonnet-5@default": 299,
+    "plain anthropic/claude-sonnet-5@default": 76,
+    "machine google/gemini-3-flash-preview": 300,
+    "plain google/gemini-3-flash-preview": 100,
+    "machine google/gemini-3.1-flash-lite-preview": 300,
+    "plain google/gemini-3.1-flash-lite-preview": 100,
+    "machine openai/gpt-5.4-nano-2026-03-17": 300,
+    "plain openai/gpt-5.4-nano-2026-03-17": 100,
+    "machine openai/gpt-oss-120b": 300,
+    "plain openai/gpt-oss-120b": 100,
+    "machine all": 1499,
+    "plain all": 476,
+    "plain, letters left out": 356
+   },
+   "rates": {
+    "human web | standard": [
+     0.0514,
+     0.0204,
+     0.0861
+    ],
+    "human web | folded": [
+     0.0041,
+     0.0,
+     0.0121
+    ],
+    "human web | folded, own threshold": [
+     0.0412,
+     0.0143,
+     0.0686
+    ],
+    "human web | restored": [
+     0.0514,
+     0.0165,
+     0.0833
+    ],
+    "human matched | standard": [
+     0.0556,
+     0.0192,
+     0.1011
+    ],
+    "human matched | folded": [
+     0.0062,
+     0.0,
+     0.0178
+    ],
+    "human matched | folded, own threshold": [
+     0.0494,
+     0.0142,
+     0.1023
+    ],
+    "human matched | restored": [
+     0.0617,
+     0.0234,
+     0.1049
+    ],
+    "human wiki | standard": [
+     0.0525,
+     0.0225,
+     0.1025
+    ],
+    "human wiki | folded": [
+     0.01,
+     0.0,
+     0.02
+    ],
+    "human wiki | folded, own threshold": [
+     0.0875,
+     0.04,
+     0.135
+    ],
+    "human wiki | restored": [
+     0.055,
+     0.0225,
+     0.095
+    ],
+    "human natural | restored": [
+     0.029,
+     0.009,
+     0.0549
+    ],
+    "human natural | typed": [
+     0.0087,
+     0.0,
+     0.0322
+    ],
+    "human natural | typed, own threshold": [
+     0.0812,
+     0.0409,
+     0.1425
+    ],
+    "machine anthropic/claude-sonnet-5@default | standard": [
+     0.7659,
+     0.6555,
+     0.8562
+    ],
+    "machine anthropic/claude-sonnet-5@default | folded": [
+     0.0134,
+     0.0,
+     0.0368
+    ],
+    "machine anthropic/claude-sonnet-5@default | folded, own threshold": [
+     0.1438,
+     0.0936,
+     0.1906
+    ],
+    "machine anthropic/claude-sonnet-5@default | restored": [
+     0.7425,
+     0.6288,
+     0.8428
+    ],
+    "plain anthropic/claude-sonnet-5@default | restored": [
+     0.7763,
+     0.6316,
+     0.8947
+    ],
+    "plain anthropic/claude-sonnet-5@default | typed": [
+     0.1053,
+     0.0132,
+     0.2105
+    ],
+    "plain anthropic/claude-sonnet-5@default | typed, own threshold": [
+     0.4079,
+     0.3026,
+     0.5658
+    ],
+    "machine google/gemini-3-flash-preview | standard": [
+     0.5133,
+     0.3767,
+     0.6067
+    ],
+    "machine google/gemini-3-flash-preview | folded": [
+     0.0033,
+     0.0,
+     0.0267
+    ],
+    "machine google/gemini-3-flash-preview | folded, own threshold": [
+     0.14,
+     0.0833,
+     0.2
+    ],
+    "machine google/gemini-3-flash-preview | restored": [
+     0.48,
+     0.3667,
+     0.5867
+    ],
+    "plain google/gemini-3-flash-preview | restored": [
+     0.79,
+     0.68,
+     0.8702
+    ],
+    "plain google/gemini-3-flash-preview | typed": [
+     0.11,
+     0.02,
+     0.2002
+    ],
+    "plain google/gemini-3-flash-preview | typed, own threshold": [
+     0.36,
+     0.24,
+     0.48
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | standard": [
+     0.6633,
+     0.55,
+     0.7667
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | folded": [
+     0.01,
+     0.0,
+     0.0433
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | folded, own threshold": [
+     0.16,
+     0.0867,
+     0.22
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | restored": [
+     0.6367,
+     0.5367,
+     0.7367
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | restored": [
+     0.69,
+     0.53,
+     0.78
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | typed": [
+     0.22,
+     0.12,
+     0.34
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | typed, own threshold": [
+     0.57,
+     0.44,
+     0.72
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | standard": [
+     0.6667,
+     0.5433,
+     0.7667
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | folded": [
+     0.0133,
+     0.0,
+     0.0333
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | folded, own threshold": [
+     0.1333,
+     0.0733,
+     0.19
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | restored": [
+     0.64,
+     0.5267,
+     0.7434
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | restored": [
+     0.23,
+     0.09,
+     0.35
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | typed": [
+     0.41,
+     0.27,
+     0.54
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | typed, own threshold": [
+     0.76,
+     0.62,
+     0.85
+    ],
+    "machine openai/gpt-oss-120b | standard": [
+     0.9233,
+     0.8567,
+     0.96
+    ],
+    "machine openai/gpt-oss-120b | folded": [
+     0.1,
+     0.0433,
+     0.1833
+    ],
+    "machine openai/gpt-oss-120b | folded, own threshold": [
+     0.39,
+     0.2867,
+     0.4933
+    ],
+    "machine openai/gpt-oss-120b | restored": [
+     0.9067,
+     0.8367,
+     0.9533
+    ],
+    "plain openai/gpt-oss-120b | restored": [
+     0.25,
+     0.1498,
+     0.38
+    ],
+    "plain openai/gpt-oss-120b | typed": [
+     0.62,
+     0.47,
+     0.76
+    ],
+    "plain openai/gpt-oss-120b | typed, own threshold": [
+     0.89,
+     0.81,
+     0.95
+    ],
+    "machine all | standard": [
+     0.7065,
+     0.6124,
+     0.7753
+    ],
+    "machine all | folded": [
+     0.028,
+     0.012,
+     0.0567
+    ],
+    "machine all | folded, own threshold": [
+     0.1935,
+     0.1361,
+     0.2475
+    ],
+    "machine all | restored": [
+     0.6811,
+     0.5937,
+     0.7573
+    ],
+    "plain all | restored": [
+     0.5357,
+     0.4379,
+     0.6076
+    ],
+    "plain all | typed": [
+     0.3025,
+     0.2105,
+     0.3857
+    ],
+    "plain all | typed, own threshold": [
+     0.6071,
+     0.5224,
+     0.6912
+    ],
+    "plain, letters left out | restored": [
+     0.5843,
+     0.4917,
+     0.662
+    ],
+    "plain, letters left out | typed": [
+     0.2275,
+     0.1345,
+     0.3211
+    ],
+    "plain, letters left out | typed, own threshold": [
+     0.5534,
+     0.4582,
+     0.6526
+    ]
+   },
+   "changes": {
+    "human web | folded minus standard": [
+     -0.0473,
+     -0.0794,
+     -0.0164
+    ],
+    "human web | folded, own threshold minus folded": [
+     0.037,
+     0.0104,
+     0.063
+    ],
+    "human web | restored minus folded": [
+     0.0473,
+     0.0124,
+     0.0782
+    ],
+    "human web | restored minus standard": [
+     0.0,
+     -0.0126,
+     0.0063
+    ],
+    "human matched | folded minus standard": [
+     -0.0494,
+     -0.092,
+     -0.0187
+    ],
+    "human matched | folded, own threshold minus folded": [
+     0.0432,
+     0.0114,
+     0.0985
+    ],
+    "human matched | restored minus folded": [
+     0.0556,
+     0.023,
+     0.0955
+    ],
+    "human matched | restored minus standard": [
+     0.0062,
+     -0.0224,
+     0.0303
+    ],
+    "human wiki | folded minus standard": [
+     -0.0425,
+     -0.0925,
+     -0.015
+    ],
+    "human wiki | folded, own threshold minus folded": [
+     0.0775,
+     0.0325,
+     0.1226
+    ],
+    "human wiki | restored minus folded": [
+     0.045,
+     0.015,
+     0.085
+    ],
+    "human wiki | restored minus standard": [
+     0.0025,
+     -0.02,
+     0.01
+    ],
+    "human natural | restored minus typed": [
+     0.0203,
+     -0.0057,
+     0.042
+    ],
+    "human natural | typed, own threshold minus typed": [
+     0.0725,
+     0.0318,
+     0.1232
+    ],
+    "machine anthropic/claude-sonnet-5@default | folded minus standard": [
+     -0.7525,
+     -0.8329,
+     -0.6522
+    ],
+    "machine anthropic/claude-sonnet-5@default | folded, own threshold minus folded": [
+     0.1304,
+     0.0803,
+     0.1739
+    ],
+    "machine anthropic/claude-sonnet-5@default | restored minus folded": [
+     0.7291,
+     0.6221,
+     0.8227
+    ],
+    "machine anthropic/claude-sonnet-5@default | restored minus standard": [
+     -0.0234,
+     -0.0569,
+     0.0067
+    ],
+    "plain anthropic/claude-sonnet-5@default | restored minus typed": [
+     0.6711,
+     0.5658,
+     0.7895
+    ],
+    "plain anthropic/claude-sonnet-5@default | typed, own threshold minus typed": [
+     0.3026,
+     0.1974,
+     0.4737
+    ],
+    "machine google/gemini-3-flash-preview | folded minus standard": [
+     -0.51,
+     -0.5867,
+     -0.3766
+    ],
+    "machine google/gemini-3-flash-preview | folded, own threshold minus folded": [
+     0.1367,
+     0.0767,
+     0.1933
+    ],
+    "machine google/gemini-3-flash-preview | restored minus folded": [
+     0.4767,
+     0.3633,
+     0.5733
+    ],
+    "machine google/gemini-3-flash-preview | restored minus standard": [
+     -0.0333,
+     -0.0567,
+     0.0133
+    ],
+    "plain google/gemini-3-flash-preview | restored minus typed": [
+     0.68,
+     0.58,
+     0.77
+    ],
+    "plain google/gemini-3-flash-preview | typed, own threshold minus typed": [
+     0.25,
+     0.13,
+     0.39
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | folded minus standard": [
+     -0.6533,
+     -0.7401,
+     -0.5466
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | folded, own threshold minus folded": [
+     0.15,
+     0.0767,
+     0.2033
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | restored minus folded": [
+     0.6267,
+     0.5333,
+     0.7133
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | restored minus standard": [
+     -0.0267,
+     -0.05,
+     0.01
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | restored minus typed": [
+     0.47,
+     0.33,
+     0.56
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | typed, own threshold minus typed": [
+     0.35,
+     0.21,
+     0.51
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | folded minus standard": [
+     -0.6533,
+     -0.75,
+     -0.54
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | folded, own threshold minus folded": [
+     0.12,
+     0.0633,
+     0.1767
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | restored minus folded": [
+     0.6267,
+     0.5232,
+     0.7233
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | restored minus standard": [
+     -0.0267,
+     -0.05,
+     0.0033
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | restored minus typed": [
+     -0.18,
+     -0.31,
+     -0.07
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | typed, own threshold minus typed": [
+     0.35,
+     0.2,
+     0.49
+    ],
+    "machine openai/gpt-oss-120b | folded minus standard": [
+     -0.8233,
+     -0.86,
+     -0.7533
+    ],
+    "machine openai/gpt-oss-120b | folded, own threshold minus folded": [
+     0.29,
+     0.1733,
+     0.3933
+    ],
+    "machine openai/gpt-oss-120b | restored minus folded": [
+     0.8067,
+     0.7432,
+     0.8467
+    ],
+    "machine openai/gpt-oss-120b | restored minus standard": [
+     -0.0167,
+     -0.0333,
+     0.0067
+    ],
+    "plain openai/gpt-oss-120b | restored minus typed": [
+     -0.37,
+     -0.48,
+     -0.25
+    ],
+    "plain openai/gpt-oss-120b | typed, own threshold minus typed": [
+     0.27,
+     0.1497,
+     0.42
+    ],
+    "machine all | folded minus standard": [
+     -0.6785,
+     -0.7277,
+     -0.5971
+    ],
+    "machine all | folded, own threshold minus folded": [
+     0.1654,
+     0.1047,
+     0.214
+    ],
+    "machine all | restored minus folded": [
+     0.6531,
+     0.5777,
+     0.7101
+    ],
+    "machine all | restored minus standard": [
+     -0.0254,
+     -0.034,
+     -0.006
+    ],
+    "plain all | restored minus typed": [
+     0.2332,
+     0.1698,
+     0.2801
+    ],
+    "plain all | typed, own threshold minus typed": [
+     0.3046,
+     0.2089,
+     0.4147
+    ],
+    "plain, letters left out | restored minus typed": [
+     0.3567,
+     0.2811,
+     0.42
+    ],
+    "plain, letters left out | typed, own threshold minus typed": [
+     0.3258,
+     0.216,
+     0.446
+    ],
+    "natural typed minus matched folded": [
+     0.0025,
+     -0.007,
+     0.0286
+    ],
+    "natural typed, own threshold minus matched folded, own threshold": [
+     0.0318,
+     -0.0206,
+     0.0861
+    ]
+   }
+  },
+  "0.99": {
+   "n": {
+    "human web": 486,
+    "human matched": 162,
+    "human wiki": 400,
+    "human natural": 345,
+    "machine anthropic/claude-sonnet-5@default": 299,
+    "plain anthropic/claude-sonnet-5@default": 76,
+    "machine google/gemini-3-flash-preview": 300,
+    "plain google/gemini-3-flash-preview": 100,
+    "machine google/gemini-3.1-flash-lite-preview": 300,
+    "plain google/gemini-3.1-flash-lite-preview": 100,
+    "machine openai/gpt-5.4-nano-2026-03-17": 300,
+    "plain openai/gpt-5.4-nano-2026-03-17": 100,
+    "machine openai/gpt-oss-120b": 300,
+    "plain openai/gpt-oss-120b": 100,
+    "machine all": 1499,
+    "plain all": 476,
+    "plain, letters left out": 356
+   },
+   "rates": {
+    "human web | standard": [
+     0.0082,
+     0.0,
+     0.0289
+    ],
+    "human web | folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "human web | folded, own threshold": [
+     0.0103,
+     0.0,
+     0.0225
+    ],
+    "human web | restored": [
+     0.0082,
+     0.0,
+     0.0256
+    ],
+    "human matched | standard": [
+     0.0062,
+     0.0,
+     0.0353
+    ],
+    "human matched | folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "human matched | folded, own threshold": [
+     0.0123,
+     0.0,
+     0.0318
+    ],
+    "human matched | restored": [
+     0.0,
+     0.0,
+     0.0349
+    ],
+    "human wiki | standard": [
+     0.015,
+     0.005,
+     0.0325
+    ],
+    "human wiki | folded": [
+     0.0,
+     0.0,
+     0.005
+    ],
+    "human wiki | folded, own threshold": [
+     0.0175,
+     0.0025,
+     0.04
+    ],
+    "human wiki | restored": [
+     0.015,
+     0.005,
+     0.035
+    ],
+    "human natural | restored": [
+     0.0116,
+     0.0026,
+     0.026
+    ],
+    "human natural | typed": [
+     0.0,
+     0.0,
+     0.0083
+    ],
+    "human natural | typed, own threshold": [
+     0.029,
+     0.0026,
+     0.0559
+    ],
+    "machine anthropic/claude-sonnet-5@default | standard": [
+     0.4582,
+     0.3512,
+     0.6622
+    ],
+    "machine anthropic/claude-sonnet-5@default | folded": [
+     0.0,
+     0.0,
+     0.0033
+    ],
+    "machine anthropic/claude-sonnet-5@default | folded, own threshold": [
+     0.0435,
+     0.0033,
+     0.097
+    ],
+    "machine anthropic/claude-sonnet-5@default | restored": [
+     0.4247,
+     0.3344,
+     0.6288
+    ],
+    "plain anthropic/claude-sonnet-5@default | restored": [
+     0.5789,
+     0.4342,
+     0.7109
+    ],
+    "plain anthropic/claude-sonnet-5@default | typed": [
+     0.0263,
+     0.0,
+     0.0658
+    ],
+    "plain anthropic/claude-sonnet-5@default | typed, own threshold": [
+     0.1974,
+     0.0395,
+     0.3684
+    ],
+    "machine google/gemini-3-flash-preview | standard": [
+     0.26,
+     0.1866,
+     0.3734
+    ],
+    "machine google/gemini-3-flash-preview | folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine google/gemini-3-flash-preview | folded, own threshold": [
+     0.0367,
+     0.0,
+     0.0933
+    ],
+    "machine google/gemini-3-flash-preview | restored": [
+     0.2367,
+     0.1767,
+     0.3667
+    ],
+    "plain google/gemini-3-flash-preview | restored": [
+     0.46,
+     0.34,
+     0.65
+    ],
+    "plain google/gemini-3-flash-preview | typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain google/gemini-3-flash-preview | typed, own threshold": [
+     0.18,
+     0.05,
+     0.29
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | standard": [
+     0.3467,
+     0.2467,
+     0.5201
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | folded, own threshold": [
+     0.04,
+     0.0,
+     0.0967
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | restored": [
+     0.32,
+     0.2133,
+     0.5
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | restored": [
+     0.37,
+     0.23,
+     0.58
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | typed": [
+     0.07,
+     0.02,
+     0.15
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | typed, own threshold": [
+     0.31,
+     0.15,
+     0.43
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | standard": [
+     0.3067,
+     0.2033,
+     0.51
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | folded, own threshold": [
+     0.0333,
+     0.0,
+     0.07
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | restored": [
+     0.28,
+     0.1967,
+     0.48
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | restored": [
+     0.06,
+     0.01,
+     0.12
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | typed": [
+     0.12,
+     0.03,
+     0.27
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | typed, own threshold": [
+     0.5,
+     0.32,
+     0.66
+    ],
+    "machine openai/gpt-oss-120b | standard": [
+     0.73,
+     0.62,
+     0.86
+    ],
+    "machine openai/gpt-oss-120b | folded": [
+     0.0033,
+     0.0,
+     0.03
+    ],
+    "machine openai/gpt-oss-120b | folded, own threshold": [
+     0.1767,
+     0.06,
+     0.2733
+    ],
+    "machine openai/gpt-oss-120b | restored": [
+     0.6933,
+     0.58,
+     0.8201
+    ],
+    "plain openai/gpt-oss-120b | restored": [
+     0.08,
+     0.03,
+     0.18
+    ],
+    "plain openai/gpt-oss-120b | typed": [
+     0.25,
+     0.14,
+     0.44
+    ],
+    "plain openai/gpt-oss-120b | typed, own threshold": [
+     0.72,
+     0.51,
+     0.85
+    ],
+    "machine all | standard": [
+     0.4203,
+     0.3371,
+     0.5812
+    ],
+    "machine all | folded": [
+     0.0007,
+     0.0,
+     0.006
+    ],
+    "machine all | folded, own threshold": [
+     0.066,
+     0.016,
+     0.1181
+    ],
+    "machine all | restored": [
+     0.3909,
+     0.3167,
+     0.558
+    ],
+    "plain all | restored": [
+     0.2962,
+     0.2274,
+     0.416
+    ],
+    "plain all | typed": [
+     0.0966,
+     0.0521,
+     0.1824
+    ],
+    "plain all | typed, own threshold": [
+     0.3908,
+     0.2412,
+     0.5073
+    ],
+    "plain, letters left out | restored": [
+     0.3483,
+     0.267,
+     0.4724
+    ],
+    "plain, letters left out | typed": [
+     0.0534,
+     0.0144,
+     0.1205
+    ],
+    "plain, letters left out | typed, own threshold": [
+     0.323,
+     0.1667,
+     0.4399
+    ]
+   },
+   "changes": {
+    "human web | folded minus standard": [
+     -0.0082,
+     -0.0285,
+     0.0
+    ],
+    "human web | folded, own threshold minus folded": [
+     0.0103,
+     0.0,
+     0.0225
+    ],
+    "human web | restored minus folded": [
+     0.0082,
+     0.0,
+     0.0254
+    ],
+    "human web | restored minus standard": [
+     0.0,
+     -0.0061,
+     0.0042
+    ],
+    "human matched | folded minus standard": [
+     -0.0062,
+     -0.0353,
+     0.0
+    ],
+    "human matched | folded, own threshold minus folded": [
+     0.0123,
+     0.0,
+     0.0318
+    ],
+    "human matched | restored minus folded": [
+     0.0,
+     0.0,
+     0.0349
+    ],
+    "human matched | restored minus standard": [
+     -0.0062,
+     -0.0242,
+     0.0064
+    ],
+    "human wiki | folded minus standard": [
+     -0.015,
+     -0.0325,
+     -0.005
+    ],
+    "human wiki | folded, own threshold minus folded": [
+     0.0175,
+     0.0025,
+     0.04
+    ],
+    "human wiki | restored minus folded": [
+     0.015,
+     0.005,
+     0.0325
+    ],
+    "human wiki | restored minus standard": [
+     0.0,
+     -0.0075,
+     0.0075
+    ],
+    "human natural | restored minus typed": [
+     0.0116,
+     0.0,
+     0.0251
+    ],
+    "human natural | typed, own threshold minus typed": [
+     0.029,
+     0.0,
+     0.0542
+    ],
+    "machine anthropic/claude-sonnet-5@default | folded minus standard": [
+     -0.4582,
+     -0.6556,
+     -0.3512
+    ],
+    "machine anthropic/claude-sonnet-5@default | folded, own threshold minus folded": [
+     0.0435,
+     0.0033,
+     0.097
+    ],
+    "machine anthropic/claude-sonnet-5@default | restored minus folded": [
+     0.4247,
+     0.3344,
+     0.6254
+    ],
+    "machine anthropic/claude-sonnet-5@default | restored minus standard": [
+     -0.0334,
+     -0.0569,
+     0.0
+    ],
+    "plain anthropic/claude-sonnet-5@default | restored minus typed": [
+     0.5526,
+     0.4079,
+     0.6974
+    ],
+    "plain anthropic/claude-sonnet-5@default | typed, own threshold minus typed": [
+     0.1711,
+     0.0132,
+     0.3421
+    ],
+    "machine google/gemini-3-flash-preview | folded minus standard": [
+     -0.26,
+     -0.3734,
+     -0.1866
+    ],
+    "machine google/gemini-3-flash-preview | folded, own threshold minus folded": [
+     0.0367,
+     0.0,
+     0.0933
+    ],
+    "machine google/gemini-3-flash-preview | restored minus folded": [
+     0.2367,
+     0.1767,
+     0.3667
+    ],
+    "machine google/gemini-3-flash-preview | restored minus standard": [
+     -0.0233,
+     -0.0467,
+     0.0067
+    ],
+    "plain google/gemini-3-flash-preview | restored minus typed": [
+     0.46,
+     0.34,
+     0.65
+    ],
+    "plain google/gemini-3-flash-preview | typed, own threshold minus typed": [
+     0.18,
+     0.05,
+     0.29
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | folded minus standard": [
+     -0.3467,
+     -0.52,
+     -0.2467
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | folded, own threshold minus folded": [
+     0.04,
+     0.0,
+     0.0967
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | restored minus folded": [
+     0.32,
+     0.2133,
+     0.5
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | restored minus standard": [
+     -0.0267,
+     -0.0533,
+     -0.0033
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | restored minus typed": [
+     0.3,
+     0.16,
+     0.46
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | typed, own threshold minus typed": [
+     0.24,
+     0.08,
+     0.36
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | folded minus standard": [
+     -0.3067,
+     -0.51,
+     -0.2033
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | folded, own threshold minus folded": [
+     0.0333,
+     0.0,
+     0.07
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | restored minus folded": [
+     0.28,
+     0.1967,
+     0.48
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | restored minus standard": [
+     -0.0267,
+     -0.0533,
+     0.0067
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | restored minus typed": [
+     -0.06,
+     -0.19,
+     0.01
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | typed, own threshold minus typed": [
+     0.38,
+     0.17,
+     0.53
+    ],
+    "machine openai/gpt-oss-120b | folded minus standard": [
+     -0.7267,
+     -0.8333,
+     -0.6167
+    ],
+    "machine openai/gpt-oss-120b | folded, own threshold minus folded": [
+     0.1733,
+     0.0567,
+     0.2667
+    ],
+    "machine openai/gpt-oss-120b | restored minus folded": [
+     0.69,
+     0.5767,
+     0.7933
+    ],
+    "machine openai/gpt-oss-120b | restored minus standard": [
+     -0.0367,
+     -0.07,
+     -0.0133
+    ],
+    "plain openai/gpt-oss-120b | restored minus typed": [
+     -0.17,
+     -0.28,
+     -0.08
+    ],
+    "plain openai/gpt-oss-120b | typed, own threshold minus typed": [
+     0.47,
+     0.23,
+     0.61
+    ],
+    "machine all | folded minus standard": [
+     -0.4196,
+     -0.5757,
+     -0.3369
+    ],
+    "machine all | folded, own threshold minus folded": [
+     0.0654,
+     0.0147,
+     0.1167
+    ],
+    "machine all | restored minus folded": [
+     0.3903,
+     0.316,
+     0.5514
+    ],
+    "machine all | restored minus standard": [
+     -0.0294,
+     -0.0427,
+     -0.0127
+    ],
+    "plain all | restored minus typed": [
+     0.1996,
+     0.1506,
+     0.2599
+    ],
+    "plain all | typed, own threshold minus typed": [
+     0.2941,
+     0.1377,
+     0.4034
+    ],
+    "plain, letters left out | restored minus typed": [
+     0.2949,
+     0.225,
+     0.3864
+    ],
+    "plain, letters left out | typed, own threshold minus typed": [
+     0.2697,
+     0.1149,
+     0.3764
+    ],
+    "natural typed minus matched folded": [
+     0.0,
+     0.0,
+     0.0083
+    ],
+    "natural typed, own threshold minus matched folded, own threshold": [
+     0.0166,
+     -0.0094,
+     0.0444
+    ]
+   }
+  }
+ },
+ "fast_gemma-4-E2B_plain": {
+  "seeds": 1,
+  "auroc": {
+   "standard": 0.4709,
+   "folded": 0.3853,
+   "restored": 0.4713
+  },
+  "0.95": {
+   "n": {
+    "human web": 486,
+    "human matched": 162,
+    "human wiki": 400,
+    "human natural": 345,
+    "machine anthropic/claude-sonnet-5@default": 299,
+    "plain anthropic/claude-sonnet-5@default": 76,
+    "machine google/gemini-3-flash-preview": 300,
+    "plain google/gemini-3-flash-preview": 100,
+    "machine google/gemini-3.1-flash-lite-preview": 300,
+    "plain google/gemini-3.1-flash-lite-preview": 100,
+    "machine openai/gpt-5.4-nano-2026-03-17": 300,
+    "plain openai/gpt-5.4-nano-2026-03-17": 100,
+    "machine openai/gpt-oss-120b": 300,
+    "plain openai/gpt-oss-120b": 100,
+    "machine all": 1499,
+    "plain all": 476,
+    "plain, letters left out": 356
+   },
+   "rates": {
+    "human web | standard": [
+     0.0535,
+     0.0311,
+     0.0882
+    ],
+    "human web | folded": [
+     0.0041,
+     0.0,
+     0.0122
+    ],
+    "human web | folded, own threshold": [
+     0.0494,
+     0.0224,
+     0.0825
+    ],
+    "human web | restored": [
+     0.0535,
+     0.0284,
+     0.0815
+    ],
+    "human matched | standard": [
+     0.037,
+     0.0074,
+     0.0629
+    ],
+    "human matched | folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "human matched | folded, own threshold": [
+     0.0247,
+     0.0,
+     0.0526
+    ],
+    "human matched | restored": [
+     0.0309,
+     0.0075,
+     0.0549
+    ],
+    "human wiki | standard": [
+     0.0425,
+     0.0225,
+     0.0775
+    ],
+    "human wiki | folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "human wiki | folded, own threshold": [
+     0.045,
+     0.02,
+     0.09
+    ],
+    "human wiki | restored": [
+     0.0425,
+     0.0225,
+     0.08
+    ],
+    "human natural | restored": [
+     0.0058,
+     0.0,
+     0.0156
+    ],
+    "human natural | typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "human natural | typed, own threshold": [
+     0.0029,
+     0.0,
+     0.0252
+    ],
+    "machine anthropic/claude-sonnet-5@default | standard": [
+     0.0234,
+     0.01,
+     0.0535
+    ],
+    "machine anthropic/claude-sonnet-5@default | folded": [
+     0.0067,
+     0.0,
+     0.0167
+    ],
+    "machine anthropic/claude-sonnet-5@default | folded, own threshold": [
+     0.01,
+     0.0,
+     0.0301
+    ],
+    "machine anthropic/claude-sonnet-5@default | restored": [
+     0.0234,
+     0.01,
+     0.0535
+    ],
+    "plain anthropic/claude-sonnet-5@default | restored": [
+     0.0395,
+     0.0,
+     0.0921
+    ],
+    "plain anthropic/claude-sonnet-5@default | typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain anthropic/claude-sonnet-5@default | typed, own threshold": [
+     0.0132,
+     0.0,
+     0.0526
+    ],
+    "machine google/gemini-3-flash-preview | standard": [
+     0.0233,
+     0.0067,
+     0.0701
+    ],
+    "machine google/gemini-3-flash-preview | folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine google/gemini-3-flash-preview | folded, own threshold": [
+     0.0233,
+     0.0,
+     0.0567
+    ],
+    "machine google/gemini-3-flash-preview | restored": [
+     0.0267,
+     0.0067,
+     0.06
+    ],
+    "plain google/gemini-3-flash-preview | restored": [
+     0.02,
+     0.0,
+     0.06
+    ],
+    "plain google/gemini-3-flash-preview | typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain google/gemini-3-flash-preview | typed, own threshold": [
+     0.01,
+     0.0,
+     0.03
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | standard": [
+     0.02,
+     0.0067,
+     0.06
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | folded, own threshold": [
+     0.0033,
+     0.0,
+     0.0133
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | restored": [
+     0.0167,
+     0.0033,
+     0.05
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | restored": [
+     0.02,
+     0.0,
+     0.06
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | typed, own threshold": [
+     0.01,
+     0.0,
+     0.04
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | standard": [
+     0.0067,
+     0.0,
+     0.02
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | folded, own threshold": [
+     0.0067,
+     0.0,
+     0.0267
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | restored": [
+     0.0133,
+     0.0,
+     0.03
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | restored": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | typed, own threshold": [
+     0.01,
+     0.0,
+     0.03
+    ],
+    "machine openai/gpt-oss-120b | standard": [
+     0.0133,
+     0.0,
+     0.03
+    ],
+    "machine openai/gpt-oss-120b | folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine openai/gpt-oss-120b | folded, own threshold": [
+     0.0067,
+     0.0,
+     0.0233
+    ],
+    "machine openai/gpt-oss-120b | restored": [
+     0.0133,
+     0.0,
+     0.0367
+    ],
+    "plain openai/gpt-oss-120b | restored": [
+     0.01,
+     0.0,
+     0.03
+    ],
+    "plain openai/gpt-oss-120b | typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain openai/gpt-oss-120b | typed, own threshold": [
+     0.01,
+     0.0,
+     0.09
+    ],
+    "machine all | standard": [
+     0.0173,
+     0.0087,
+     0.0401
+    ],
+    "machine all | folded": [
+     0.0013,
+     0.0,
+     0.0033
+    ],
+    "machine all | folded, own threshold": [
+     0.01,
+     0.0013,
+     0.0254
+    ],
+    "machine all | restored": [
+     0.0187,
+     0.008,
+     0.04
+    ],
+    "plain all | restored": [
+     0.0168,
+     0.0042,
+     0.0352
+    ],
+    "plain all | typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain all | typed, own threshold": [
+     0.0105,
+     0.0021,
+     0.0351
+    ],
+    "plain, letters left out | restored": [
+     0.0197,
+     0.0028,
+     0.0436
+    ],
+    "plain, letters left out | typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain, letters left out | typed, own threshold": [
+     0.0056,
+     0.0,
+     0.025
+    ]
+   },
+   "changes": {
+    "human web | folded minus standard": [
+     -0.0494,
+     -0.0819,
+     -0.0283
+    ],
+    "human web | folded, own threshold minus folded": [
+     0.0453,
+     0.0186,
+     0.0782
+    ],
+    "human web | restored minus folded": [
+     0.0494,
+     0.0244,
+     0.0766
+    ],
+    "human web | restored minus standard": [
+     0.0,
+     -0.0131,
+     0.0064
+    ],
+    "human matched | folded minus standard": [
+     -0.037,
+     -0.0629,
+     -0.0074
+    ],
+    "human matched | folded, own threshold minus folded": [
+     0.0247,
+     0.0,
+     0.0526
+    ],
+    "human matched | restored minus folded": [
+     0.0309,
+     0.0075,
+     0.0549
+    ],
+    "human matched | restored minus standard": [
+     -0.0062,
+     -0.0212,
+     0.0065
+    ],
+    "human wiki | folded minus standard": [
+     -0.0425,
+     -0.0775,
+     -0.0225
+    ],
+    "human wiki | folded, own threshold minus folded": [
+     0.045,
+     0.02,
+     0.09
+    ],
+    "human wiki | restored minus folded": [
+     0.0425,
+     0.0225,
+     0.08
+    ],
+    "human wiki | restored minus standard": [
+     0.0,
+     -0.01,
+     0.0075
+    ],
+    "human natural | restored minus typed": [
+     0.0058,
+     0.0,
+     0.0156
+    ],
+    "human natural | typed, own threshold minus typed": [
+     0.0029,
+     0.0,
+     0.0252
+    ],
+    "machine anthropic/claude-sonnet-5@default | folded minus standard": [
+     -0.0167,
+     -0.0436,
+     0.0
+    ],
+    "machine anthropic/claude-sonnet-5@default | folded, own threshold minus folded": [
+     0.0033,
+     0.0,
+     0.0234
+    ],
+    "machine anthropic/claude-sonnet-5@default | restored minus folded": [
+     0.0167,
+     0.0033,
+     0.0468
+    ],
+    "machine anthropic/claude-sonnet-5@default | restored minus standard": [
+     0.0,
+     0.0,
+     0.0067
+    ],
+    "plain anthropic/claude-sonnet-5@default | restored minus typed": [
+     0.0395,
+     0.0,
+     0.0921
+    ],
+    "plain anthropic/claude-sonnet-5@default | typed, own threshold minus typed": [
+     0.0132,
+     0.0,
+     0.0526
+    ],
+    "machine google/gemini-3-flash-preview | folded minus standard": [
+     -0.0233,
+     -0.0701,
+     -0.0067
+    ],
+    "machine google/gemini-3-flash-preview | folded, own threshold minus folded": [
+     0.0233,
+     0.0,
+     0.0567
+    ],
+    "machine google/gemini-3-flash-preview | restored minus folded": [
+     0.0267,
+     0.0067,
+     0.06
+    ],
+    "machine google/gemini-3-flash-preview | restored minus standard": [
+     0.0033,
+     -0.02,
+     0.0167
+    ],
+    "plain google/gemini-3-flash-preview | restored minus typed": [
+     0.02,
+     0.0,
+     0.06
+    ],
+    "plain google/gemini-3-flash-preview | typed, own threshold minus typed": [
+     0.01,
+     0.0,
+     0.03
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | folded minus standard": [
+     -0.02,
+     -0.06,
+     -0.0067
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | folded, own threshold minus folded": [
+     0.0033,
+     0.0,
+     0.0133
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | restored minus folded": [
+     0.0167,
+     0.0033,
+     0.05
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | restored minus standard": [
+     -0.0033,
+     -0.0167,
+     0.0033
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | restored minus typed": [
+     0.02,
+     0.0,
+     0.06
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | typed, own threshold minus typed": [
+     0.01,
+     0.0,
+     0.04
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | folded minus standard": [
+     -0.0067,
+     -0.02,
+     0.0
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | folded, own threshold minus folded": [
+     0.0067,
+     0.0,
+     0.0267
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | restored minus folded": [
+     0.0133,
+     0.0,
+     0.03
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | restored minus standard": [
+     0.0067,
+     0.0,
+     0.02
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | restored minus typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | typed, own threshold minus typed": [
+     0.01,
+     0.0,
+     0.03
+    ],
+    "machine openai/gpt-oss-120b | folded minus standard": [
+     -0.0133,
+     -0.03,
+     0.0
+    ],
+    "machine openai/gpt-oss-120b | folded, own threshold minus folded": [
+     0.0067,
+     0.0,
+     0.0233
+    ],
+    "machine openai/gpt-oss-120b | restored minus folded": [
+     0.0133,
+     0.0,
+     0.0367
+    ],
+    "machine openai/gpt-oss-120b | restored minus standard": [
+     0.0,
+     -0.01,
+     0.0133
+    ],
+    "plain openai/gpt-oss-120b | restored minus typed": [
+     0.01,
+     0.0,
+     0.03
+    ],
+    "plain openai/gpt-oss-120b | typed, own threshold minus typed": [
+     0.01,
+     0.0,
+     0.09
+    ],
+    "machine all | folded minus standard": [
+     -0.016,
+     -0.0387,
+     -0.0073
+    ],
+    "machine all | folded, own threshold minus folded": [
+     0.0087,
+     0.0,
+     0.024
+    ],
+    "machine all | restored minus folded": [
+     0.0173,
+     0.0073,
+     0.0387
+    ],
+    "machine all | restored minus standard": [
+     0.0013,
+     -0.0047,
+     0.0053
+    ],
+    "plain all | restored minus typed": [
+     0.0168,
+     0.0042,
+     0.0352
+    ],
+    "plain all | typed, own threshold minus typed": [
+     0.0105,
+     0.0021,
+     0.0351
+    ],
+    "plain, letters left out | restored minus typed": [
+     0.0197,
+     0.0028,
+     0.0436
+    ],
+    "plain, letters left out | typed, own threshold minus typed": [
+     0.0056,
+     0.0,
+     0.025
+    ],
+    "natural typed minus matched folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "natural typed, own threshold minus matched folded, own threshold": [
+     -0.0218,
+     -0.0443,
+     0.0087
+    ]
+   }
+  },
+  "0.99": {
+   "n": {
+    "human web": 486,
+    "human matched": 162,
+    "human wiki": 400,
+    "human natural": 345,
+    "machine anthropic/claude-sonnet-5@default": 299,
+    "plain anthropic/claude-sonnet-5@default": 76,
+    "machine google/gemini-3-flash-preview": 300,
+    "plain google/gemini-3-flash-preview": 100,
+    "machine google/gemini-3.1-flash-lite-preview": 300,
+    "plain google/gemini-3.1-flash-lite-preview": 100,
+    "machine openai/gpt-5.4-nano-2026-03-17": 300,
+    "plain openai/gpt-5.4-nano-2026-03-17": 100,
+    "machine openai/gpt-oss-120b": 300,
+    "plain openai/gpt-oss-120b": 100,
+    "machine all": 1499,
+    "plain all": 476,
+    "plain, letters left out": 356
+   },
+   "rates": {
+    "human web | standard": [
+     0.0062,
+     0.0,
+     0.0336
+    ],
+    "human web | folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "human web | folded, own threshold": [
+     0.0082,
+     0.0,
+     0.0283
+    ],
+    "human web | restored": [
+     0.0062,
+     0.0,
+     0.0316
+    ],
+    "human matched | standard": [
+     0.0,
+     0.0,
+     0.0237
+    ],
+    "human matched | folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "human matched | folded, own threshold": [
+     0.0,
+     0.0,
+     0.0189
+    ],
+    "human matched | restored": [
+     0.0062,
+     0.0,
+     0.0244
+    ],
+    "human wiki | standard": [
+     0.0125,
+     0.0,
+     0.0351
+    ],
+    "human wiki | folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "human wiki | folded, own threshold": [
+     0.0,
+     0.0,
+     0.01
+    ],
+    "human wiki | restored": [
+     0.0075,
+     0.0,
+     0.0325
+    ],
+    "human natural | restored": [
+     0.0,
+     0.0,
+     0.0063
+    ],
+    "human natural | typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "human natural | typed, own threshold": [
+     0.0,
+     0.0,
+     0.0031
+    ],
+    "machine anthropic/claude-sonnet-5@default | standard": [
+     0.0,
+     0.0,
+     0.0167
+    ],
+    "machine anthropic/claude-sonnet-5@default | folded": [
+     0.0,
+     0.0,
+     0.0033
+    ],
+    "machine anthropic/claude-sonnet-5@default | folded, own threshold": [
+     0.0067,
+     0.0,
+     0.0167
+    ],
+    "machine anthropic/claude-sonnet-5@default | restored": [
+     0.0,
+     0.0,
+     0.0167
+    ],
+    "plain anthropic/claude-sonnet-5@default | restored": [
+     0.0,
+     0.0,
+     0.0395
+    ],
+    "plain anthropic/claude-sonnet-5@default | typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain anthropic/claude-sonnet-5@default | typed, own threshold": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine google/gemini-3-flash-preview | standard": [
+     0.0,
+     0.0,
+     0.0067
+    ],
+    "machine google/gemini-3-flash-preview | folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine google/gemini-3-flash-preview | folded, own threshold": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine google/gemini-3-flash-preview | restored": [
+     0.0,
+     0.0,
+     0.0067
+    ],
+    "plain google/gemini-3-flash-preview | restored": [
+     0.01,
+     0.0,
+     0.03
+    ],
+    "plain google/gemini-3-flash-preview | typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain google/gemini-3-flash-preview | typed, own threshold": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | standard": [
+     0.0033,
+     0.0,
+     0.0167
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | folded, own threshold": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | restored": [
+     0.0,
+     0.0,
+     0.01
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | restored": [
+     0.0,
+     0.0,
+     0.01
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | typed, own threshold": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | standard": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | folded, own threshold": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | restored": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | restored": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | typed, own threshold": [
+     0.0,
+     0.0,
+     0.01
+    ],
+    "machine openai/gpt-oss-120b | standard": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine openai/gpt-oss-120b | folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine openai/gpt-oss-120b | folded, own threshold": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine openai/gpt-oss-120b | restored": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain openai/gpt-oss-120b | restored": [
+     0.01,
+     0.0,
+     0.03
+    ],
+    "plain openai/gpt-oss-120b | typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain openai/gpt-oss-120b | typed, own threshold": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine all | standard": [
+     0.0007,
+     0.0,
+     0.0067
+    ],
+    "machine all | folded": [
+     0.0,
+     0.0,
+     0.0007
+    ],
+    "machine all | folded, own threshold": [
+     0.0013,
+     0.0,
+     0.0033
+    ],
+    "machine all | restored": [
+     0.0,
+     0.0,
+     0.006
+    ],
+    "plain all | restored": [
+     0.0042,
+     0.0,
+     0.0146
+    ],
+    "plain all | typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain all | typed, own threshold": [
+     0.0,
+     0.0,
+     0.0021
+    ],
+    "plain, letters left out | restored": [
+     0.0028,
+     0.0,
+     0.0143
+    ],
+    "plain, letters left out | typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain, letters left out | typed, own threshold": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "changes": {
+    "human web | folded minus standard": [
+     -0.0062,
+     -0.0333,
+     0.0
+    ],
+    "human web | folded, own threshold minus folded": [
+     0.0082,
+     0.0,
+     0.028
+    ],
+    "human web | restored minus folded": [
+     0.0062,
+     0.0,
+     0.0311
+    ],
+    "human web | restored minus standard": [
+     0.0,
+     -0.0062,
+     0.0
+    ],
+    "human matched | folded minus standard": [
+     0.0,
+     -0.0237,
+     0.0
+    ],
+    "human matched | folded, own threshold minus folded": [
+     0.0,
+     0.0,
+     0.0189
+    ],
+    "human matched | restored minus folded": [
+     0.0062,
+     0.0,
+     0.0244
+    ],
+    "human matched | restored minus standard": [
+     0.0062,
+     -0.0125,
+     0.0187
+    ],
+    "human wiki | folded minus standard": [
+     -0.0125,
+     -0.0351,
+     0.0
+    ],
+    "human wiki | folded, own threshold minus folded": [
+     0.0,
+     0.0,
+     0.01
+    ],
+    "human wiki | restored minus folded": [
+     0.0075,
+     0.0,
+     0.0325
+    ],
+    "human wiki | restored minus standard": [
+     -0.005,
+     -0.0125,
+     0.005
+    ],
+    "human natural | restored minus typed": [
+     0.0,
+     0.0,
+     0.0063
+    ],
+    "human natural | typed, own threshold minus typed": [
+     0.0,
+     0.0,
+     0.0031
+    ],
+    "machine anthropic/claude-sonnet-5@default | folded minus standard": [
+     0.0,
+     -0.0167,
+     0.0
+    ],
+    "machine anthropic/claude-sonnet-5@default | folded, own threshold minus folded": [
+     0.0067,
+     0.0,
+     0.0167
+    ],
+    "machine anthropic/claude-sonnet-5@default | restored minus folded": [
+     0.0,
+     0.0,
+     0.0167
+    ],
+    "machine anthropic/claude-sonnet-5@default | restored minus standard": [
+     0.0,
+     0.0,
+     0.0067
+    ],
+    "plain anthropic/claude-sonnet-5@default | restored minus typed": [
+     0.0,
+     0.0,
+     0.0395
+    ],
+    "plain anthropic/claude-sonnet-5@default | typed, own threshold minus typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine google/gemini-3-flash-preview | folded minus standard": [
+     0.0,
+     -0.0067,
+     0.0
+    ],
+    "machine google/gemini-3-flash-preview | folded, own threshold minus folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine google/gemini-3-flash-preview | restored minus folded": [
+     0.0,
+     0.0,
+     0.0067
+    ],
+    "machine google/gemini-3-flash-preview | restored minus standard": [
+     0.0,
+     -0.0033,
+     0.0067
+    ],
+    "plain google/gemini-3-flash-preview | restored minus typed": [
+     0.01,
+     0.0,
+     0.03
+    ],
+    "plain google/gemini-3-flash-preview | typed, own threshold minus typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | folded minus standard": [
+     -0.0033,
+     -0.0167,
+     0.0
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | folded, own threshold minus folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | restored minus folded": [
+     0.0,
+     0.0,
+     0.01
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | restored minus standard": [
+     -0.0033,
+     -0.01,
+     0.0
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | restored minus typed": [
+     0.0,
+     0.0,
+     0.01
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | typed, own threshold minus typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | folded minus standard": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | folded, own threshold minus folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | restored minus folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | restored minus standard": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | restored minus typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | typed, own threshold minus typed": [
+     0.0,
+     0.0,
+     0.01
+    ],
+    "machine openai/gpt-oss-120b | folded minus standard": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine openai/gpt-oss-120b | folded, own threshold minus folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine openai/gpt-oss-120b | restored minus folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine openai/gpt-oss-120b | restored minus standard": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain openai/gpt-oss-120b | restored minus typed": [
+     0.01,
+     0.0,
+     0.03
+    ],
+    "plain openai/gpt-oss-120b | typed, own threshold minus typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine all | folded minus standard": [
+     -0.0007,
+     -0.006,
+     0.0
+    ],
+    "machine all | folded, own threshold minus folded": [
+     0.0013,
+     0.0,
+     0.0033
+    ],
+    "machine all | restored minus folded": [
+     0.0,
+     0.0,
+     0.0053
+    ],
+    "machine all | restored minus standard": [
+     -0.0007,
+     -0.0027,
+     0.0013
+    ],
+    "plain all | restored minus typed": [
+     0.0042,
+     0.0,
+     0.0146
+    ],
+    "plain all | typed, own threshold minus typed": [
+     0.0,
+     0.0,
+     0.0021
+    ],
+    "plain, letters left out | restored minus typed": [
+     0.0028,
+     0.0,
+     0.0143
+    ],
+    "plain, letters left out | typed, own threshold minus typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "natural typed minus matched folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "natural typed, own threshold minus matched folded, own threshold": [
+     0.0,
+     -0.0183,
+     0.0
+    ]
+   }
+  }
+ },
+ "fast_gemma-4-E2B_start": {
+  "seeds": 1,
+  "auroc": {
+   "standard": 0.7303,
+   "folded": 0.5671,
+   "restored": 0.7272
+  },
+  "0.95": {
+   "n": {
+    "human web": 486,
+    "human matched": 162,
+    "human wiki": 400,
+    "human natural": 345,
+    "machine anthropic/claude-sonnet-5@default": 299,
+    "plain anthropic/claude-sonnet-5@default": 76,
+    "machine google/gemini-3-flash-preview": 300,
+    "plain google/gemini-3-flash-preview": 100,
+    "machine google/gemini-3.1-flash-lite-preview": 300,
+    "plain google/gemini-3.1-flash-lite-preview": 100,
+    "machine openai/gpt-5.4-nano-2026-03-17": 300,
+    "plain openai/gpt-5.4-nano-2026-03-17": 100,
+    "machine openai/gpt-oss-120b": 300,
+    "plain openai/gpt-oss-120b": 100,
+    "machine all": 1499,
+    "plain all": 476,
+    "plain, letters left out": 356
+   },
+   "rates": {
+    "human web | standard": [
+     0.0741,
+     0.033,
+     0.0976
+    ],
+    "human web | folded": [
+     0.0206,
+     0.0,
+     0.0411
+    ],
+    "human web | folded, own threshold": [
+     0.0494,
+     0.0247,
+     0.0829
+    ],
+    "human web | restored": [
+     0.0638,
+     0.0241,
+     0.0864
+    ],
+    "human matched | standard": [
+     0.0309,
+     0.0,
+     0.0778
+    ],
+    "human matched | folded": [
+     0.0556,
+     0.0065,
+     0.0982
+    ],
+    "human matched | folded, own threshold": [
+     0.0988,
+     0.0444,
+     0.1594
+    ],
+    "human matched | restored": [
+     0.0247,
+     0.0,
+     0.0595
+    ],
+    "human wiki | standard": [
+     0.04,
+     0.015,
+     0.0675
+    ],
+    "human wiki | folded": [
+     0.0275,
+     0.0075,
+     0.0425
+    ],
+    "human wiki | folded, own threshold": [
+     0.0375,
+     0.02,
+     0.0701
+    ],
+    "human wiki | restored": [
+     0.04,
+     0.01,
+     0.06
+    ],
+    "human natural | restored": [
+     0.0116,
+     0.0,
+     0.0221
+    ],
+    "human natural | typed": [
+     0.0493,
+     0.0144,
+     0.0723
+    ],
+    "human natural | typed, own threshold": [
+     0.0667,
+     0.0412,
+     0.1014
+    ],
+    "machine anthropic/claude-sonnet-5@default | standard": [
+     0.4716,
+     0.2977,
+     0.5452
+    ],
+    "machine anthropic/claude-sonnet-5@default | folded": [
+     0.1338,
+     0.0602,
+     0.1706
+    ],
+    "machine anthropic/claude-sonnet-5@default | folded, own threshold": [
+     0.1639,
+     0.1204,
+     0.2341
+    ],
+    "machine anthropic/claude-sonnet-5@default | restored": [
+     0.4114,
+     0.2642,
+     0.4716
+    ],
+    "plain anthropic/claude-sonnet-5@default | restored": [
+     0.3947,
+     0.2105,
+     0.4868
+    ],
+    "plain anthropic/claude-sonnet-5@default | typed": [
+     0.2368,
+     0.0921,
+     0.3289
+    ],
+    "plain anthropic/claude-sonnet-5@default | typed, own threshold": [
+     0.2895,
+     0.1842,
+     0.4211
+    ],
+    "machine google/gemini-3-flash-preview | standard": [
+     0.1433,
+     0.07,
+     0.1967
+    ],
+    "machine google/gemini-3-flash-preview | folded": [
+     0.04,
+     0.01,
+     0.06
+    ],
+    "machine google/gemini-3-flash-preview | folded, own threshold": [
+     0.0633,
+     0.03,
+     0.1
+    ],
+    "machine google/gemini-3-flash-preview | restored": [
+     0.1167,
+     0.05,
+     0.1567
+    ],
+    "plain google/gemini-3-flash-preview | restored": [
+     0.25,
+     0.12,
+     0.33
+    ],
+    "plain google/gemini-3-flash-preview | typed": [
+     0.17,
+     0.07,
+     0.24
+    ],
+    "plain google/gemini-3-flash-preview | typed, own threshold": [
+     0.23,
+     0.14,
+     0.32
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | standard": [
+     0.22,
+     0.1333,
+     0.27
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | folded": [
+     0.0433,
+     0.01,
+     0.0633
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | folded, own threshold": [
+     0.0533,
+     0.0267,
+     0.1
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | restored": [
+     0.1867,
+     0.0867,
+     0.24
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | restored": [
+     0.12,
+     0.02,
+     0.18
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | typed": [
+     0.23,
+     0.11,
+     0.32
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | typed, own threshold": [
+     0.34,
+     0.22,
+     0.44
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | standard": [
+     0.05,
+     0.0067,
+     0.09
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | folded": [
+     0.0233,
+     0.0066,
+     0.0433
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | folded, own threshold": [
+     0.0433,
+     0.0167,
+     0.07
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | restored": [
+     0.0433,
+     0.0067,
+     0.0733
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | restored": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | typed": [
+     0.02,
+     0.0,
+     0.05
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | typed, own threshold": [
+     0.03,
+     0.0,
+     0.07
+    ],
+    "machine openai/gpt-oss-120b | standard": [
+     0.2533,
+     0.1467,
+     0.3167
+    ],
+    "machine openai/gpt-oss-120b | folded": [
+     0.0933,
+     0.0433,
+     0.13
+    ],
+    "machine openai/gpt-oss-120b | folded, own threshold": [
+     0.1367,
+     0.0933,
+     0.2067
+    ],
+    "machine openai/gpt-oss-120b | restored": [
+     0.22,
+     0.12,
+     0.2767
+    ],
+    "plain openai/gpt-oss-120b | restored": [
+     0.02,
+     0.0,
+     0.05
+    ],
+    "plain openai/gpt-oss-120b | typed": [
+     0.04,
+     0.0,
+     0.08
+    ],
+    "plain openai/gpt-oss-120b | typed, own threshold": [
+     0.06,
+     0.01,
+     0.11
+    ],
+    "machine all | standard": [
+     0.2275,
+     0.1393,
+     0.2692
+    ],
+    "machine all | folded": [
+     0.0667,
+     0.0307,
+     0.0821
+    ],
+    "machine all | folded, own threshold": [
+     0.0921,
+     0.068,
+     0.1333
+    ],
+    "machine all | restored": [
+     0.1955,
+     0.1107,
+     0.2291
+    ],
+    "plain all | restored": [
+     0.145,
+     0.0766,
+     0.1708
+    ],
+    "plain all | typed": [
+     0.1345,
+     0.0703,
+     0.1653
+    ],
+    "plain all | typed, own threshold": [
+     0.1849,
+     0.1413,
+     0.23
+    ],
+    "plain, letters left out | restored": [
+     0.1826,
+     0.0965,
+     0.2159
+    ],
+    "plain, letters left out | typed": [
+     0.1629,
+     0.0833,
+     0.2022
+    ],
+    "plain, letters left out | typed, own threshold": [
+     0.2247,
+     0.1701,
+     0.2751
+    ]
+   },
+   "changes": {
+    "human web | folded minus standard": [
+     -0.0535,
+     -0.0754,
+     -0.0247
+    ],
+    "human web | folded, own threshold minus folded": [
+     0.0288,
+     0.0082,
+     0.0637
+    ],
+    "human web | restored minus folded": [
+     0.0432,
+     0.0165,
+     0.0635
+    ],
+    "human web | restored minus standard": [
+     -0.0103,
+     -0.022,
+     0.0
+    ],
+    "human matched | folded minus standard": [
+     0.0247,
+     -0.0267,
+     0.0519
+    ],
+    "human matched | folded, own threshold minus folded": [
+     0.0432,
+     0.012,
+     0.1152
+    ],
+    "human matched | restored minus folded": [
+     -0.0309,
+     -0.0639,
+     0.0234
+    ],
+    "human matched | restored minus standard": [
+     -0.0062,
+     -0.03,
+     0.0136
+    ],
+    "human wiki | folded minus standard": [
+     -0.0125,
+     -0.04,
+     0.005
+    ],
+    "human wiki | folded, own threshold minus folded": [
+     0.01,
+     0.0,
+     0.0425
+    ],
+    "human wiki | restored minus folded": [
+     0.0125,
+     -0.01,
+     0.0325
+    ],
+    "human wiki | restored minus standard": [
+     0.0,
+     -0.0176,
+     0.005
+    ],
+    "human natural | restored minus typed": [
+     -0.0377,
+     -0.0621,
+     -0.0055
+    ],
+    "human natural | typed, own threshold minus typed": [
+     0.0174,
+     0.0033,
+     0.0525
+    ],
+    "machine anthropic/claude-sonnet-5@default | folded minus standard": [
+     -0.3378,
+     -0.408,
+     -0.2308
+    ],
+    "machine anthropic/claude-sonnet-5@default | folded, own threshold minus folded": [
+     0.0301,
+     0.01,
+     0.1171
+    ],
+    "machine anthropic/claude-sonnet-5@default | restored minus folded": [
+     0.2776,
+     0.194,
+     0.3344
+    ],
+    "machine anthropic/claude-sonnet-5@default | restored minus standard": [
+     -0.0602,
+     -0.1003,
+     -0.0234
+    ],
+    "plain anthropic/claude-sonnet-5@default | restored minus typed": [
+     0.1579,
+     0.0395,
+     0.2632
+    ],
+    "plain anthropic/claude-sonnet-5@default | typed, own threshold minus typed": [
+     0.0526,
+     0.0132,
+     0.2105
+    ],
+    "machine google/gemini-3-flash-preview | folded minus standard": [
+     -0.1033,
+     -0.1533,
+     -0.05
+    ],
+    "machine google/gemini-3-flash-preview | folded, own threshold minus folded": [
+     0.0233,
+     0.0033,
+     0.06
+    ],
+    "machine google/gemini-3-flash-preview | restored minus folded": [
+     0.0767,
+     0.03,
+     0.1167
+    ],
+    "machine google/gemini-3-flash-preview | restored minus standard": [
+     -0.0267,
+     -0.0533,
+     -0.0067
+    ],
+    "plain google/gemini-3-flash-preview | restored minus typed": [
+     0.08,
+     -0.01,
+     0.16
+    ],
+    "plain google/gemini-3-flash-preview | typed, own threshold minus typed": [
+     0.06,
+     0.01,
+     0.16
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | folded minus standard": [
+     -0.1767,
+     -0.23,
+     -0.11
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | folded, own threshold minus folded": [
+     0.01,
+     0.0,
+     0.0633
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | restored minus folded": [
+     0.1433,
+     0.0667,
+     0.2
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | restored minus standard": [
+     -0.0333,
+     -0.07,
+     -0.0133
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | restored minus typed": [
+     -0.11,
+     -0.19,
+     -0.04
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | typed, own threshold minus typed": [
+     0.11,
+     0.03,
+     0.23
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | folded minus standard": [
+     -0.0267,
+     -0.06,
+     0.0067
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | folded, own threshold minus folded": [
+     0.02,
+     0.0,
+     0.0433
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | restored minus folded": [
+     0.02,
+     -0.01,
+     0.0467
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | restored minus standard": [
+     -0.0067,
+     -0.0234,
+     0.0033
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | restored minus typed": [
+     -0.02,
+     -0.05,
+     0.0
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | typed, own threshold minus typed": [
+     0.01,
+     0.0,
+     0.05
+    ],
+    "machine openai/gpt-oss-120b | folded minus standard": [
+     -0.16,
+     -0.2133,
+     -0.0867
+    ],
+    "machine openai/gpt-oss-120b | folded, own threshold minus folded": [
+     0.0433,
+     0.0133,
+     0.1134
+    ],
+    "machine openai/gpt-oss-120b | restored minus folded": [
+     0.1267,
+     0.0567,
+     0.1733
+    ],
+    "machine openai/gpt-oss-120b | restored minus standard": [
+     -0.0333,
+     -0.0633,
+     -0.0133
+    ],
+    "plain openai/gpt-oss-120b | restored minus typed": [
+     -0.02,
+     -0.05,
+     0.01
+    ],
+    "plain openai/gpt-oss-120b | typed, own threshold minus typed": [
+     0.02,
+     0.0,
+     0.06
+    ],
+    "machine all | folded minus standard": [
+     -0.1608,
+     -0.1984,
+     -0.104
+    ],
+    "machine all | folded, own threshold minus folded": [
+     0.0254,
+     0.0107,
+     0.0734
+    ],
+    "machine all | restored minus folded": [
+     0.1288,
+     0.076,
+     0.1569
+    ],
+    "machine all | restored minus standard": [
+     -0.032,
+     -0.0467,
+     -0.0213
+    ],
+    "plain all | restored minus typed": [
+     0.0105,
+     -0.0211,
+     0.04
+    ],
+    "plain all | typed, own threshold minus typed": [
+     0.0504,
+     0.021,
+     0.116
+    ],
+    "plain, letters left out | restored minus typed": [
+     0.0197,
+     -0.0205,
+     0.0597
+    ],
+    "plain, letters left out | typed, own threshold minus typed": [
+     0.0618,
+     0.0253,
+     0.1416
+    ],
+    "natural typed minus matched folded": [
+     -0.0063,
+     -0.0488,
+     0.0413
+    ],
+    "natural typed, own threshold minus matched folded, own threshold": [
+     -0.0321,
+     -0.0942,
+     0.028
+    ]
+   }
+  },
+  "0.99": {
+   "n": {
+    "human web": 486,
+    "human matched": 162,
+    "human wiki": 400,
+    "human natural": 345,
+    "machine anthropic/claude-sonnet-5@default": 299,
+    "plain anthropic/claude-sonnet-5@default": 76,
+    "machine google/gemini-3-flash-preview": 300,
+    "plain google/gemini-3-flash-preview": 100,
+    "machine google/gemini-3.1-flash-lite-preview": 300,
+    "plain google/gemini-3.1-flash-lite-preview": 100,
+    "machine openai/gpt-5.4-nano-2026-03-17": 300,
+    "plain openai/gpt-5.4-nano-2026-03-17": 100,
+    "machine openai/gpt-oss-120b": 300,
+    "plain openai/gpt-oss-120b": 100,
+    "machine all": 1499,
+    "plain all": 476,
+    "plain, letters left out": 356
+   },
+   "rates": {
+    "human web | standard": [
+     0.0144,
+     0.0,
+     0.0306
+    ],
+    "human web | folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "human web | folded, own threshold": [
+     0.0,
+     0.0,
+     0.0141
+    ],
+    "human web | restored": [
+     0.0103,
+     0.0,
+     0.0242
+    ],
+    "human matched | standard": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "human matched | folded": [
+     0.0,
+     0.0,
+     0.0242
+    ],
+    "human matched | folded, own threshold": [
+     0.0185,
+     0.0,
+     0.0469
+    ],
+    "human matched | restored": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "human wiki | standard": [
+     0.005,
+     0.0,
+     0.015
+    ],
+    "human wiki | folded": [
+     0.0025,
+     0.0,
+     0.0075
+    ],
+    "human wiki | folded, own threshold": [
+     0.0075,
+     0.0,
+     0.03
+    ],
+    "human wiki | restored": [
+     0.005,
+     0.0,
+     0.015
+    ],
+    "human natural | restored": [
+     0.0,
+     0.0,
+     0.0059
+    ],
+    "human natural | typed": [
+     0.0058,
+     0.0,
+     0.0205
+    ],
+    "human natural | typed, own threshold": [
+     0.0145,
+     0.0,
+     0.0503
+    ],
+    "machine anthropic/claude-sonnet-5@default | standard": [
+     0.2007,
+     0.0702,
+     0.291
+    ],
+    "machine anthropic/claude-sonnet-5@default | folded": [
+     0.0134,
+     0.0,
+     0.0401
+    ],
+    "machine anthropic/claude-sonnet-5@default | folded, own threshold": [
+     0.0535,
+     0.0067,
+     0.1071
+    ],
+    "machine anthropic/claude-sonnet-5@default | restored": [
+     0.1706,
+     0.0534,
+     0.2575
+    ],
+    "plain anthropic/claude-sonnet-5@default | restored": [
+     0.1316,
+     0.0395,
+     0.2237
+    ],
+    "plain anthropic/claude-sonnet-5@default | typed": [
+     0.0526,
+     0.0,
+     0.1184
+    ],
+    "plain anthropic/claude-sonnet-5@default | typed, own threshold": [
+     0.1053,
+     0.0263,
+     0.2237
+    ],
+    "machine google/gemini-3-flash-preview | standard": [
+     0.04,
+     0.01,
+     0.07
+    ],
+    "machine google/gemini-3-flash-preview | folded": [
+     0.01,
+     0.0,
+     0.0233
+    ],
+    "machine google/gemini-3-flash-preview | folded, own threshold": [
+     0.0167,
+     0.0033,
+     0.0333
+    ],
+    "machine google/gemini-3-flash-preview | restored": [
+     0.03,
+     0.0067,
+     0.0567
+    ],
+    "plain google/gemini-3-flash-preview | restored": [
+     0.05,
+     0.0,
+     0.14
+    ],
+    "plain google/gemini-3-flash-preview | typed": [
+     0.05,
+     0.0,
+     0.12
+    ],
+    "plain google/gemini-3-flash-preview | typed, own threshold": [
+     0.1,
+     0.03,
+     0.17
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | standard": [
+     0.06,
+     0.01,
+     0.12
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | folded": [
+     0.0,
+     0.0,
+     0.01
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | folded, own threshold": [
+     0.01,
+     0.0,
+     0.0333
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | restored": [
+     0.05,
+     0.0033,
+     0.0933
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | restored": [
+     0.0,
+     0.0,
+     0.03
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | typed": [
+     0.05,
+     0.01,
+     0.11
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | typed, own threshold": [
+     0.12,
+     0.03,
+     0.22
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | standard": [
+     0.0033,
+     0.0,
+     0.0167
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | folded": [
+     0.0067,
+     0.0,
+     0.0167
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | folded, own threshold": [
+     0.01,
+     0.0,
+     0.0267
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | restored": [
+     0.0,
+     0.0,
+     0.01
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | restored": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | typed, own threshold": [
+     0.0,
+     0.0,
+     0.03
+    ],
+    "machine openai/gpt-oss-120b | standard": [
+     0.07,
+     0.02,
+     0.1333
+    ],
+    "machine openai/gpt-oss-120b | folded": [
+     0.0167,
+     0.0,
+     0.0467
+    ],
+    "machine openai/gpt-oss-120b | folded, own threshold": [
+     0.0433,
+     0.0133,
+     0.0867
+    ],
+    "machine openai/gpt-oss-120b | restored": [
+     0.0633,
+     0.0167,
+     0.1
+    ],
+    "plain openai/gpt-oss-120b | restored": [
+     0.0,
+     0.0,
+     0.02
+    ],
+    "plain openai/gpt-oss-120b | typed": [
+     0.0,
+     0.0,
+     0.03
+    ],
+    "plain openai/gpt-oss-120b | typed, own threshold": [
+     0.02,
+     0.0,
+     0.05
+    ],
+    "machine all | standard": [
+     0.0747,
+     0.0253,
+     0.1167
+    ],
+    "machine all | folded": [
+     0.0093,
+     0.0007,
+     0.0207
+    ],
+    "machine all | folded, own threshold": [
+     0.0267,
+     0.008,
+     0.0527
+    ],
+    "machine all | restored": [
+     0.0627,
+     0.0167,
+     0.096
+    ],
+    "plain all | restored": [
+     0.0315,
+     0.0084,
+     0.0643
+    ],
+    "plain all | typed": [
+     0.0294,
+     0.0042,
+     0.0605
+    ],
+    "plain all | typed, own threshold": [
+     0.0672,
+     0.027,
+     0.1146
+    ],
+    "plain, letters left out | restored": [
+     0.0421,
+     0.0112,
+     0.0813
+    ],
+    "plain, letters left out | typed": [
+     0.0393,
+     0.0058,
+     0.078
+    ],
+    "plain, letters left out | typed, own threshold": [
+     0.0843,
+     0.0322,
+     0.1393
+    ]
+   },
+   "changes": {
+    "human web | folded minus standard": [
+     -0.0144,
+     -0.0306,
+     0.0
+    ],
+    "human web | folded, own threshold minus folded": [
+     0.0,
+     0.0,
+     0.0141
+    ],
+    "human web | restored minus folded": [
+     0.0103,
+     0.0,
+     0.0232
+    ],
+    "human web | restored minus standard": [
+     -0.0041,
+     -0.0104,
+     0.002
+    ],
+    "human matched | folded minus standard": [
+     0.0,
+     0.0,
+     0.0238
+    ],
+    "human matched | folded, own threshold minus folded": [
+     0.0185,
+     0.0,
+     0.0432
+    ],
+    "human matched | restored minus folded": [
+     0.0,
+     -0.0242,
+     0.0
+    ],
+    "human matched | restored minus standard": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "human wiki | folded minus standard": [
+     -0.0025,
+     -0.01,
+     0.0
+    ],
+    "human wiki | folded, own threshold minus folded": [
+     0.005,
+     0.0,
+     0.025
+    ],
+    "human wiki | restored minus folded": [
+     0.0025,
+     0.0,
+     0.01
+    ],
+    "human wiki | restored minus standard": [
+     0.0,
+     -0.005,
+     0.005
+    ],
+    "human natural | restored minus typed": [
+     -0.0058,
+     -0.0191,
+     0.0
+    ],
+    "human natural | typed, own threshold minus typed": [
+     0.0087,
+     0.0,
+     0.0438
+    ],
+    "machine anthropic/claude-sonnet-5@default | folded minus standard": [
+     -0.1873,
+     -0.2642,
+     -0.0669
+    ],
+    "machine anthropic/claude-sonnet-5@default | folded, own threshold minus folded": [
+     0.0401,
+     0.0,
+     0.0936
+    ],
+    "machine anthropic/claude-sonnet-5@default | restored minus folded": [
+     0.1572,
+     0.0502,
+     0.2308
+    ],
+    "machine anthropic/claude-sonnet-5@default | restored minus standard": [
+     -0.0301,
+     -0.0535,
+     -0.0067
+    ],
+    "plain anthropic/claude-sonnet-5@default | restored minus typed": [
+     0.0789,
+     0.0132,
+     0.1711
+    ],
+    "plain anthropic/claude-sonnet-5@default | typed, own threshold minus typed": [
+     0.0526,
+     0.0,
+     0.1711
+    ],
+    "machine google/gemini-3-flash-preview | folded minus standard": [
+     -0.03,
+     -0.0567,
+     -0.0067
+    ],
+    "machine google/gemini-3-flash-preview | folded, own threshold minus folded": [
+     0.0067,
+     0.0,
+     0.0233
+    ],
+    "machine google/gemini-3-flash-preview | restored minus folded": [
+     0.02,
+     0.0,
+     0.0433
+    ],
+    "machine google/gemini-3-flash-preview | restored minus standard": [
+     -0.01,
+     -0.0233,
+     0.0
+    ],
+    "plain google/gemini-3-flash-preview | restored minus typed": [
+     0.0,
+     -0.06,
+     0.07
+    ],
+    "plain google/gemini-3-flash-preview | typed, own threshold minus typed": [
+     0.05,
+     0.0,
+     0.11
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | folded minus standard": [
+     -0.06,
+     -0.1133,
+     -0.01
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | folded, own threshold minus folded": [
+     0.01,
+     0.0,
+     0.0333
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | restored minus folded": [
+     0.05,
+     0.0033,
+     0.0834
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | restored minus standard": [
+     -0.01,
+     -0.0367,
+     0.0
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | restored minus typed": [
+     -0.05,
+     -0.11,
+     -0.01
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | typed, own threshold minus typed": [
+     0.07,
+     0.0,
+     0.16
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | folded minus standard": [
+     0.0033,
+     -0.01,
+     0.0133
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | folded, own threshold minus folded": [
+     0.0033,
+     0.0,
+     0.0233
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | restored minus folded": [
+     -0.0067,
+     -0.0133,
+     0.0067
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | restored minus standard": [
+     -0.0033,
+     -0.01,
+     0.0
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | restored minus typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | typed, own threshold minus typed": [
+     0.0,
+     0.0,
+     0.03
+    ],
+    "machine openai/gpt-oss-120b | folded minus standard": [
+     -0.0533,
+     -0.1,
+     -0.0167
+    ],
+    "machine openai/gpt-oss-120b | folded, own threshold minus folded": [
+     0.0267,
+     0.0,
+     0.0667
+    ],
+    "machine openai/gpt-oss-120b | restored minus folded": [
+     0.0467,
+     0.01,
+     0.0733
+    ],
+    "machine openai/gpt-oss-120b | restored minus standard": [
+     -0.0067,
+     -0.04,
+     0.0033
+    ],
+    "plain openai/gpt-oss-120b | restored minus typed": [
+     0.0,
+     -0.03,
+     0.0
+    ],
+    "plain openai/gpt-oss-120b | typed, own threshold minus typed": [
+     0.02,
+     0.0,
+     0.04
+    ],
+    "machine all | folded minus standard": [
+     -0.0654,
+     -0.0994,
+     -0.024
+    ],
+    "machine all | folded, own threshold minus folded": [
+     0.0173,
+     0.0,
+     0.042
+    ],
+    "machine all | restored minus folded": [
+     0.0534,
+     0.0153,
+     0.0787
+    ],
+    "machine all | restored minus standard": [
+     -0.012,
+     -0.024,
+     -0.0053
+    ],
+    "plain all | restored minus typed": [
+     0.0021,
+     -0.0169,
+     0.0249
+    ],
+    "plain all | typed, own threshold minus typed": [
+     0.0378,
+     0.0,
+     0.0807
+    ],
+    "plain, letters left out | restored minus typed": [
+     0.0028,
+     -0.0201,
+     0.0331
+    ],
+    "plain, letters left out | typed, own threshold minus typed": [
+     0.0449,
+     0.0,
+     0.0945
+    ],
+    "natural typed minus matched folded": [
+     0.0058,
+     -0.0157,
+     0.0149
+    ],
+    "natural typed, own threshold minus matched folded, own threshold": [
+     -0.004,
+     -0.0278,
+     0.0296
+    ]
+   }
+  }
+ },
+ "fast_Llama-3.2-3B_start": {
+  "seeds": 1,
+  "auroc": {
+   "standard": 0.8296,
+   "folded": 0.4839,
+   "restored": 0.8247
+  },
+  "0.95": {
+   "n": {
+    "human web": 486,
+    "human matched": 162,
+    "human wiki": 400,
+    "human natural": 345,
+    "machine anthropic/claude-sonnet-5@default": 299,
+    "plain anthropic/claude-sonnet-5@default": 76,
+    "machine google/gemini-3-flash-preview": 300,
+    "plain google/gemini-3-flash-preview": 100,
+    "machine google/gemini-3.1-flash-lite-preview": 300,
+    "plain google/gemini-3.1-flash-lite-preview": 100,
+    "machine openai/gpt-5.4-nano-2026-03-17": 300,
+    "plain openai/gpt-5.4-nano-2026-03-17": 100,
+    "machine openai/gpt-oss-120b": 300,
+    "plain openai/gpt-oss-120b": 100,
+    "machine all": 1499,
+    "plain all": 476,
+    "plain, letters left out": 356
+   },
+   "rates": {
+    "human web | standard": [
+     0.0535,
+     0.0262,
+     0.0823
+    ],
+    "human web | folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "human web | folded, own threshold": [
+     0.0576,
+     0.0251,
+     0.1053
+    ],
+    "human web | restored": [
+     0.0453,
+     0.0256,
+     0.0709
+    ],
+    "human matched | standard": [
+     0.0247,
+     0.0,
+     0.0702
+    ],
+    "human matched | folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "human matched | folded, own threshold": [
+     0.0617,
+     0.0179,
+     0.1035
+    ],
+    "human matched | restored": [
+     0.0185,
+     0.0047,
+     0.0576
+    ],
+    "human wiki | standard": [
+     0.035,
+     0.015,
+     0.0575
+    ],
+    "human wiki | folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "human wiki | folded, own threshold": [
+     0.075,
+     0.035,
+     0.1125
+    ],
+    "human wiki | restored": [
+     0.0375,
+     0.0175,
+     0.065
+    ],
+    "human natural | restored": [
+     0.0058,
+     0.0,
+     0.0189
+    ],
+    "human natural | typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "human natural | typed, own threshold": [
+     0.0696,
+     0.0254,
+     0.1242
+    ],
+    "machine anthropic/claude-sonnet-5@default | standard": [
+     0.4849,
+     0.388,
+     0.5786
+    ],
+    "machine anthropic/claude-sonnet-5@default | folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine anthropic/claude-sonnet-5@default | folded, own threshold": [
+     0.0502,
+     0.0167,
+     0.0803
+    ],
+    "machine anthropic/claude-sonnet-5@default | restored": [
+     0.4381,
+     0.3478,
+     0.5351
+    ],
+    "plain anthropic/claude-sonnet-5@default | restored": [
+     0.3947,
+     0.2632,
+     0.5263
+    ],
+    "plain anthropic/claude-sonnet-5@default | typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain anthropic/claude-sonnet-5@default | typed, own threshold": [
+     0.1579,
+     0.0789,
+     0.25
+    ],
+    "machine google/gemini-3-flash-preview | standard": [
+     0.3033,
+     0.1967,
+     0.3833
+    ],
+    "machine google/gemini-3-flash-preview | folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine google/gemini-3-flash-preview | folded, own threshold": [
+     0.0667,
+     0.0267,
+     0.1
+    ],
+    "machine google/gemini-3-flash-preview | restored": [
+     0.26,
+     0.1667,
+     0.3333
+    ],
+    "plain google/gemini-3-flash-preview | restored": [
+     0.39,
+     0.26,
+     0.49
+    ],
+    "plain google/gemini-3-flash-preview | typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain google/gemini-3-flash-preview | typed, own threshold": [
+     0.1,
+     0.04,
+     0.18
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | standard": [
+     0.3733,
+     0.2633,
+     0.4567
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | folded": [
+     0.0,
+     0.0,
+     0.0067
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | folded, own threshold": [
+     0.0567,
+     0.03,
+     0.0933
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | restored": [
+     0.33,
+     0.24,
+     0.41
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | restored": [
+     0.19,
+     0.09,
+     0.28
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | typed, own threshold": [
+     0.14,
+     0.07,
+     0.22
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | standard": [
+     0.17,
+     0.1,
+     0.2367
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | folded, own threshold": [
+     0.0367,
+     0.0133,
+     0.0667
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | restored": [
+     0.1367,
+     0.0833,
+     0.2067
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | restored": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | typed, own threshold": [
+     0.11,
+     0.03,
+     0.21
+    ],
+    "machine openai/gpt-oss-120b | standard": [
+     0.55,
+     0.44,
+     0.63
+    ],
+    "machine openai/gpt-oss-120b | folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine openai/gpt-oss-120b | folded, own threshold": [
+     0.1133,
+     0.0667,
+     0.1633
+    ],
+    "machine openai/gpt-oss-120b | restored": [
+     0.49,
+     0.3767,
+     0.5667
+    ],
+    "plain openai/gpt-oss-120b | restored": [
+     0.03,
+     0.0,
+     0.07
+    ],
+    "plain openai/gpt-oss-120b | typed": [
+     0.05,
+     0.01,
+     0.1
+    ],
+    "plain openai/gpt-oss-120b | typed, own threshold": [
+     0.27,
+     0.1798,
+     0.38
+    ],
+    "machine all | standard": [
+     0.3763,
+     0.2897,
+     0.4403
+    ],
+    "machine all | folded": [
+     0.0,
+     0.0,
+     0.0013
+    ],
+    "machine all | folded, own threshold": [
+     0.0647,
+     0.0374,
+     0.0889
+    ],
+    "machine all | restored": [
+     0.3309,
+     0.2563,
+     0.3929
+    ],
+    "plain all | restored": [
+     0.1912,
+     0.1328,
+     0.239
+    ],
+    "plain all | typed": [
+     0.0105,
+     0.0021,
+     0.0212
+    ],
+    "plain all | typed, own threshold": [
+     0.1555,
+     0.1055,
+     0.2155
+    ],
+    "plain, letters left out | restored": [
+     0.2416,
+     0.1717,
+     0.3034
+    ],
+    "plain, letters left out | typed": [
+     0.0028,
+     0.0,
+     0.0116
+    ],
+    "plain, letters left out | typed, own threshold": [
+     0.1376,
+     0.085,
+     0.1938
+    ]
+   },
+   "changes": {
+    "human web | folded minus standard": [
+     -0.0535,
+     -0.0823,
+     -0.0262
+    ],
+    "human web | folded, own threshold minus folded": [
+     0.0576,
+     0.0251,
+     0.1053
+    ],
+    "human web | restored minus folded": [
+     0.0453,
+     0.0256,
+     0.0709
+    ],
+    "human web | restored minus standard": [
+     -0.0082,
+     -0.0203,
+     0.0082
+    ],
+    "human matched | folded minus standard": [
+     -0.0247,
+     -0.0702,
+     0.0
+    ],
+    "human matched | folded, own threshold minus folded": [
+     0.0617,
+     0.0179,
+     0.1035
+    ],
+    "human matched | restored minus folded": [
+     0.0185,
+     0.0047,
+     0.0576
+    ],
+    "human matched | restored minus standard": [
+     -0.0062,
+     -0.0219,
+     0.0154
+    ],
+    "human wiki | folded minus standard": [
+     -0.035,
+     -0.0575,
+     -0.015
+    ],
+    "human wiki | folded, own threshold minus folded": [
+     0.075,
+     0.035,
+     0.1125
+    ],
+    "human wiki | restored minus folded": [
+     0.0375,
+     0.0175,
+     0.065
+    ],
+    "human wiki | restored minus standard": [
+     0.0025,
+     -0.005,
+     0.015
+    ],
+    "human natural | restored minus typed": [
+     0.0058,
+     0.0,
+     0.0189
+    ],
+    "human natural | typed, own threshold minus typed": [
+     0.0696,
+     0.0254,
+     0.1242
+    ],
+    "machine anthropic/claude-sonnet-5@default | folded minus standard": [
+     -0.4849,
+     -0.5786,
+     -0.388
+    ],
+    "machine anthropic/claude-sonnet-5@default | folded, own threshold minus folded": [
+     0.0502,
+     0.0167,
+     0.0803
+    ],
+    "machine anthropic/claude-sonnet-5@default | restored minus folded": [
+     0.4381,
+     0.3478,
+     0.5351
+    ],
+    "machine anthropic/claude-sonnet-5@default | restored minus standard": [
+     -0.0468,
+     -0.0702,
+     -0.0201
+    ],
+    "plain anthropic/claude-sonnet-5@default | restored minus typed": [
+     0.3947,
+     0.2632,
+     0.5263
+    ],
+    "plain anthropic/claude-sonnet-5@default | typed, own threshold minus typed": [
+     0.1579,
+     0.0789,
+     0.25
+    ],
+    "machine google/gemini-3-flash-preview | folded minus standard": [
+     -0.3033,
+     -0.3833,
+     -0.1967
+    ],
+    "machine google/gemini-3-flash-preview | folded, own threshold minus folded": [
+     0.0667,
+     0.0267,
+     0.1
+    ],
+    "machine google/gemini-3-flash-preview | restored minus folded": [
+     0.26,
+     0.1667,
+     0.3333
+    ],
+    "machine google/gemini-3-flash-preview | restored minus standard": [
+     -0.0433,
+     -0.0767,
+     -0.0133
+    ],
+    "plain google/gemini-3-flash-preview | restored minus typed": [
+     0.39,
+     0.26,
+     0.49
+    ],
+    "plain google/gemini-3-flash-preview | typed, own threshold minus typed": [
+     0.1,
+     0.04,
+     0.18
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | folded minus standard": [
+     -0.3733,
+     -0.4567,
+     -0.2633
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | folded, own threshold minus folded": [
+     0.0567,
+     0.03,
+     0.0933
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | restored minus folded": [
+     0.33,
+     0.24,
+     0.4067
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | restored minus standard": [
+     -0.0433,
+     -0.07,
+     -0.0067
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | restored minus typed": [
+     0.19,
+     0.09,
+     0.28
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | typed, own threshold minus typed": [
+     0.14,
+     0.07,
+     0.22
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | folded minus standard": [
+     -0.17,
+     -0.2367,
+     -0.1
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | folded, own threshold minus folded": [
+     0.0367,
+     0.0133,
+     0.0667
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | restored minus folded": [
+     0.1367,
+     0.0833,
+     0.2067
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | restored minus standard": [
+     -0.0333,
+     -0.0567,
+     -0.0033
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | restored minus typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | typed, own threshold minus typed": [
+     0.11,
+     0.03,
+     0.21
+    ],
+    "machine openai/gpt-oss-120b | folded minus standard": [
+     -0.55,
+     -0.63,
+     -0.44
+    ],
+    "machine openai/gpt-oss-120b | folded, own threshold minus folded": [
+     0.1133,
+     0.0667,
+     0.1633
+    ],
+    "machine openai/gpt-oss-120b | restored minus folded": [
+     0.49,
+     0.3767,
+     0.5667
+    ],
+    "machine openai/gpt-oss-120b | restored minus standard": [
+     -0.06,
+     -0.1,
+     -0.0233
+    ],
+    "plain openai/gpt-oss-120b | restored minus typed": [
+     -0.02,
+     -0.07,
+     0.03
+    ],
+    "plain openai/gpt-oss-120b | typed, own threshold minus typed": [
+     0.22,
+     0.13,
+     0.32
+    ],
+    "machine all | folded minus standard": [
+     -0.3763,
+     -0.44,
+     -0.2897
+    ],
+    "machine all | folded, own threshold minus folded": [
+     0.0647,
+     0.0374,
+     0.0888
+    ],
+    "machine all | restored minus folded": [
+     0.3309,
+     0.2563,
+     0.3925
+    ],
+    "machine all | restored minus standard": [
+     -0.0454,
+     -0.0593,
+     -0.0267
+    ],
+    "plain all | restored minus typed": [
+     0.1807,
+     0.125,
+     0.2262
+    ],
+    "plain all | typed, own threshold minus typed": [
+     0.145,
+     0.0952,
+     0.2042
+    ],
+    "plain, letters left out | restored minus typed": [
+     0.2388,
+     0.168,
+     0.2978
+    ],
+    "plain, letters left out | typed, own threshold minus typed": [
+     0.1348,
+     0.0821,
+     0.1886
+    ],
+    "natural typed minus matched folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "natural typed, own threshold minus matched folded, own threshold": [
+     0.0078,
+     -0.0332,
+     0.0578
+    ]
+   }
+  },
+  "0.99": {
+   "n": {
+    "human web": 486,
+    "human matched": 162,
+    "human wiki": 400,
+    "human natural": 345,
+    "machine anthropic/claude-sonnet-5@default": 299,
+    "plain anthropic/claude-sonnet-5@default": 76,
+    "machine google/gemini-3-flash-preview": 300,
+    "plain google/gemini-3-flash-preview": 100,
+    "machine google/gemini-3.1-flash-lite-preview": 300,
+    "plain google/gemini-3.1-flash-lite-preview": 100,
+    "machine openai/gpt-5.4-nano-2026-03-17": 300,
+    "plain openai/gpt-5.4-nano-2026-03-17": 100,
+    "machine openai/gpt-oss-120b": 300,
+    "plain openai/gpt-oss-120b": 100,
+    "machine all": 1499,
+    "plain all": 476,
+    "plain, letters left out": 356
+   },
+   "rates": {
+    "human web | standard": [
+     0.0123,
+     0.0,
+     0.0404
+    ],
+    "human web | folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "human web | folded, own threshold": [
+     0.0123,
+     0.0,
+     0.0272
+    ],
+    "human web | restored": [
+     0.0103,
+     0.0,
+     0.0363
+    ],
+    "human matched | standard": [
+     0.0,
+     0.0,
+     0.0241
+    ],
+    "human matched | folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "human matched | folded, own threshold": [
+     0.0062,
+     0.0,
+     0.0234
+    ],
+    "human matched | restored": [
+     0.0,
+     0.0,
+     0.0182
+    ],
+    "human wiki | standard": [
+     0.005,
+     0.0,
+     0.0275
+    ],
+    "human wiki | folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "human wiki | folded, own threshold": [
+     0.0125,
+     0.0,
+     0.04
+    ],
+    "human wiki | restored": [
+     0.0075,
+     0.0,
+     0.03
+    ],
+    "human natural | restored": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "human natural | typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "human natural | typed, own threshold": [
+     0.0145,
+     0.0,
+     0.0299
+    ],
+    "machine anthropic/claude-sonnet-5@default | standard": [
+     0.2575,
+     0.0769,
+     0.3946
+    ],
+    "machine anthropic/claude-sonnet-5@default | folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine anthropic/claude-sonnet-5@default | folded, own threshold": [
+     0.0067,
+     0.0,
+     0.0234
+    ],
+    "machine anthropic/claude-sonnet-5@default | restored": [
+     0.2174,
+     0.0702,
+     0.3513
+    ],
+    "plain anthropic/claude-sonnet-5@default | restored": [
+     0.1974,
+     0.0263,
+     0.3421
+    ],
+    "plain anthropic/claude-sonnet-5@default | typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain anthropic/claude-sonnet-5@default | typed, own threshold": [
+     0.0526,
+     0.0132,
+     0.1316
+    ],
+    "machine google/gemini-3-flash-preview | standard": [
+     0.13,
+     0.0167,
+     0.2
+    ],
+    "machine google/gemini-3-flash-preview | folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine google/gemini-3-flash-preview | folded, own threshold": [
+     0.0133,
+     0.0,
+     0.0333
+    ],
+    "machine google/gemini-3-flash-preview | restored": [
+     0.1033,
+     0.0133,
+     0.1833
+    ],
+    "plain google/gemini-3-flash-preview | restored": [
+     0.1,
+     0.0,
+     0.27
+    ],
+    "plain google/gemini-3-flash-preview | typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain google/gemini-3-flash-preview | typed, own threshold": [
+     0.03,
+     0.0,
+     0.08
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | standard": [
+     0.1933,
+     0.0233,
+     0.29
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | folded, own threshold": [
+     0.0233,
+     0.0,
+     0.04
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | restored": [
+     0.1767,
+     0.02,
+     0.2733
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | restored": [
+     0.07,
+     0.0,
+     0.16
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | typed, own threshold": [
+     0.06,
+     0.01,
+     0.1202
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | standard": [
+     0.0533,
+     0.0033,
+     0.1033
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | folded, own threshold": [
+     0.0133,
+     0.0,
+     0.0267
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | restored": [
+     0.0433,
+     0.0,
+     0.1
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | restored": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | typed, own threshold": [
+     0.03,
+     0.0,
+     0.07
+    ],
+    "machine openai/gpt-oss-120b | standard": [
+     0.3133,
+     0.1033,
+     0.4234
+    ],
+    "machine openai/gpt-oss-120b | folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine openai/gpt-oss-120b | folded, own threshold": [
+     0.04,
+     0.0033,
+     0.0733
+    ],
+    "machine openai/gpt-oss-120b | restored": [
+     0.2767,
+     0.0833,
+     0.38
+    ],
+    "plain openai/gpt-oss-120b | restored": [
+     0.01,
+     0.0,
+     0.03
+    ],
+    "plain openai/gpt-oss-120b | typed": [
+     0.03,
+     0.0,
+     0.07
+    ],
+    "plain openai/gpt-oss-120b | typed, own threshold": [
+     0.14,
+     0.07,
+     0.22
+    ],
+    "machine all | standard": [
+     0.1895,
+     0.0501,
+     0.2687
+    ],
+    "machine all | folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "machine all | folded, own threshold": [
+     0.0193,
+     0.0033,
+     0.0333
+    ],
+    "machine all | restored": [
+     0.1634,
+     0.0434,
+     0.2438
+    ],
+    "plain all | restored": [
+     0.0693,
+     0.0105,
+     0.1316
+    ],
+    "plain all | typed": [
+     0.0063,
+     0.0,
+     0.0148
+    ],
+    "plain all | typed, own threshold": [
+     0.063,
+     0.0317,
+     0.1076
+    ],
+    "plain, letters left out | restored": [
+     0.0899,
+     0.0117,
+     0.1729
+    ],
+    "plain, letters left out | typed": [
+     0.0028,
+     0.0,
+     0.0086
+    ],
+    "plain, letters left out | typed, own threshold": [
+     0.0449,
+     0.0194,
+     0.0914
+    ]
+   },
+   "changes": {
+    "human web | folded minus standard": [
+     -0.0123,
+     -0.0404,
+     0.0
+    ],
+    "human web | folded, own threshold minus folded": [
+     0.0123,
+     0.0,
+     0.0272
+    ],
+    "human web | restored minus folded": [
+     0.0103,
+     0.0,
+     0.0363
+    ],
+    "human web | restored minus standard": [
+     -0.0021,
+     -0.0085,
+     0.0
+    ],
+    "human matched | folded minus standard": [
+     0.0,
+     -0.0241,
+     0.0
+    ],
+    "human matched | folded, own threshold minus folded": [
+     0.0062,
+     0.0,
+     0.0234
+    ],
+    "human matched | restored minus folded": [
+     0.0,
+     0.0,
+     0.0182
+    ],
+    "human matched | restored minus standard": [
+     0.0,
+     -0.0132,
+     0.0
+    ],
+    "human wiki | folded minus standard": [
+     -0.005,
+     -0.0275,
+     0.0
+    ],
+    "human wiki | folded, own threshold minus folded": [
+     0.0125,
+     0.0,
+     0.04
+    ],
+    "human wiki | restored minus folded": [
+     0.0075,
+     0.0,
+     0.03
+    ],
+    "human wiki | restored minus standard": [
+     0.0025,
+     -0.005,
+     0.0125
+    ],
+    "human natural | restored minus typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "human natural | typed, own threshold minus typed": [
+     0.0145,
+     0.0,
+     0.0299
+    ],
+    "machine anthropic/claude-sonnet-5@default | folded minus standard": [
+     -0.2575,
+     -0.3946,
+     -0.0769
+    ],
+    "machine anthropic/claude-sonnet-5@default | folded, own threshold minus folded": [
+     0.0067,
+     0.0,
+     0.0234
+    ],
+    "machine anthropic/claude-sonnet-5@default | restored minus folded": [
+     0.2174,
+     0.0702,
+     0.3513
+    ],
+    "machine anthropic/claude-sonnet-5@default | restored minus standard": [
+     -0.0401,
+     -0.0635,
+     -0.0033
+    ],
+    "plain anthropic/claude-sonnet-5@default | restored minus typed": [
+     0.1974,
+     0.0263,
+     0.3421
+    ],
+    "plain anthropic/claude-sonnet-5@default | typed, own threshold minus typed": [
+     0.0526,
+     0.0132,
+     0.1316
+    ],
+    "machine google/gemini-3-flash-preview | folded minus standard": [
+     -0.13,
+     -0.2,
+     -0.0167
+    ],
+    "machine google/gemini-3-flash-preview | folded, own threshold minus folded": [
+     0.0133,
+     0.0,
+     0.0333
+    ],
+    "machine google/gemini-3-flash-preview | restored minus folded": [
+     0.1033,
+     0.0133,
+     0.1833
+    ],
+    "machine google/gemini-3-flash-preview | restored minus standard": [
+     -0.0267,
+     -0.0467,
+     0.0
+    ],
+    "plain google/gemini-3-flash-preview | restored minus typed": [
+     0.1,
+     0.0,
+     0.27
+    ],
+    "plain google/gemini-3-flash-preview | typed, own threshold minus typed": [
+     0.03,
+     0.0,
+     0.08
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | folded minus standard": [
+     -0.1933,
+     -0.29,
+     -0.0233
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | folded, own threshold minus folded": [
+     0.0233,
+     0.0,
+     0.04
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | restored minus folded": [
+     0.1767,
+     0.02,
+     0.2733
+    ],
+    "machine google/gemini-3.1-flash-lite-preview | restored minus standard": [
+     -0.0167,
+     -0.0367,
+     0.0033
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | restored minus typed": [
+     0.07,
+     0.0,
+     0.16
+    ],
+    "plain google/gemini-3.1-flash-lite-preview | typed, own threshold minus typed": [
+     0.06,
+     0.01,
+     0.1202
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | folded minus standard": [
+     -0.0533,
+     -0.1033,
+     -0.0033
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | folded, own threshold minus folded": [
+     0.0133,
+     0.0,
+     0.0267
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | restored minus folded": [
+     0.0433,
+     0.0,
+     0.1
+    ],
+    "machine openai/gpt-5.4-nano-2026-03-17 | restored minus standard": [
+     -0.01,
+     -0.02,
+     0.01
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | restored minus typed": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "plain openai/gpt-5.4-nano-2026-03-17 | typed, own threshold minus typed": [
+     0.03,
+     0.0,
+     0.07
+    ],
+    "machine openai/gpt-oss-120b | folded minus standard": [
+     -0.3133,
+     -0.4234,
+     -0.1033
+    ],
+    "machine openai/gpt-oss-120b | folded, own threshold minus folded": [
+     0.04,
+     0.0033,
+     0.0733
+    ],
+    "machine openai/gpt-oss-120b | restored minus folded": [
+     0.2767,
+     0.0833,
+     0.38
+    ],
+    "machine openai/gpt-oss-120b | restored minus standard": [
+     -0.0367,
+     -0.0667,
+     -0.0066
+    ],
+    "plain openai/gpt-oss-120b | restored minus typed": [
+     -0.02,
+     -0.06,
+     0.0
+    ],
+    "plain openai/gpt-oss-120b | typed, own threshold minus typed": [
+     0.11,
+     0.05,
+     0.19
+    ],
+    "machine all | folded minus standard": [
+     -0.1895,
+     -0.2687,
+     -0.0501
+    ],
+    "machine all | folded, own threshold minus folded": [
+     0.0193,
+     0.0033,
+     0.0333
+    ],
+    "machine all | restored minus folded": [
+     0.1634,
+     0.0434,
+     0.2438
+    ],
+    "machine all | restored minus standard": [
+     -0.026,
+     -0.0347,
+     -0.004
+    ],
+    "plain all | restored minus typed": [
+     0.063,
+     0.0085,
+     0.1237
+    ],
+    "plain all | typed, own threshold minus typed": [
+     0.0567,
+     0.0273,
+     0.1004
+    ],
+    "plain, letters left out | restored minus typed": [
+     0.0871,
+     0.0117,
+     0.1714
+    ],
+    "plain, letters left out | typed, own threshold minus typed": [
+     0.0421,
+     0.0167,
+     0.0884
+    ],
+    "natural typed minus matched folded": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "natural typed, own threshold minus matched folded, own threshold": [
+     0.0083,
+     -0.0086,
+     0.0269
+    ]
+   }
+  }
+ }
+}

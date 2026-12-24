@@ -1,0 +1,11 @@
+__pycache__/
+checkpoints/
+data/raw/
+# written by src/unpack_data.py and src/rebuild_human.py
+data/*.jsonl
+data/machine/*.jsonl
+data/human/passages.parquet
+data/human/mixed.parquet
+data/human/natural_genre.json
+data/human/rebuilt.parquet
+results/**/*.jsonl
