@@ -12,7 +12,7 @@ Azerbaijani is often typed without ə ı ş ç ğ ö ü. The study measures what
 | `data/machine/passages.parquet` | 2,879 machine passages of 100 words by five models, with the letters restored in a second column |
 | `data/machine/informal.parquet` | 600 machine-written advertisements, comments and posts |
 | `data/human/wikipedia.parquet` | The 400 human passages from the Azerbaijani Wikipedia |
-| `data/human/records_web_matched.csv` | FineWeb2 record, address, crawl date and SHA-256 digest of 1,972 of the 1,977 web and matched passages, without scores; profile pages of single forum members are left out |
+| `data/human/records_web_matched.csv` | FineWeb2 record, address, crawl date and SHA-256 digest of 1,972 of the 1,977 web and matched passages, without scores; five profile or login pages are left out |
 | `data/human/passages_anonymous.parquet`, `mixed_anonymous.parquet` | Group, split and site label of the human passages under the random numbers used in the scores |
 | `notes/analysis_plan.md` | Analysis plan with the dated list of changes |
 | `results/` | Summaries behind the tables of the paper |
