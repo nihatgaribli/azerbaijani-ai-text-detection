@@ -1,5 +1,7 @@
 # AI-text detection in Azerbaijani with and without its special letters
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25612244.svg)](https://doi.org/10.5281/zenodo.25612244)
+
 Code, scores and machine-written texts for the paper *AI-Text Detection in Azerbaijani With and Without Its Special Letters* (Nihat Garibli, Baku State University; manuscript, 2026).
 
 Azerbaijani is often typed without ə ı ş ç ğ ö ü. The study measures what this does to detectors of machine-written text: how often they flag people, how much machine text they miss, and which repairs help.
@@ -69,4 +71,4 @@ New scores need a GPU with 8 GB:
 
 ## Citation
 
-See `CITATION.cff`.
+See `CITATION.cff`. The version used in the paper is 1.0.0, <https://doi.org/10.5281/zenodo.25612245>.
